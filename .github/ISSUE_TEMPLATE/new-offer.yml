@@ -1,0 +1,57 @@
+name: 新增/更新官方活动
+description: 报告一个新的官方 AI 福利活动，或某条活动条款已变更
+title: "[活动] "
+labels: ["offer"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        只收**官方活动**：链接必须是厂商自有域名，条款以官方页面为准。
+        中转站额度、共享账号、来路不明的优惠码请不要提交。
+  - type: input
+    id: name
+    attributes:
+      label: 活动名称
+      placeholder: 如 Kiro 圣诞送 10,000 credits
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: 厂商
+      placeholder: 如 OpenAI / Anthropic / Kiro (AWS)
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 官方链接
+      description: 厂商自有域名下的活动/条款页面
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: audience
+    attributes:
+      label: 适用身份（可多选请在下方补充说明）
+      options:
+        - 开源维护者 (maintainer)
+        - 学生 (student)
+        - 新用户 (new_user)
+        - 开发者 (developer)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 价值 / 资格 / 地区限制 / 是否绑卡 / 截止时间
+      description: 请按官方条款填写，尤其写清排除地区、自动续费和过期规则；不确定的标注「未核实」
+    validations:
+      required: true
+  - type: input
+    id: verified_at
+    attributes:
+      label: 你核实官方页面的日期
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true

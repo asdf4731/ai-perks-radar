@@ -1,0 +1,78 @@
+#!/usr/bin/env node
+// 校验 data/offers.json：字段完整、URL 合法、id 不重复、deadline 格式、audience 合法。
+import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { dirname, join } from "node:path";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const path = join(root, "data", "offers.json");
+
+const REQUIRED = ["id", "name", "provider", "category", "audience", "value",
+  "description", "eligibility", "region", "card_required", "deadline",
+  "url", "verified_at", "notes"];
+const AUDIENCES = new Set(["maintainer", "student", "new_user", "developer"]);
+
+let data;
+try {
+  data = JSON.parse(readFileSync(path, "utf8"));
+} catch (e) {
+  console.error(`✗ data/offers.json 解析失败: ${e.message}`);
+  process.exit(1);
+}
+
+const errors = [];
+if (!data.updated_at || !/^\d{4}-\d{2}-\d{2}$/.test(data.updated_at)) {
+  errors.push("updated_at 缺失或格式不对（应为 YYYY-MM-DD）");
+}
+if (!Array.isArray(data.offers) || data.offers.length === 0) {
+  errors.push("offers 必须是非空数组");
+}
+
+const seen = new Set();
+for (const [i, o] of (data.offers || []).entries()) {
+  const tag = o && o.id ? o.id : `#${i}`;
+  for (const field of REQUIRED) {
+    if (!(field in o)) errors.push(`[${tag}] 缺少字段 ${field}`);
+  }
+  if (!o.id || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(o.id)) {
+    errors.push(`[${tag}] id 必须是 kebab-case`);
+  } else if (seen.has(o.id)) {
+    errors.push(`[${tag}] id 重复`);
+  } else {
+    seen.add(o.id);
+  }
+  for (const f of ["name", "provider", "category", "value", "description", "eligibility", "region", "notes"]) {
+    if (typeof o[f] !== "string" || !o[f].trim()) errors.push(`[${tag}] ${f} 必须是非空字符串`);
+  }
+  if (!Array.isArray(o.audience) || o.audience.length === 0) {
+    errors.push(`[${tag}] audience 必须是非空数组`);
+  } else {
+    for (const a of o.audience) {
+      if (!AUDIENCES.has(a)) errors.push(`[${tag}] audience 含非法值: ${a}`);
+    }
+  }
+  if (!(o.card_required === true || o.card_required === false || o.card_required === null)) {
+    errors.push(`[${tag}] card_required 必须是 true / false / null`);
+  }
+  if (o.deadline !== null) {
+    if (typeof o.deadline !== "string" || Number.isNaN(Date.parse(o.deadline))) {
+      errors.push(`[${tag}] deadline 必须是合法 ISO 时间或 null`);
+    }
+  }
+  try {
+    const u = new URL(o.url);
+    if (u.protocol !== "https:") errors.push(`[${tag}] url 必须是 https`);
+  } catch {
+    errors.push(`[${tag}] url 不合法: ${o.url}`);
+  }
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(o.verified_at || "")) {
+    errors.push(`[${tag}] verified_at 格式应为 YYYY-MM-DD`);
+  }
+}
+
+if (errors.length) {
+  console.error(`✗ 校验失败，共 ${errors.length} 个问题:`);
+  for (const e of errors) console.error("  - " + e);
+  process.exit(1);
+}
+console.log(`✓ data/offers.json 校验通过：${data.offers.length} 条活动，updated_at=${data.updated_at}`);

@@ -1,0 +1,59 @@
+:root{
+  --bg:#f7f8fa; --card:#fff; --text:#1a1d21; --muted:#5b6470; --border:#e2e6ea;
+  --accent:#2563eb; --accent-text:#fff; --danger:#dc2626; --warn-bg:#fef2f2;
+  --badge:#eef2ff; --badge-text:#3730a3; --chip:#fff;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0f1115; --card:#171a20; --text:#e8eaed; --muted:#9aa3af; --border:#262b33;
+    --accent:#3b82f6; --danger:#f87171; --warn-bg:#2a1517;
+    --badge:#1e2433; --badge-text:#a5b4fc; --chip:#171a20;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+.hero{padding:2.5rem 1rem 1.5rem;text-align:center}
+.hero h1{margin:0 0 .5rem;font-size:2rem}
+.tagline{margin:.25rem 0;font-size:1.05rem}
+.sub,.meta{color:var(--muted);margin:.25rem 0;font-size:.92rem}
+main{max-width:1080px;margin:0 auto;padding:0 1rem 2rem}
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.8rem}
+#search{flex:1 1 220px;padding:.55rem .8rem;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--text);font-size:1rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chip{padding:.4rem .8rem;border:1px solid var(--border);border-radius:999px;background:var(--chip);color:var(--text);cursor:pointer;font-size:.92rem}
+.chip.active{background:var(--accent);color:var(--accent-text);border-color:var(--accent)}
+.check{font-size:.92rem;color:var(--muted);display:flex;gap:.3rem;align-items:center}
+.sort{font-size:.92rem;color:var(--muted)}
+.sort select{padding:.4rem;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--text)}
+.count{color:var(--muted);font-size:.92rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1rem;display:flex;flex-direction:column;gap:.45rem}
+.card.expired{opacity:.55}
+.card h3{margin:0;font-size:1.08rem}
+.provider{color:var(--muted);font-size:.88rem}
+.value{font-weight:600;color:var(--accent)}
+.card p{margin:0;font-size:.94rem}
+.card dl{margin:0;font-size:.88rem;color:var(--muted);display:grid;grid-template-columns:auto 1fr;gap:.15rem .6rem}
+.card dt{font-weight:600;white-space:nowrap}
+.card dd{margin:0}
+.badges{display:flex;flex-wrap:wrap;gap:.35rem}
+.badge{background:var(--badge);color:var(--badge-text);border-radius:999px;padding:.1rem .6rem;font-size:.8rem}
+.badge.urgent{background:var(--warn-bg);color:var(--danger);font-weight:700}
+.badge.expired-badge{background:var(--warn-bg);color:var(--danger)}
+.card .notes{font-size:.86rem;color:var(--muted)}
+.card .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding-top:.4rem}
+.card a.btn{background:var(--accent);color:var(--accent-text);text-decoration:none;padding:.45rem .9rem;border-radius:8px;font-size:.92rem}
+.verified{font-size:.8rem;color:var(--muted)}
+.empty{text-align:center;color:var(--muted);padding:2rem 1rem}
+.checker{margin-top:2.5rem;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.2rem}
+.checker h2{margin-top:0}
+#repo-form{display:flex;gap:.5rem;flex-wrap:wrap}
+#repo-input{flex:1 1 260px;padding:.55rem .8rem;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--text);font-size:1rem}
+#repo-form button{background:var(--accent);color:var(--accent-text);border:none;padding:.55rem 1.2rem;border-radius:8px;cursor:pointer;font-size:1rem}
+#repo-result{margin-top:1rem}
+#repo-result table{border-collapse:collapse;width:100%;font-size:.94rem}
+#repo-result th,#repo-result td{border:1px solid var(--border);padding:.45rem .6rem;text-align:left;vertical-align:top}
+.ok{color:#16a34a;font-weight:600}.gap{color:var(--danger)}
+@media (prefers-color-scheme: dark){.ok{color:#4ade80}}
+footer{text-align:center;color:var(--muted);font-size:.88rem;padding:1.5rem 1rem 2.5rem}
+code{background:var(--badge);padding:.05rem .35rem;border-radius:4px}

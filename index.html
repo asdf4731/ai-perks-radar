@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 福利雷达 · ai-perks-radar</title>
+<meta name="description" content="只聚合官方 AI 工具福利与扶持计划：免费订阅、送积分、学生优惠、开源维护者计划、新 Agent 抢先注册。标注资格、地区、绑卡与截止倒计时。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="hero">
+  <h1>🛰️ AI 福利雷达</h1>
+  <p class="tagline">只收<strong>官方</strong>活动：免费订阅 · 送积分 · 学生优惠 · 开源维护者计划 · 新 Agent 抢先注册</p>
+  <p class="sub">每条都标注资格、地区限制、是否绑卡和截止时间，并附官方链接与核实日期。活动以官方条款为准。</p>
+  <p class="meta" id="meta">加载中…</p>
+</header>
+
+<main>
+  <section class="toolbar" aria-label="筛选">
+    <input id="search" type="search" placeholder="搜索活动 / 厂商，如 Kiro、Claude、学生…" aria-label="搜索">
+    <div class="chips" id="audience-chips" role="group" aria-label="按身份筛选">
+      <button data-audience="all" class="chip active">全部</button>
+      <button data-audience="maintainer" class="chip">开源维护者</button>
+      <button data-audience="student" class="chip">学生</button>
+      <button data-audience="new_user" class="chip">新用户</button>
+      <button data-audience="developer" class="chip">开发者</button>
+    </div>
+    <label class="check"><input type="checkbox" id="no-card"> 只看不绑卡</label>
+    <label class="check"><input type="checkbox" id="not-expired" checked> 只看未过期</label>
+    <label class="sort">排序
+      <select id="sort">
+        <option value="deadline">截止时间近的在前</option>
+        <option value="verified">最近核实在前</option>
+        <option value="name">按名称</option>
+      </select>
+    </label>
+  </section>
+
+  <p id="count" class="count"></p>
+  <section id="cards" class="cards" aria-live="polite"></section>
+  <p id="empty" class="empty" hidden>没有符合条件的活动。试试放宽筛选，或去 GitHub 提 PR 补充新活动。</p>
+  <p id="load-error" class="empty" hidden>数据加载失败：请通过静态服务器打开本页（直接双击 file:// 打开时浏览器会拦截读取 data/offers.json）。本地运行：<code>python3 -m http.server</code> 后访问 localhost:8000。</p>
+
+  <section class="checker" aria-label="GitHub 仓库资格自查">
+    <h2>🔍 GitHub 仓库资格自查</h2>
+    <p>输入你的公开仓库，看看离各家开源维护者计划还差什么。数据来自 GitHub 公开 API，仅供参考，最终以各计划审核为准。</p>
+    <form id="repo-form">
+      <input id="repo-input" type="text" placeholder="owner/repo 或 https://github.com/owner/repo" aria-label="GitHub 仓库">
+      <button type="submit">自查</button>
+    </form>
+    <div id="repo-result"></div>
+  </section>
+</main>
+
+<footer>
+  <p>数据开源在 <code>data/offers.json</code>，欢迎提 PR 补充官方活动（见 CONTRIBUTING.md）。</p>
+  <p>免责声明：本站只做信息聚合，不保证活动可用性；领取前请阅读官方条款，注意地区限制、绑卡与自动续费。</p>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
