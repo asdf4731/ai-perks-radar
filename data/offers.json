@@ -1169,24 +1169,6 @@
       "notes": "活动内容以官方页面为准，条款可能变更。"
     },
     {
-      "id": "moss-mova-free",
-      "name": "MOSS-MOVA-1.1 限时 0 积分",
-      "provider": "MOSS",
-      "category": "限时免费额度",
-      "audience": [
-        "developer"
-      ],
-      "value": "视频模型限时 0 积分",
-      "description": "MOSS-MOVA 是音画同步视频生成模型，可生成带声音的短视频素材。活动内容：视频模型限时 0 积分。",
-      "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
-      "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
-      "card_required": null,
-      "deadline": "2026-12-28T15:00:00+08:00",
-      "url": "https://platform.moss.cn",
-      "verified_at": "2026-12-28",
-      "notes": "2026-12-28 15:00 开始计费，之后按正常积分扣费。"
-    },
-    {
       "id": "sybil-all-models-free",
       "name": "Sybil 全模型限时免费",
       "provider": "Sybil",
@@ -3467,6 +3449,189 @@
       "url": "https://www.krea.ai",
       "verified_at": "2026-12-28",
       "notes": "转载口径（聚合站核厂商页），官方页未直读；水印、商用与额度规则以官网为准。常驻免费档，与 Krea Creator Program 为不同条目。（转载口径，官方未确认）"
+    },
+    {
+      "id": "perplexity-coding-agent-free-orchestrator",
+      "name": "Perplexity 编程 Agent 免费编排模型",
+      "provider": "Perplexity",
+      "category": "限时免费额度",
+      "audience": [
+        "developer"
+      ],
+      "value": "编排模型免 Token 费至 2027-01-31",
+      "description": "Perplexity 的编程 Agent 可写脚本、改代码并编排多步任务。活动内容：选择 DeepSeek V4.1 Flash 或 Amazon Ergo 1.0 作为编排模型时免 Token 费，适用于 Mac/Windows App 与 CLI，可与已收录的节日 credits 叠加。",
+      "eligibility": "付费档 Pro/Max/Enterprise 用户。",
+      "region": "官方未公布地区名单，以账号实际显示为准。",
+      "card_required": null,
+      "deadline": "2027-01-31T23:59:59+08:00",
+      "url": "https://www.perplexity.ai",
+      "verified_at": "2026-12-28",
+      "notes": "来源为 CEO X 帖（2026-12-27）多源转载核实；Ergo 在 Enterprise 的可用性官方口径冲突，以产品内显示为准。（转载口径，官方未确认）"
+    },
+    {
+      "id": "baidu-dumate-daily-points",
+      "name": "百度搭子 DuMate 个人体验版",
+      "provider": "百度",
+      "category": "限时免费额度",
+      "audience": [
+        "new_user"
+      ],
+      "value": "每日登录 1000 积分，邀请双方各 2000 积分",
+      "description": "百度搭子 DuMate 是 AI 办公 Agent，可做 PPT、处理文件与数据、执行定时任务，也可用自然语言搭建小应用。活动内容：个人体验版 0 元限时，每日登录得 1000 积分可使用全量功能；邀请好友在 24 小时内登录，双方各得 2000 积分。",
+      "eligibility": "注册个人体验版账号；邀请奖励需好友在时限内登录。",
+      "region": "官方未公布地区名单，以账号实际显示为准。",
+      "card_required": null,
+      "deadline": null,
+      "url": "https://www.dumate.cn",
+      "verified_at": "2026-12-28",
+      "notes": "官网定价经 2026-12-20/21 转载核实，活动截止未公布，以官网为准。（转载口径，官方未确认）"
+    },
+    {
+      "id": "redly-signup-credits",
+      "name": "Redly 新账号 credits",
+      "provider": "Redly",
+      "category": "限时免费额度",
+      "audience": [
+        "developer",
+        "new_user"
+      ],
+      "value": "新账号 10000 credits 免绑卡",
+      "description": "Redly 提供社交媒体与市场数据 API，覆盖 X、小红书、TikTok 等平台搜索，可供 Agent 抓取热点与素材数据。活动内容：新账号送 10000 credits，免绑卡。",
+      "eligibility": "注册新账号。",
+      "region": "官方未公布地区名单，以账号实际显示为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://redly.dev",
+      "verified_at": "2026-12-28",
+      "notes": "官方 redly.dev 核实；credits 消耗规则与有效期以控制台为准。"
+    },
+    {
+      "id": "videogen-model-1-early-access",
+      "name": "VideoGen Model 1 免费 credits 池",
+      "provider": "VideoGen",
+      "category": "新 Agent 抢先注册",
+      "audience": [
+        "new_user",
+        "developer"
+      ],
+      "value": "申请分 100 万美元免费 credits 池",
+      "description": "VideoGen Model 1 是 AI 视频生成模型，可用于短剧与教程镜头生成。活动内容：申请 early access 参与 100 万美元免费 credits 池分配，面向影视、创作者与工作室，额度按项目与分发计划核定，计划在 2026 年底前分发。",
+      "eligibility": "提交 early access 申请，按项目与分发计划审核。",
+      "region": "官方未公布地区名单，以申请页为准。",
+      "card_required": null,
+      "deadline": "2026-12-31T23:59:59+08:00",
+      "url": "https://videogen.io/model-1",
+      "verified_at": "2026-12-28",
+      "notes": "官方 videogen.io/model-1 核实；分发时间与单项目额度以官方审核结果为准。"
+    },
+    {
+      "id": "xiaohongshu-redminitool",
+      "name": "小红书 redminitool 小工具 CLI",
+      "provider": "小红书",
+      "category": "开发者扶持计划",
+      "audience": [
+        "developer"
+      ],
+      "value": "容器内置模型免 API Key、免 Token 费（内测加白）",
+      "description": "redminitool 是小红书小工具的官方命令行工具，用于小工具开发、预览、调试与提审。活动内容：小工具容器内置 DeepSeek-V4.1-Flash-1017 与 dots-3-note-prev 模型，免 API Key、免 Token 费；个人实名账号可开通付费与赞赏。",
+      "eligibility": "内置 AI 仍在内测加白，需通过官方群提交 UID 申请；付费/赞赏需个人实名。",
+      "region": "小红书账号体系，以平台实际显示为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://miniapp-sandbox.xiaohongshu.com/minitool/doc",
+      "verified_at": "2026-12-28",
+      "notes": "2026-12-26/27 转载引官方文档，官方页未直读；首次发布选定免费或付费后不可切换，发布前请确认模式。（转载口径，官方未确认）"
+    },
+    {
+      "id": "telnyx-startups-program",
+      "name": "Telnyx Startups Program",
+      "provider": "Telnyx",
+      "category": "开发者扶持计划",
+      "audience": [
+        "developer"
+      ],
+      "value": "最高 20000 美元 credits + 3 个月工程支持",
+      "description": "Telnyx 是语音 AI 平台，提供语音转文字、文字转语音与大模型额度，可用于配音、转写与语音 Agent。活动内容：初创计划最高送 20000 美元 credits，获批后 6 个月有效，另含 3 个月工程支持，滚动审核约 48 小时。",
+      "eligibility": "已融资 50 万美元以上，或有生产用户与收入，且产品核心为语音 Agent。",
+      "region": "官方未公布地区名单，以申请审核为准。",
+      "card_required": null,
+      "deadline": null,
+      "url": "https://telnyx.com/startups-program",
+      "verified_at": "2026-12-28",
+      "notes": "官方 telnyx.com/startups-program 核实；额度档位以审核结果为准。"
+    },
+    {
+      "id": "bosagent-newcomer-credits",
+      "name": "BosAgent 新人配对礼",
+      "provider": "BosAgent",
+      "category": "限时免费额度",
+      "audience": [
+        "new_user"
+      ],
+      "value": "2000 Credits（约 1000 万 Token）+ 每日签到 100 Credits",
+      "description": "BosAgent 是绑定手机与电脑协作运行任务的 AI 助手。活动内容：新用户 7 天内绑定手机与电脑得 2000 Credits（约 1000 万 Token），每日签到再得 100 Credits（约 50 万 Token），额度 30 天有效，仅限自有模型使用。",
+      "eligibility": "新注册用户，7 天内完成手机与电脑绑定。",
+      "region": "官方未公布地区名单，以账号实际显示为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://bosagent.ai/events",
+      "verified_at": "2026-12-28",
+      "notes": "2026-12-18 转载口径，官方页未直读；额度与有效期以产品内显示为准。（转载口径，官方未确认）"
+    },
+    {
+      "id": "free-ai-image-editor-daily",
+      "name": "Free AI Image Editor 每日免费 credits",
+      "provider": "Free AI Image Editor",
+      "category": "免费档/开源",
+      "audience": [
+        "new_user"
+      ],
+      "value": "每日 6 credits 免注册无水印",
+      "description": "Free AI Image Editor 是浏览器内的 AI 生图与改图工具，可做封面、素材图与图片编辑。活动内容：每日 6 credits 免注册使用且无水印，Google 登录最高 10 credits/天，新人另有 10 credits（7 天有效）。",
+      "eligibility": "免注册可使用基础额度；更高额度需 Google 登录。",
+      "region": "官方未公布地区名单，以页面实际显示为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://free-ai-image-editor.com",
+      "verified_at": "2026-12-28",
+      "notes": "tinylaunch 2026-12-28 上线转载，官方页未直读；额度规则以官网为准。（转载口径，官方未确认）"
+    },
+    {
+      "id": "mantis-ai-signup-credits",
+      "name": "Mantis Ai 注册 credits",
+      "provider": "Mantis Ai",
+      "category": "限时免费额度",
+      "audience": [
+        "new_user"
+      ],
+      "value": "注册送 500 credits 免绑卡",
+      "description": "Mantis Ai 是 B2B 客户寻找工具，用自然语言描述目标客户即可搜索匹配企业与联系人线索。活动内容：注册送 500 credits，免绑卡。",
+      "eligibility": "注册新账号。",
+      "region": "官方未公布地区名单，以账号实际显示为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://mantisai.in",
+      "verified_at": "2026-12-28",
+      "notes": "tinylaunch 2026-12-28 上线转载，官方页未直读；credits 消耗规则以产品内显示为准。（转载口径，官方未确认）"
+    },
+    {
+      "id": "freeaiapi-trial-credit",
+      "name": "freeaiapi.ai 试用 credit",
+      "provider": "freeaiapi.ai",
+      "category": "限时免费额度",
+      "audience": [
+        "developer",
+        "new_user"
+      ],
+      "value": "1 美元免费 credit 免绑卡",
+      "description": "freeaiapi.ai 是多模型 API 网关，一个接口可调用多家大模型，供脚本与 Agent 接入。活动内容：新账号送 1 美元免费 credit，免绑卡。",
+      "eligibility": "注册新账号；领取条件以站内说明为准。",
+      "region": "官方未公布地区名单，以账号实际显示为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://freeaiapi.ai",
+      "verified_at": "2026-12-28",
+      "notes": "tinylaunch 2026-12-28 上线转载，官方页未直读；为第三方网关，模型可用性与计费以站内为准。（转载口径，官方未确认）"
     }
   ]
 }
