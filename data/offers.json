@@ -5604,6 +5604,105 @@
    "url": "https://60db.ai/pricing",
    "value": "3000 credits/月",
    "verified_at": "2026-12-29"
+  },
+  {
+   "id": "berget-ai-trial",
+   "name": "Berget AI Trial €5额度",
+   "provider": "Berget AI",
+   "category": "免费试用额度",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "€5起始credits",
+   "description": "瑞典开源模型API，可接脚本和Agent写代码、改稿，官方称零保留不训练。活动内容：Trial档0欧元含5欧元起始credits，75次/分钟，用完后须开通每月25欧元起套餐才能继续使用，没有纯按量付费。",
+   "eligibility": "任何注册Trial档用户；绑卡口径冲突，官方文档称建号须绑卡防滥用但不扣费，控制台文案称免绑卡，以注册页为准。",
+   "region": "以官方页面为准",
+   "card_required": null,
+   "deadline": null,
+   "group": "代码与Token",
+   "url": "https://berget.ai/en/pricing",
+   "verified_at": "2026-12-29",
+   "notes": "官方定价页与文档核实5欧元起始credits与套餐门槛；绑卡口径官方两处冲突。"
+  },
+  {
+   "id": "modal-starter",
+   "name": "Modal Starter每月$30算力",
+   "provider": "Modal",
+   "category": "免费算力档",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "$30/月算力credits",
+   "description": "无服务器GPU/CPU算力平台，可跑模型实验、批处理和沙箱Agent。活动内容：Starter档0美元/月，每月30美元算力credits、3席、250容器、10并发GPU、1TiB出站流量，仅抵Functions/Sandboxes算力，不抵Model API Token。",
+   "eligibility": "须绑支付方式，超额自动按秒扣费；Model API Token从首次请求即计费，不使用每月30美元算力额度。",
+   "region": "以官方页面为准",
+   "card_required": true,
+   "deadline": null,
+   "group": "代码与Token",
+   "url": "https://modal.com/pricing",
+   "verified_at": "2026-12-29",
+   "notes": "官方定价口径经2026-12-20/27/28转载核实，来源等级：转载核官方页；绑卡与Token不抵扣为官方FAQ口径。"
+  },
+  {
+   "id": "cartesia-startups-grant",
+   "name": "Cartesia创业语音额度",
+   "provider": "Cartesia",
+   "category": "创业计划",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "12个月Scale+每月800万credits",
+   "description": "语音AI平台，含Sonic文字转语音配音、Ink语音转文字和语音Agent，可给口播教程配音转写。活动内容：获批12个月Scale档，每月800万Sonic与Ink共享credits加299美元Managed Agents credits，滚动审核约1周，优惠码到账。",
+   "eligibility": "任意阶段初创可申请，学生和一次性项目个案考虑；须授权对方使用名称和logo做营销；12个月后转299美元/月，须及时取消或降档。",
+   "region": "以官方页面为准",
+   "card_required": null,
+   "deadline": null,
+   "group": "配音与语音",
+   "url": "https://www.cartesia.ai/startups",
+   "verified_at": "2026-12-29",
+   "notes": "官方cartesia.ai/startups核实额度、资格与审核；Free档另有每月2万credits。"
+  },
+  {
+   "id": "ghostdock-free-trial",
+   "name": "Ghostdock免费档与云试用",
+   "provider": "Ghostdock",
+   "category": "免费云机器",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "Free永久+云试用3天",
+   "description": "云端Linux机器平台，带CLI和MCP，可跑Agent、脚本和小服务。活动内容：Free档永久免费免绑卡，但只连自有服务器加5个静态站、不含云机器；Ghostdock Cloud可免绑卡试3天，2核4G内存40G盘，每人一次、名额有限。",
+   "eligibility": "邮箱加Passkey注册；旧转载每月200小时免费云机器为早期用户专属，新组织不再发放；试用结束7天内不买套餐机器删除。",
+   "region": "云机器在德国，以官方页面为准",
+   "card_required": false,
+   "deadline": null,
+   "group": "其他",
+   "url": "https://ghostdock.ai/",
+   "verified_at": "2026-12-29",
+   "notes": "官方docs.ghostdock.ai核实现口径，纠正2026-12-23转载的200小时免费口径，来源等级：官方文档。"
+  },
+  {
+   "id": "suno-free",
+   "name": "Suno Free每日50积分",
+   "provider": "Suno",
+   "category": "免费音乐档",
+   "audience": [
+    "new_user"
+   ],
+   "value": "50 credits/天",
+   "description": "AI作曲工具，可生成带人声歌曲，给短剧和教程试配乐、找旋律灵感。活动内容：Free档每天50 credits不结转，约5次生成10首歌，仅免费模型。",
+   "eligibility": "无月度下载额度，免费档歌曲仅限非商用且权利归Suno；商用和下载须付费档。",
+   "region": "以官方页面为准",
+   "card_required": false,
+   "deadline": null,
+   "group": "配音与语音",
+   "url": "https://suno.com/pricing",
+   "verified_at": "2026-12-29",
+   "notes": "官方定价与帮助口径经2026-12-27/28转载核实，来源等级：转载核官方页。"
   }
  ]
 }
