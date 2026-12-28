@@ -5703,6 +5703,103 @@
    "url": "https://suno.com/pricing",
    "verified_at": "2026-12-29",
    "notes": "官方定价与帮助口径经2026-12-27/28转载核实，来源等级：转载核官方页。"
+  },
+  {
+   "id": "landingai-ade-free-credits",
+   "name": "LandingAI ADE 新账号 1000 免费 credits",
+   "provider": "LandingAI",
+   "group": "代码与Token",
+   "category": "新用户额度",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "1000 credits（约 $10）",
+   "description": "文档解析与字段抽取 API，把 PDF、扫描件、表格转成 Markdown/JSON，可给脚本批量整理素材。",
+   "eligibility": "新账号自动进入 Explore 档；免绑卡。",
+   "region": "官方分美国与欧盟区，价格相同",
+   "deadline": null,
+   "card_required": false,
+   "url": "https://docs.landing.ai/ade/ade-pricing",
+   "notes": "免费 credits 建号 90 天后过期；用完可按量购买，1 credit = $0.01。",
+   "verified_at": "2026-12-29"
+  },
+  {
+   "id": "algoai360-creator-beta",
+   "name": "Algo AI 360 Creator Beta",
+   "provider": "Algo AI 360",
+   "group": "Agent与办公",
+   "category": "创作者计划",
+   "audience": [
+    "new_user"
+   ],
+   "value": "三款应用免费授权 + 起始云 credits",
+   "description": "教程与评测创作者抢先使用 Builder Bob、Alen App Studio、Dora Publishing，适合做软件教程内容。",
+   "eligibility": "申请审核，小组分批入选；须给真实反馈并披露 beta 与联盟关系。",
+   "region": "官方未公布地区限制",
+   "deadline": null,
+   "card_required": false,
+   "url": "https://algoai360.com/creator-program",
+   "notes": "credits 金额因人而异、官方未公布；公开发布须等官方放行。",
+   "verified_at": "2026-12-29"
+  },
+  {
+   "id": "creatify-ai-creators-waitlist",
+   "name": "Creatify AI Creators 私测 waitlist",
+   "provider": "Creatify",
+   "group": "生视频",
+   "category": "抢先注册/waitlist",
+   "audience": [
+    "new_user"
+   ],
+   "value": "私测资格（免费额度未公布）",
+   "description": "AI 广告与社媒短视频创作者工具，可自动生成带数字人或产品展示的推广短视频并分发到社媒账号，适合批量做带货与品牌推广素材；目前为 private beta，申请进入 waitlist 后等邮件邀请。",
+   "eligibility": "桌面端登录后在 Apps 内 Apply，填社媒账号与邮箱排队。",
+   "region": "官方未公布地区限制",
+   "deadline": null,
+   "card_required": false,
+   "url": "https://help.creatify.ai/en/articles/19151567-apply-for-early-access-to-ai-creators",
+   "notes": "private beta，申请只是进 waitlist，不保证立即开通。",
+   "verified_at": "2026-12-29"
+  },
+  {
+   "id": "aigc-asia-zopia-minimax-credits",
+   "name": "全球高校 AIGC 大赛 Zopia×MiniMax 积分",
+   "provider": "AIGC ASIA / Zopia / MiniMax",
+   "group": "生视频",
+   "category": "赛事积分",
+   "audience": [
+    "student"
+   ],
+   "value": "三期累计最高 3000 积分",
+   "description": "AI 创作平台积分，可生成图片与视频素材；每期 200 通用积分 + 800 MiniMax 专属积分。",
+   "eligibility": "完成赛事报名并填学校等参赛资料；每期重新领取。",
+   "region": "中国大陆手机号或邮箱，港澳及海外可用邮箱",
+   "deadline": null,
+   "card_required": false,
+   "url": "https://www.aigcasia.org/columns/article-0ed8a6da-6a71-4e71-84db-c2a0d52ffbcb",
+   "notes": "每期积分到期失效、不结转不补领；三期具体日期见官方配图。",
+   "verified_at": "2026-12-29"
+  },
+  {
+   "id": "cloudinary-free-plan",
+   "name": "Cloudinary Free 每月 25 credits",
+   "provider": "Cloudinary",
+   "group": "其他",
+   "category": "常驻免费档",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "每月 25 credits",
+   "description": "图片与视频管理、裁剪变换、转码压缩与 CDN 分发 API，可给网站或小应用托管封面图、教程截图和短视频素材，自动生成不同尺寸版本；Free 档每月 25 credits 共享用于变换、存储与带宽。",
+   "eligibility": "注册即可，免绑卡；3 用户 1 账号。",
+   "region": "官方未公布地区限制",
+   "deadline": null,
+   "card_required": false,
+   "url": "https://cloudinary.com/pricing",
+   "notes": "1 credit 约 1000 次变换或 1GB 存储或 1GB 带宽，共享扣除。",
+   "verified_at": "2026-12-29"
   }
  ]
 }
