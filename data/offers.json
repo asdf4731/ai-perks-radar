@@ -5544,6 +5544,66 @@
    "url": "https://instabox.sh/docs/account/pricing",
    "value": "4核8G云机器免费档",
    "verified_at": "2026-12-29"
+  },
+  {
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "card_required": false,
+   "category": "开发者伙伴计划",
+   "group": "代码与Token",
+   "deadline": null,
+   "description": "MiniMax模型API与编程Agent的开发者伙伴计划，Token额度可用于写脚本、做Agent和创意工具。活动内容：获批可抢先体验新模型、获得项目Token支持并直连MiniMax团队；粉丝量不是决定因素。",
+   "eligibility": "填18题申请表，须提供MiniMax API平台Group ID和一个可公开打开的作品链接；仅入选者收到通知。Token数量、名额和截止日期官方未公布。",
+   "id": "minimax-developer-partner",
+   "name": "MiniMax Developer Partner Program",
+   "notes": "2026-11-29开放，2026-12-26 X帖再招募，2026-12-27报道转载；官方申请页未直读，个别伙伴临时Build档为转载口径。 转载数字官方未确认。",
+   "provider": "MiniMax",
+   "region": "申请表填写城市与国家，未公布排除地区名单",
+   "url": "https://platform.minimax.io",
+   "value": "项目Token支持+新模型抢先",
+   "verified_at": "2026-12-29"
+  },
+  {
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "card_required": false,
+   "category": "免费API额度",
+   "group": "代码与Token",
+   "deadline": "2027-01-01",
+   "description": "多模型API网关，可接脚本和Agent写代码、改稿。活动内容：每日免费Token免绑卡，加入官方Discord服务器的Discord登录每天DeepSeek 2000万、Qwen 500万、Inkling 50万；Google/GitHub登录为400万/100万/10万，邮箱登录200万/50万/5万。",
+   "eligibility": "按登录方式分档；2027-01-01 00:00 UTC起免费额大幅下调（Discord档DeepSeek降至100万/天）。去拒绝版本输出合规自担，勿发送敏感内容；免费额用完后可能扣账户余额。",
+   "id": "quotum-free-tokens",
+   "name": "quotum 每日免费Token",
+   "notes": "官方quotum.org/docs/free核实分档与2027-01-01下调时间；平台推广加密代币，领免费额度无需购买，注意风险。",
+   "provider": "quotum",
+   "region": "以官方页面为准",
+   "url": "https://quotum.org/docs/free",
+   "value": "最高2000万Token/天（至2027-01-01）",
+   "verified_at": "2026-12-29"
+  },
+  {
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "card_required": false,
+   "category": "免费语音档",
+   "group": "配音与语音",
+   "deadline": null,
+   "description": "AI语音API平台，含文字转语音配音、语音转文字、聊天与记忆，可给口播和教程配音、转写素材。活动内容：Free档每月3000 credits免绑卡，1 credit等于1个TTS字符，约可做3000字配音或120分钟转写。",
+   "eligibility": "Free档仅个人/测试用途，不可商用；credits每月重置不结转，Free档不可充值，TTS并发1、STT并发2。",
+   "id": "60db-free",
+   "name": "60db Free语音档",
+   "notes": "官方60db.ai/pricing核实Free档3000 credits/月、免绑卡与个人用途限制；商用须付费档。",
+   "provider": "60db",
+   "region": "以官方页面为准",
+   "url": "https://60db.ai/pricing",
+   "value": "3000 credits/月",
+   "verified_at": "2026-12-29"
   }
  ]
 }
