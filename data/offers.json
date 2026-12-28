@@ -5352,6 +5352,120 @@
    "url": "https://pocketagent.to",
    "verified_at": "2026-12-29",
    "notes": "聚合站 2026-12-23 查官方页转载，waitlist 排位约 1428 为当时快照；定价/绑卡未确认。（转载口径，官方未确认）"
+  },
+  {
+   "id": "meoo-super-creator",
+   "name": "秒悟Meoo超级创作者激励计划送1个月Max",
+   "provider": "阿里云Meoo",
+   "category": "创作者计划",
+   "group": "代码与Token",
+   "audience": [
+    "developer"
+   ],
+   "value": "入选送1个月Max：20万订阅积分+每日登录2000，月最高26万积分",
+   "description": "秒悟Meoo是AI应用搭建平台，积分可调语言、图像、视频、语音模型做小应用和素材。活动内容：凭已有原创作品申请超级创作者激励计划，入选赠1个月Max个人版会员、专人项目导入指导，优秀作品有官方推广机会，每人限领一次。",
+   "eligibility": "作品须可正常访问，并有真实用户、商业收入或持续更新记录任一证明；申请表附作品链接、简介与证明截图，审核约7个工作日。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://meoo.aliyun.com",
+   "verified_at": "2026-12-29",
+   "notes": "凤凰网2026-12-28转载官方公告，官方活动页未直读。（转载口径，官方未确认）"
+  },
+  {
+   "id": "ai9app-creator-program",
+   "name": "AI9app AI Creator Program创作者接单waitlist",
+   "provider": "AI9app",
+   "category": "创作者计划/Waitlist",
+   "group": "生视频",
+   "audience": [
+    "new_user"
+   ],
+   "value": "early access免费加入waitlist，上架服务接客户单",
+   "description": "AI9app是AI图片/视频创作与资源交易平台。活动内容：AI Creator Program早期访问开放waitlist，获批后可上架短剧、广告、电商视频、Agent技能等服务并自定价格接单，标准单由客户直付创作者。",
+   "eligibility": "登录后提交简介、社交/作品集链接与样例，人工审核分批放行；未见粉丝门槛，样片生成credits自备。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://ai9app.io",
+   "verified_at": "2026-12-29",
+   "notes": "转载2026-12-28引官方计划页，官方页未直读。（转载口径，官方未确认）"
+  },
+  {
+   "id": "isaacus-100-credits",
+   "name": "Isaacus新用户$100 API credits（须绑卡）",
+   "provider": "Isaacus",
+   "category": "新用户额度",
+   "group": "代码与Token",
+   "audience": [
+    "developer"
+   ],
+   "value": "绑支付方式得$100 credits，2个月内用完",
+   "description": "Isaacus提供法律文本嵌入、重排、抽取与分类模型API，可给脚本做文档检索和分类。活动内容：新用户添加支付方式后立即得$100免费credits；另有创业计划可申请$5000 credits（4个月）加12个月用量5折。",
+   "eligibility": "新API用户，须先绑支付方式；credits须2个月内用完，超额按Token计费。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": true,
+   "deadline": null,
+   "url": "https://isaacus.com/pricing",
+   "verified_at": "2026-12-29",
+   "notes": "官方pricing页经2026-12-10/28转载核实。（转载口径，官方未确认）"
+  },
+  {
+   "id": "articul8-bivia-1b",
+   "name": "Articul8 Bivia前10000名10亿免费Token",
+   "provider": "Articul8",
+   "category": "限量免费额度",
+   "group": "代码与Token",
+   "audience": [
+    "developer"
+   ],
+   "value": "10亿输入Token免费免绑卡，约值$42",
+   "description": "Bivia是多模态决策模型API，读文本、图片、PDF、音视频后返回结构化判断（分类、审核、路由），不生成文章，可给Agent省大模型额度。活动内容：前10000名早期用户得10亿输入Token免费，无订阅无绑卡。",
+   "eligibility": "在官方Bivia页领取免费API key；剩余名额与有效期官方未公布，先到先得。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.articul8.ai/bivia",
+   "verified_at": "2026-12-29",
+   "notes": "官方articul8.ai/bivia核实，2026-12-16发布Bivia Bits。"
+  },
+  {
+   "id": "acecloud-200-credits",
+   "name": "AceCloud新用户约$200云/GPU credits",
+   "provider": "AceCloud",
+   "category": "新用户额度",
+   "group": "其他",
+   "audience": [
+    "developer"
+   ],
+   "value": "₹20000约$200 credits免绑卡，有效期口径冲突",
+   "description": "AceCloud是GPU与云计算平台，credits可开GPU实例跑模型实验、渲染或部署服务。活动内容：新用户得₹20000（国际账号约$200）免费credits，免绑卡领取。",
+   "eligibility": "新账号；FAQ口径30天有效，计费政策口径首个项目订单后到账、建号7天有效且可能须KYC，按较短口径规划。",
+   "region": "数据中心以印度为主，国际账号约$200，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://acecloud.ai/faqs/",
+   "verified_at": "2026-12-29",
+   "notes": "官方acecloud.ai FAQ与GPU页核实，2026-12-28聚合站复核；有效期口径冲突。"
+  },
+  {
+   "id": "flyio-hackmas-2026",
+   "name": "Fly.io Hack-mas 2026 Agent黑客松",
+   "provider": "Fly.io",
+   "category": "黑客松",
+   "group": "Agent与办公",
+   "audience": [
+    "developer"
+   ],
+   "value": "奖金$2500/$1500/$1000加伙伴奖，算力Free档覆盖",
+   "description": "Fly.io是云部署平台。活动内容：Hack-mas假期黑客松做一个跑在Fly Sprite上的个人Agent并接至少一个Sprites连接器，提交代码与演示链接，伙伴奖含Box $1500、Deepgram创业计划名额等。",
+   "eligibility": "2026-12-26至2027-01-01午夜PST提交，每人一件；$1欢迎额度免绑卡，之后$5月用量须绑卡，模型订阅自备。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": true,
+   "deadline": "2027-01-01",
+   "url": "https://fly.io/hackmas/",
+   "verified_at": "2026-12-29",
+   "notes": "官方fly.io/hackmas核实。"
   }
  ]
 }
