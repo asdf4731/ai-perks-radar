@@ -5105,6 +5105,196 @@
    "url": "https://platform.moss.cn",
    "verified_at": "2026-12-28",
    "notes": "聚合报告2026-12-28核实口径，官方页未直读。（转载口径） 官方未确认数字以官方页面为准。"
+  },
+  {
+   "id": "talking-avatar-startup-60k",
+   "name": "Talking Avatar 创业计划 60000 分钟",
+   "provider": "Talking Avatar",
+   "category": "创业计划",
+   "group": "配音与语音",
+   "audience": [
+    "developer"
+   ],
+   "value": "获批每月20000分钟数字人额度、连发3个月共60000分钟；新账号另送$1 credits免绑卡",
+   "description": "Talking Avatar 是给语音 Agent 加一张会实时说话的真人脸的 API（数字人口播），额度可做口播/教程讲解数字人。活动内容：创业计划面向20人以内、正在做语音 AI Agent 的团队，获批后每月往按量付费账号加20000分钟、连加3个月；须用公司域名邮箱注册并选按量付费（非月付套餐），每家公司申请一次，人工审核邮件回复。普通新账号另送$1 credits免绑卡（约50分钟数字人或16分钟语音Agent），去水印另收费以官网为准。",
+   "eligibility": "20人以内做语音AI Agent的团队，公司域名邮箱+按量付费账号，填表审核。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://talking-avatar.dev/pricing",
+   "verified_at": "2026-12-28",
+   "notes": "官方 pricing 页核实$1赠额（2026-12-20价）；60000分钟为官方 startup-program 页经2026-12-24/27多源核实转载，绑卡要求官方未注明。（转载口径，官方未确认）"
+  },
+  {
+   "id": "fal-startup-program",
+   "name": "fal 创业计划 $1000→$5000 credits",
+   "provider": "fal",
+   "category": "创业计划",
+   "group": "生视频",
+   "audience": [
+    "developer"
+   ],
+   "value": "获批先得$1000生成credits，月消费达$1000升$2500、达$2500升$5000",
+   "description": "fal 是图片/视频/音频模型 API 聚合平台，credits 可批量生图生视频做短剧镜头。活动内容：欧洲与亚洲团队、生成式媒体是产品核心、且有真实用户/收入或机构投资背书可申请，获批先得$1000 credits，之后按在 fal 的月消费阶梯补到$2500/$5000；须先建免费 fal 账号，每家公司3个月申请一次，通常有简短介绍电话。credits 有效期官方口径不一致（条款90天、文档FAQ称1周到1年），以发放时为准。",
+   "eligibility": "欧亚团队+真实牵引力或机构投资，填表申请+介绍电话。",
+   "region": "欧洲与亚洲团队。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://fal.ai/startup-program",
+   "verified_at": "2026-12-28",
+   "notes": "官方 fal.ai/startup-program 核实（2026-12-28聚合站复核一致）。"
+  },
+  {
+   "id": "deapi-signup-5",
+   "name": "deAPI 新账号 $5 credits（须验卡）",
+   "provider": "deAPI",
+   "category": "新用户福利",
+   "group": "生图",
+   "audience": [
+    "developer"
+   ],
+   "value": "新账号$5 credits，须 Stripe 验卡解锁（不扣费），解锁后30天有效",
+   "description": "deAPI 是图片/视频/语音模型 API 聚合（按次付费），credits 可生图、生视频、转写做素材。活动内容：新账号注册即分配$5欢迎额度，但须在后台用 Stripe 完成卡验证（3D Secure、不扣费）或首次充值才解锁；解锁后30天有效，免费档限速约3次/分钟、100次/天。注意这是绑卡验证项，自动充值开关勿误开。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": true,
+   "deadline": null,
+   "url": "https://deapi.ai/lp/en/free-image-generation-api",
+   "verified_at": "2026-12-28",
+   "notes": "官方 deapi.ai 与 docs.deapi.ai/quickstart 核实（2026-12-03更新）。"
+  },
+  {
+   "id": "mux-free-plan",
+   "name": "Mux 免费档每月10万分钟",
+   "provider": "Mux",
+   "category": "免费档/开源",
+   "group": "生视频",
+   "audience": [
+    "developer"
+   ],
+   "value": "Free档每月100000分钟视频分发+100000 Mux Robots AI units，免绑卡",
+   "description": "Mux 是视频上传/存储/播放与 AI 工作流（字幕翻译、摘要、审核）基础设施，免费额度可托管作品集视频并自动生成字幕摘要。活动内容：Free档$0免绑卡，每月100000分钟分发+100000 Robots units，最多存10条点播视频（无直播）；按量档另有每月$20用量credits但须绑卡。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.mux.com/pricing",
+   "verified_at": "2026-12-28",
+   "notes": "官方 mux.com/pricing 核实（2026-12-28聚合站复核一致）。"
+  },
+  {
+   "id": "ultralytics-signup-credit",
+   "name": "Ultralytics 注册送 $5/$25 credits",
+   "provider": "Ultralytics",
+   "category": "新用户福利",
+   "group": "其他",
+   "audience": [
+    "developer"
+   ],
+   "value": "个人邮箱注册$5、验证公司邮箱共$25云GPU训练credits，不过期免绑卡",
+   "description": "Ultralytics Platform 是 YOLO 视觉模型训练/部署平台，credits 可在云GPU上训练目标检测模型（可做素材自动打标/画面识别）。活动内容：Free档新账号送$5 credits，验证公司域名邮箱再补$20共$25，赠额不过期；拉新好友充值满$20双方各得$10。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://docs.ultralytics.com/platform/account/billing",
+   "verified_at": "2026-12-28",
+   "notes": "官方 docs.ultralytics.com 计费页核实。"
+  },
+  {
+   "id": "moondream-free-5",
+   "name": "Moondream 免费档每月 $5 credits",
+   "provider": "Moondream",
+   "category": "免费档/开源",
+   "group": "代码与Token",
+   "audience": [
+    "developer"
+   ],
+   "value": "Free档每月$5用量credits免绑卡，视觉模型API看图问答/检测/分割",
+   "description": "Moondream 是视觉语言模型 API（看图问答、目标检测、分割、描述），credits 可给脚本批量理解图片素材。活动内容：Free档$0/月、1席位个人工作区，每月送$5用量credits免绑卡，云端按Token计价（输入约$0.30/百万、输出$1.00/百万口径），限速约2次/秒。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://moondream.ai/pricing",
+   "verified_at": "2026-12-28",
+   "notes": "官方 moondream.ai/pricing 核实。"
+  },
+  {
+   "id": "tripo-free-plan",
+   "name": "Tripo 免费档每月200 credits",
+   "provider": "Tripo AI",
+   "category": "免费档/开源",
+   "group": "生图",
+   "audience": [
+    "new_user"
+   ],
+   "value": "Free档每月200 credits约13个3D模型，免绑卡，公开模型不可商用",
+   "description": "Tripo 是文字/图片生成3D模型工具，credits 可做短剧道具角色3D素材。活动内容：永久Free档免绑卡每月200 credits（约13个模型），1并发、存10个模型、每月下载H2.5模型15次；免费产出为公开模型、不可商用。与已收录 Tripo TRIPOTHON 25000 credits 报名和支付宝3天300积分为不同入口。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.tripo3d.ai/help/billing/free-plan-features-and-trial-information",
+   "verified_at": "2026-12-28",
+   "notes": "官方 tripo3d.ai 帮助页核实。"
+  },
+  {
+   "id": "moya-early-beta",
+   "name": "Moya Mac桌面Agent免费内测",
+   "provider": "Moya",
+   "category": "新 Agent 抢先注册",
+   "group": "Agent与办公",
+   "audience": [
+    "new_user"
+   ],
+   "value": "early beta免费，邮箱排队邀请，须Apple silicon Mac+自备OpenAI账号",
+   "description": "Moya 是 Mac 桌面 Agent，能读当前窗口和已连接文件夹直接答疑办事，免去复制粘贴喂上下文。活动内容：2026-12-27上线 Product Hunt，early beta 免费、邮箱排队分批发下载链接；须 Apple silicon、macOS 15.5+、4GB空闲内存，并登录自有 OpenAI 账号（用量走自己账号、无额外订阅费）。",
+   "eligibility": "留邮箱排队，分批邀请。",
+   "region": "转载口径称美国Apple silicon Mac，官方未公布地区名单。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://moya-ai.com/",
+   "verified_at": "2026-12-28",
+   "notes": "官方 moya-ai.com 核实；上线日期为2026-12-28转载。（转载口径，官方未确认）"
+  },
+  {
+   "id": "moteos-free-beta",
+   "name": "MoteOS 免费档每月150 credits（邀请制Beta）",
+   "provider": "MoteOS",
+   "category": "新 Agent 抢先注册",
+   "group": "Agent与办公",
+   "audience": [
+    "new_user"
+   ],
+   "value": "Free档$0每月150 credits+每日签到5 credits，Beta期邀请制",
+   "description": "MoteOS 是与 AI Agent 共享的云桌面（浏览器/Office/VS Code），credits 可让Agent代操作网页与文档。活动内容：Beta期邀请制，Free档每月150 credits、每日签到再得5 credits、单任务最长1小时，用自有AI key有折扣；Mac须Apple silicon、Windows/Android亦有客户端。",
+   "eligibility": "Beta邀请制，获取方式以官网为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://moteos.ai/",
+   "verified_at": "2026-12-28",
+   "notes": "官方 moteos.ai 首页口径经2026-12-28检索核实，邀请获取方式未公布。"
+  },
+  {
+   "id": "roboflow-free-tier",
+   "name": "Roboflow 免费档每月10 credits",
+   "provider": "Roboflow",
+   "category": "免费档/开源",
+   "group": "其他",
+   "audience": [
+    "developer"
+   ],
+   "value": "Free档每月10 credits（官方口径约训30个模型或8万次推理）",
+   "description": "Roboflow 是计算机视觉模型训练/部署平台，credits 可训练检测模型给素材自动打标。活动内容：Free档$0每月10 credits，面向个人与创业团队；研究计划申请档每月50 credits（须申请）。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://roboflow.com",
+   "verified_at": "2026-12-28",
+   "notes": "聚合站2026-12-25/28核厂商页转载，官方页未直读。（转载口径）（转载口径，官方未确认）"
   }
  ]
 }
