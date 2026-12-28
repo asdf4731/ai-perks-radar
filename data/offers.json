@@ -5466,6 +5466,84 @@
    "url": "https://fly.io/hackmas/",
    "verified_at": "2026-12-29",
    "notes": "官方fly.io/hackmas核实。"
+  },
+  {
+   "audience": [
+    "new_user"
+   ],
+   "card_required": false,
+   "category": "邀请制/创作者",
+   "group": "生视频",
+   "deadline": null,
+   "description": "AI影视制作平台，把剧本拆成选角、服装、化妆、美术、摄影灯光、分镜六个部门Agent，可做短剧前期筹备与分镜。活动内容：邀请制面向影视专业人士，成员可邀同行，官网可申请/waitlist；新工作区200免费credits免绑卡。",
+   "eligibility": "影视专业人士邀请或官网申请审核；无公开邀请码库存。",
+   "id": "stanislavsky-invite",
+   "name": "Stanislavsky 邀请制+200 credits",
+   "notes": "官方changelog 2026-12-25核实200 credits与waitlist；邀请制为2026-12-09 Deadline转载口径。付费$24/月/应用起，截止未公布。 转载数字官方未确认。",
+   "provider": "Stanislavsky",
+   "region": "以官方页面为准",
+   "url": "https://www.stanislavsky.ai/changelog",
+   "value": "200免费credits",
+   "verified_at": "2026-12-29"
+  },
+  {
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "card_required": false,
+   "category": "邀请制Beta",
+   "group": "Agent与办公",
+   "deadline": null,
+   "description": "给AI Agent的真实邮箱/MCP服务，可让Agent收发邮件办事。活动内容：invite-only beta免费搭建测试，正式套餐$19/月起。",
+   "eligibility": "邀请制beta，托管注册未公开；成员是否发放邀请码未确认。",
+   "id": "emailplane-beta",
+   "name": "eMailPlane 邀请制Beta",
+   "notes": "聚合站2026-12-28上榜、2026-11-21转载口径，官方页未直读；免绑卡为转载口径。 转载数字官方未确认。",
+   "provider": "eMailPlane",
+   "region": "以官方页面为准",
+   "url": "https://emailplane.com",
+   "value": "Beta免费测试",
+   "verified_at": "2026-12-29"
+  },
+  {
+   "audience": [
+    "new_user"
+   ],
+   "card_required": false,
+   "category": "邀请制Beta",
+   "group": "Agent与办公",
+   "deadline": null,
+   "description": "Mac/iPhone个人智能助理，汇总屏幕活动、会议录音与Gmail主动推送决策卡，可帮跟进事项。活动内容：免费invite-only Private Beta，邀请码或申请批准进入，成员可邀1位朋友。",
+   "eligibility": "仅Mac+iPhone，无Windows/Android/网页版。",
+   "id": "jdoe-private-beta",
+   "name": "J.Doe Private Beta",
+   "notes": "聚合站2026-12-28上榜，beta开放为2026-11-17转载口径，官方页未直读。 转载数字官方未确认。",
+   "provider": "J.Doe",
+   "region": "以官方页面为准",
+   "url": "https://myjdoe.com",
+   "value": "Private Beta免费",
+   "verified_at": "2026-12-29"
+  },
+  {
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "card_required": true,
+   "category": "免费云机器",
+   "group": "其他",
+   "deadline": null,
+   "description": "云端Linux机器，可跑Agent、脚本与自动化。活动内容：Free档1台4核8G、20G盘、每月100G出站流量，$0；空闲30分钟自动暂停，单轮运行120~480分钟。",
+   "eligibility": "2026-12-23起新免费账号建首台机器前须绑卡验证（不扣费口径）；旧免绑卡说法已过期。",
+   "id": "instabox-free",
+   "name": "InstaBox Free云机器",
+   "notes": "官方定价文档2026-12-28查核实Free档规格与新账号绑卡要求；常驻免费档，规则可变。",
+   "provider": "InstaBox",
+   "region": "以官方页面为准",
+   "url": "https://instabox.sh/docs/account/pricing",
+   "value": "4核8G云机器免费档",
+   "verified_at": "2026-12-29"
   }
  ]
 }
