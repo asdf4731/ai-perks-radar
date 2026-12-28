@@ -1,10 +1,20 @@
 # 🛰️ AI 福利雷达 · ai-perks-radar
 
-只聚合**官方** AI 工具福利与扶持计划：免费订阅、送积分、学生优惠、开源维护者计划、新 Agent 抢先注册、拉新奖励。
+[English](README.en.md) · **在线版：https://asdf4731.github.io/ai-perks-radar/**
 
-每条活动都标注：价值、资格、地区限制、是否绑卡、截止倒计时、官方链接、核实日期。差异化在于**官方来源核实 + 资格自查 + Agent Skill**，不收中转站、共享账号和来路不明的「免费额度」。
+聚合 AI 工具的福利与扶持计划：免费订阅、送积分/额度、学生优惠、开源维护者计划、创作者计划、新 Agent 抢先注册、拉新奖励。每条都完整说明**用途**（工具是干什么的、额度能拿来做什么）和**活动内容**，并标注价值、资格、地区限制、是否绑卡、截止时间、链接与核实日期，面向各国读者。
 
-> 截图占位：发布前把首页截图放到 `docs/screenshot.png` 并在这里引用：`![截图](docs/screenshot.png)`
+当前收录 **160 条**（数据更新于 2026-12-28），持续更新：监控到新活动或条款变化时增补，确认过期的条目移除。
+
+## 来源与可信度
+
+我们不声称每条都已官方确认，而是按来源分级、如实标注：
+
+- **官方核实**：已打开厂商官方页面/条款核对，`verified_at` 为核实日期，链接指向厂商自有域名。
+- **转载口径**：来自公开帖子、聚合站或媒体转载，官方页面尚未直读确认。这类条目在 `notes` 中明确标注「转载口径，官方未确认」，数字可能不准确。
+- 无论哪一级，**活动条款、资格、地区与截止时间一律以官方页面为准**；领取前请自行阅读官方条款，特别注意地区排除、绑卡与自动续费。
+
+不收：中转站/镜像站额度、共享账号、拼车、来路不明的优惠码。
 
 ## 功能
 
@@ -31,6 +41,8 @@ python3 -m http.server 8000
 node scripts/validate.mjs
 ```
 
+校验会检查字段完整性并给出质量警告（如描述过短、转载条目未标注来源等级、绑卡/截止未知条数），警告不阻断，错误才失败。
+
 ## 数据格式
 
 活动数据在 [`data/offers.json`](data/offers.json)，结构为 `{ "updated_at": "YYYY-MM-DD", "offers": [ ... ] }`，每条活动字段：
@@ -43,18 +55,23 @@ node scripts/validate.mjs
 | `category` | string | 分类，如「开源维护者计划」「学生优惠」 |
 | `audience` | string[] | 适用身份：`maintainer` / `student` / `new_user` / `developer` |
 | `value` | string | 价值描述，如「6 个月 ChatGPT Pro」 |
-| `description` | string | 一句话说明 |
+| `description` | string | 完整用途说明：工具干什么、额度能做什么、活动内容 |
 | `eligibility` | string | 资格要求 |
-| `region` | string | 地区限制（务必写清排除地区） |
-| `card_required` | boolean \| null | 是否需要绑卡；不确定填 `null` |
+| `region` | string | 地区限制（如实写清排除地区，不替读者判断） |
+| `card_required` | boolean \| null | 是否需要绑卡；不确定填 `null` 并在 notes 说明 |
 | `deadline` | string \| null | ISO 时间（如 `2026-12-31T23:59:59Z`）；长期/不明填 `null` 并在 notes 说明 |
-| `url` | string | **官方链接**（厂商自有域名） |
+| `url` | string | 厂商自有域名链接，优先官方活动页 |
 | `verified_at` | string | 核实日期 `YYYY-MM-DD` |
-| `notes` | string | 注意事项：自动续费、过期规则、名额上限等 |
+| `notes` | string | 注意事项与来源等级：自动续费、过期规则、名额上限、转载标注等 |
 
 ## 如何贡献
 
-发现新的官方活动，或某条活动条款变了？欢迎提 PR，详见 [CONTRIBUTING.md](CONTRIBUTING.md)。原则只有一条：**只收官方活动，链接必须是厂商自有域名，条款以官方页面为准。**
+发现新活动、条款变化或过期信息？欢迎提 PR 或开 Issue，详见 [CONTRIBUTING.md](CONTRIBUTING.md)。原则：
+
+1. 链接必须是厂商自有域名，优先官方活动页，不要贴带个人邀请码/返佣参数的链接。
+2. 官方核实过的写明核实日期；只是转载消息的，在 `notes` 标注「转载口径，官方未确认」并注明来源与日期。
+3. 地区、资格、绑卡、截止如实填写，不确定的填 `null` 并说明，不要猜。
+4. 改完跑 `node scripts/validate.mjs`，更新顶层 `updated_at`。
 
 ## 免责声明
 

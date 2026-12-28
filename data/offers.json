@@ -45,7 +45,7 @@
       "card_required": false,
       "category": "开源维护者计划",
       "deadline": null,
-      "description": "受欢迎的开源仓库维护者和认证教师可免费使用 Copilot Pro，资格每月复核。",
+      "description": "受欢迎的开源仓库维护者和认证教师可免费使用 Copilot Pro，资格每月复核。活动内容：Copilot Pro 免费（标价 $10/月，含每月 AI Credits）。",
       "eligibility": "热门开源仓库的维护者；GitHub 未公布 Star/下载量门槛，以账号 Copilot 设置页是否显示资格为准。",
       "id": "github-copilot-pro-maintainer",
       "name": "Copilot Pro 维护者免费",
@@ -83,7 +83,7 @@
       "card_required": true,
       "category": "新用户福利",
       "deadline": null,
-      "description": "首次从 Free 升级任意付费档，当月剩余时间免费，另送 500 trial credits。",
+      "description": "首次从 Free 升级任意付费档，当月剩余时间免费，另送 500 trial credits。活动内容：升级当月剩余时间免费 + 500 trial credits（12 个月有效）。",
       "eligibility": "首次升级的个人用户（社交或 Builder ID 登录）。月初升级免费时间最长。",
       "id": "kiro-first-upgrade-trial",
       "name": "Kiro 首升送 500 trial credits",
@@ -121,7 +121,7 @@
       "card_required": false,
       "category": "开源维护者计划",
       "deadline": null,
-      "description": "公开仓库可免费使用 CodeRabbit 的 PR 评审（Team 档功能），无时间限制。",
+      "description": "公开仓库可免费使用 CodeRabbit 的 PR 评审（Team 档功能），无时间限制。活动内容：公开仓库 AI 代码评审免费（Team 功能）。",
       "eligibility": "公开的 GitHub/GitLab 等仓库；限流随项目热度变化，低 Star 仓库需手动触发评审。",
       "id": "coderabbit-oss-free",
       "name": "CodeRabbit 开源免费评审",
@@ -158,7 +158,7 @@
       "card_required": true,
       "category": "限时免费订阅",
       "deadline": null,
-      "description": "符合资格的账号新建 Business 工作区，首月免费，次月起 $25/席位/月自动续费。",
+      "description": "符合资格的账号新建 Business 工作区，首月免费，次月起 $25/席位/月自动续费。活动内容：首月 $0（1 个 Standard 席位 $25，或受邀账号最多 5 席位）。",
       "eligibility": "定向优惠：需在 ChatGPT 内看到试用入口、收到邮件邀请，或通过优惠链接且账号通过资格校验（近期有付费计划的账号通常不符合）。资格以账号实际显示为准。",
       "id": "chatgpt-business-first-month",
       "name": "ChatGPT Business 首月免费",
@@ -252,7 +252,7 @@
       "card_required": false,
       "category": "开源维护者计划",
       "deadline": null,
-      "description": "使用 OSI 批准许可证的非商业开源项目可申请免费使用 Greptile AI PR 评审。",
+      "description": "使用 OSI 批准许可证的非商业开源项目可申请免费使用 Greptile AI PR 评审。活动内容：AI 代码评审免费（合格开源项目）。",
       "eligibility": "公开的 GitHub/GitLab 项目，OSI 许可证，非商业；需申请审核。",
       "id": "greptile-oss-free",
       "name": "Greptile 开源免费",
@@ -456,7 +456,7 @@
         "new_user"
       ],
       "value": "付费档用量按 50% 计",
-      "description": "Claude 是通用大模型助手，可写文案、脚本、代码和做分析；活动期同样用量只扣一半额度。",
+      "description": "Claude 是通用大模型助手，可写文案、脚本、代码和做分析；活动期同样用量只扣一半额度。活动内容：付费档用量按 50% 计。",
       "eligibility": "Claude 付费档用户。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -474,7 +474,7 @@
         "new_user"
       ],
       "value": "每周 $500 推广额度（24 小时上限 $75）",
-      "description": "Duet 是 Claude 的推广/协作功能，额度可用于推广相关 AI 调用。",
+      "description": "Duet 是 Claude 的推广/协作功能，额度可用于推广相关 AI 调用。活动内容：每周 $500 推广额度（24 小时上限 $75）。",
       "eligibility": "付费档用户。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -546,14 +546,14 @@
         "developer"
       ],
       "value": "最高用量档 + Gemini 4 Argon 免费 6 个月",
-      "description": "面向科研人员的编程 Agent 扶持，额度可用于研究代码、数据分析和实验自动化。",
+      "description": "面向科研人员的编程 Agent 扶持，额度可用于研究代码、数据分析和实验自动化。活动内容：最高用量档 + Gemini 4 Argon 免费 6 个月。",
       "eligibility": "限 10,000 名大学/非营利/国家实验室科研人员申请。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://antigravity.google",
       "verified_at": "2026-12-28",
-      "notes": "官方 2026-10-13 宣布经转载整理。"
+      "notes": "官方 2026-10-13 宣布经转载整理。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "qoder-international-first-month",
@@ -564,7 +564,7 @@
         "developer"
       ],
       "value": "首月 Lite $4.9 / Pro $9.9 / Pro+ 双倍 Credits",
-      "description": "Qoder 是 AI 编程工具，可写代码、改脚本和理解项目；首月优惠降低付费档试用成本。",
+      "description": "Qoder 是 AI 编程工具，可写代码、改脚本和理解项目；首月优惠降低付费档试用成本。活动内容：首月 Lite $4.9 / Pro $9.9 / Pro+ 双倍 Credits。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": true,
@@ -589,7 +589,7 @@
       "deadline": "2026-12-30T23:59:59+08:00",
       "url": "https://qoder.com.cn",
       "verified_at": "2026-12-28",
-      "notes": "活动窗至 2026-12-30；每日 100 Credits 为聚合站核验口径，转载口径，官方未确认。"
+      "notes": "活动窗至 2026-12-30；每日 100 Credits 为聚合站核验口径，转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "replit-pro-free-2-months",
@@ -600,7 +600,7 @@
         "developer"
       ],
       "value": "Pro 免费 2 个月，免绑卡",
-      "description": "Replit 是在线编程和部署平台，可在浏览器写代码并上线应用；Pro 额度可用于开发和托管项目。",
+      "description": "Replit 是在线编程和部署平台，可在浏览器写代码并上线应用；Pro 额度可用于开发和托管项目。活动内容：Pro 免费 2 个月，免绑卡。",
       "eligibility": "新用户 + 企业邮箱。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
@@ -618,7 +618,7 @@
         "developer"
       ],
       "value": "首月 $10，次月续 $25",
-      "description": "Vercel 是网站和应用部署平台，套餐可用于托管网站、前端和无服务器函数。",
+      "description": "Vercel 是网站和应用部署平台，套餐可用于托管网站、前端和无服务器函数。活动内容：首月 $10，次月续 $25。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": true,
@@ -690,14 +690,14 @@
         "developer"
       ],
       "value": "新用户注册积分（1,000~2,000 口径冲突）+ 每月登录 500 + 每日签到 50；邀请双方各 500",
-      "description": "TRAE 是 AI 编程 Agent，可写代码和脚本；积分用于调用工具内模型。",
+      "description": "TRAE 是 AI 编程 Agent，可写代码和脚本；积分用于调用工具内模型。活动内容：新用户注册积分（1,000~2,000 口径冲突）+ 每月登录 500 + 每日签到 50；邀请双方各 500。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://www.trae.cn",
       "verified_at": "2026-12-28",
-      "notes": "积分数字口径冲突，转载口径，官方未确认，以客户端权益页为准。"
+      "notes": "积分数字口径冲突，转载口径，官方未确认，以客户端权益页为准。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "opencode-free-models",
@@ -731,7 +731,7 @@
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
       "deadline": "2027-01-15T23:59:59+08:00",
-      "url": "https://clixad.io",
+      "url": "https://clixad.io/docs/credits",
       "verified_at": "2026-12-28",
       "notes": "Gemini 两款免费至 2027-01-15，其余模型截止未公布；官方文档 2026-12-21 更新核实。"
     },
@@ -745,7 +745,7 @@
         "student"
       ],
       "value": "新用户 300 积分 + 学生认证 4,000 积分",
-      "description": "码道是 AI 编程助手，积分可用于代码生成、补全和问答。",
+      "description": "码道是 AI 编程助手，积分可用于代码生成、补全和问答。活动内容：新用户 300 积分 + 学生认证 4,000 积分。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -763,7 +763,7 @@
         "new_user"
       ],
       "value": "Oracle 全球 $50/人最高 $250，其余插件额度限美国",
-      "description": "ChatGPT Business 插件额度可抵扣工作区内第三方插件/连接器的使用费用。",
+      "description": "ChatGPT Business 插件额度可抵扣工作区内第三方插件/连接器的使用费用。活动内容：Oracle 全球 $50/人最高 $250，其余插件额度限美国。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "Oracle 额度全球可用；其余插件额度限美国，以官方活动页为准。",
       "card_required": null,
@@ -781,7 +781,7 @@
         "new_user"
       ],
       "value": "Plus/Business Standard 每周免费 60 分钟",
-      "description": "Skydive 是 OpenAI 的相关功能额度，每周免费分钟可用于体验该功能。",
+      "description": "Skydive 是 OpenAI 的相关功能额度，每周免费分钟可用于体验该功能。活动内容：Plus/Business Standard 每周免费 60 分钟。",
       "eligibility": "ChatGPT Plus / Business Standard 用户。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -799,14 +799,14 @@
         "developer"
       ],
       "value": "免费加入 waitlist，获邀体验新模型预览",
-      "description": "Codex 是 AI 编程 Agent，预览资格可提前体验新模型写代码和跑任务。",
+      "description": "Codex 是 AI 编程 Agent，预览资格可提前体验新模型写代码和跑任务。活动内容：免费加入 waitlist，获邀体验新模型预览。",
       "eligibility": "ChatGPT 设置 Trusted Access 内加入；获邀后需付费档 + 身份验证 + 问卷。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://openai.com/codex/",
       "verified_at": "2026-12-28",
-      "notes": "X 转载口径，官方未确认。"
+      "notes": "X 转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "claude-smb-workshop",
@@ -817,7 +817,7 @@
         "new_user"
       ],
       "value": "线上场次参会送 Claude Max 免费 1 个月",
-      "description": "面向小企业的线上工作坊，参加并获批后可免费体验一个月 Claude Max 写文案、脚本和分析。",
+      "description": "面向小企业的线上工作坊，参加并获批后可免费体验一个月 Claude Max 写文案、脚本和分析。活动内容：线上场次参会送 Claude Max 免费 1 个月。",
       "eligibility": "新 Max 用户，主办方审核 + 参会，需企业邮箱；场次 2027-01-08/25/31。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
@@ -835,14 +835,14 @@
         "new_user"
       ],
       "value": "付费档邀请新人 7 天 Pro；新人付费后邀请人得 $10 用量 credits",
-      "description": "Claude 付费用户可把 7 天 Pro 体验送给新人，新人转付费后邀请人获得用量额度。",
+      "description": "Claude 付费用户可把 7 天 Pro 体验送给新人，新人转付费后邀请人获得用量额度。活动内容：付费档邀请新人 7 天 Pro；新人付费后邀请人得 $10 用量 credits。",
       "eligibility": "Max 多 1 张 / Ultra 多 2 张，须订阅满 31 天且网页付费。",
       "region": "多国排除，以官方帮助中心名单为准。",
       "card_required": null,
       "deadline": null,
       "url": "https://claude.com",
       "verified_at": "2026-12-28",
-      "notes": "新人 7 天后自动续费扣款；Anthropic Help Center 口径经转载整理。"
+      "notes": "新人 7 天后自动续费扣款；Anthropic Help Center 口径经转载整理。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "grok-bot-double-limit",
@@ -853,7 +853,7 @@
         "new_user"
       ],
       "value": "每周用量上限翻倍",
-      "description": "Grok Bot 是 X 内的 AI Agent，翻倍后的周额度可用于更多对话和任务执行。",
+      "description": "Grok Bot 是 X 内的 AI Agent，翻倍后的周额度可用于更多对话和任务执行。活动内容：每周用量上限翻倍。",
       "eligibility": "仅含 Bot 的 Premium/Super/Ultra 个人付费档。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -896,7 +896,7 @@
       "deadline": null,
       "url": "https://aistudio.google.com",
       "verified_at": "2026-12-28",
-      "notes": "X 转载口径，官方未确认，未正式上线。"
+      "notes": "X 转载口径，官方未确认，未正式上线。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "prompt2agent-early-access",
@@ -907,7 +907,7 @@
         "developer"
       ],
       "value": "邀请制免费，1 个工作流 + 100 runs/月，免绑卡",
-      "description": "Prompt2Agent 把提示词变成自动化工作流，免费额度可跑通一个生产流程。",
+      "description": "Prompt2Agent 把提示词变成自动化工作流，免费额度可跑通一个生产流程。活动内容：邀请制免费，1 个工作流 + 100 runs/月，免绑卡。",
       "eligibility": "邀请制，须自带 Anthropic/OpenAI key。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
@@ -925,7 +925,7 @@
         "developer"
       ],
       "value": "申请获批 $100 credits",
-      "description": "OpenHands 是开源编程 Agent，额度可用于让 Agent 写代码和修 bug。",
+      "description": "OpenHands 是开源编程 Agent，额度可用于让 Agent 写代码和修 bug。活动内容：申请获批 $100 credits。",
       "eligibility": "申请审核制。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -943,7 +943,7 @@
         "developer"
       ],
       "value": "Inkling 2 Small / GLM-5.3-Flash 免费微调训练",
-      "description": "Fireworks 是模型 API 平台，免费微调可把开源模型训练成适合自己任务的版本。",
+      "description": "Fireworks 是模型 API 平台，免费微调可把开源模型训练成适合自己任务的版本。活动内容：Inkling 2 Small / GLM-5.3-Flash 免费微调训练。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -961,7 +961,7 @@
         "developer"
       ],
       "value": "新账号 $200 沙箱算力，免绑卡",
-      "description": "Daytona 提供云端沙箱环境，可运行代码和 Agent 任务，不含 GPU。",
+      "description": "Daytona 提供云端沙箱环境，可运行代码和 Agent 任务，不含 GPU。活动内容：新账号 $200 沙箱算力，免绑卡。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
@@ -979,14 +979,14 @@
         "developer"
       ],
       "value": "免绑卡 1.25 核 4G 容器 24 小时不休眠",
-      "description": "Altare 云容器可挂轻量 Agent、机器人和小站常驻运行。",
+      "description": "Altare 云容器可挂轻量 Agent、机器人和小站常驻运行。活动内容：免绑卡 1.25 核 4G 容器 24 小时不休眠。",
       "eligibility": "邮箱注册，须手机设备验证。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
       "deadline": null,
       "url": "https://altare.ai",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认；30 天不活跃暂停，不支持 Docker/systemd。"
+      "notes": "转载口径，官方未确认；30 天不活跃暂停，不支持 Docker/systemd。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "pc-place-cloud-credits",
@@ -1004,7 +1004,7 @@
       "deadline": null,
       "url": "https://pc.place",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认；须手动降配才够跑满月，闲置 1 小时休眠。"
+      "notes": "转载口径，官方未确认；须手动降配才够跑满月，闲置 1 小时休眠。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "tianyi-cloud-pc",
@@ -1015,7 +1015,7 @@
         "new_user"
       ],
       "value": "实名领 4 核 8G 云电脑免费 1 个月，OpenClaw 镜像送 2,500 万 Token",
-      "description": "天翼云电脑可常驻运行 OpenClaw 等 Agent，Token 用于调用模型做脚本和自动化。",
+      "description": "天翼云电脑可常驻运行 OpenClaw 等 Agent，Token 用于调用模型做脚本和自动化。活动内容：实名领 4 核 8G 云电脑免费 1 个月，OpenClaw 镜像送 2,500 万 Token。",
       "eligibility": "微信小程序实名领取。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
@@ -1033,7 +1033,7 @@
         "developer"
       ],
       "value": "$15 假期额度，码 GITPUSH2027，须绑卡",
-      "description": "Render 是应用托管平台，额度可部署网站、API 和 Agent 服务。",
+      "description": "Render 是应用托管平台，额度可部署网站、API 和 Agent 服务。活动内容：$15 假期额度，码 GITPUSH2027，须绑卡。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": true,
@@ -1051,7 +1051,7 @@
         "developer"
       ],
       "value": "码 CHRISTMAS2026 免费托管 3 个月，1 万名额，免绑卡",
-      "description": "Botkeep 可托管机器人、小站和轻量服务，免费期可常驻运行。",
+      "description": "Botkeep 可托管机器人、小站和轻量服务，免费期可常驻运行。活动内容：码 CHRISTMAS2026 免费托管 3 个月，1 万名额，免绑卡。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
@@ -1069,14 +1069,14 @@
         "new_user"
       ],
       "value": "邀请人与新用户各得 10 亿词元，新用户 48 小时内手动兑换",
-      "description": "Muse 是个人 AI 助手，词元额度用于对话和任务执行。",
+      "description": "Muse 是个人 AI 助手，词元额度用于对话和任务执行。活动内容：邀请人与新用户各得 10 亿词元，新用户 48 小时内手动兑换。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://muse.ai",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认，以邀请页条款为准。"
+      "notes": "转载口径，官方未确认，以邀请页条款为准。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "xiaohongshu-dots-api",
@@ -1087,7 +1087,7 @@
         "developer"
       ],
       "value": "当前免费体验，512K 上下文，60 RPM",
-      "description": "Dots 是大模型 API，可接脚本和 Agent 读长文档、写文案和做分析。",
+      "description": "Dots 是大模型 API，可接脚本和 Agent 读长文档、写文案和做分析。活动内容：当前免费体验，512K 上下文，60 RPM。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -1105,7 +1105,7 @@
         "developer"
       ],
       "value": "每周 1,000 万 Token，GitHub 登录免绑卡",
-      "description": "dl.new 提供模型 API 额度，可接编程 Agent 和脚本调用模型。",
+      "description": "dl.new 提供模型 API 额度，可接编程 Agent 和脚本调用模型。活动内容：每周 1,000 万 Token，GitHub 登录免绑卡。",
       "eligibility": "GitHub 账号登录。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
@@ -1123,7 +1123,7 @@
         "developer"
       ],
       "value": "新用户 10 亿 Token",
-      "description": "星辰 MaaS 是模型 API 平台，可调用多种大模型写文案、脚本和做问答。",
+      "description": "星辰 MaaS 是模型 API 平台，可调用多种大模型写文案、脚本和做问答。活动内容：新用户 10 亿 Token。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -1141,7 +1141,7 @@
         "developer"
       ],
       "value": "新客免费 1,000 万 + 0.1 元最高 1 亿 Token",
-      "description": "SCNet 是超算互联网模型 API，额度可调用大模型做文本任务。",
+      "description": "SCNet 是超算互联网模型 API，额度可调用大模型做文本任务。活动内容：新客免费 1,000 万 + 0.1 元最高 1 亿 Token。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -1159,7 +1159,7 @@
         "new_user"
       ],
       "value": "免费 5GB 申请体验",
-      "description": "腾讯网盘 AI 功能可对网盘文件做智能整理和问答，内测名额申请体验。",
+      "description": "腾讯网盘 AI 功能可对网盘文件做智能整理和问答，内测名额申请体验。活动内容：免费 5GB 申请体验。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -1177,7 +1177,7 @@
         "developer"
       ],
       "value": "视频模型限时 0 积分",
-      "description": "MOSS-MOVA 是音画同步视频生成模型，可生成带声音的短视频素材。",
+      "description": "MOSS-MOVA 是音画同步视频生成模型，可生成带声音的短视频素材。活动内容：视频模型限时 0 积分。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -1195,7 +1195,7 @@
         "developer"
       ],
       "value": "全模型限时免费，免绑卡",
-      "description": "Sybil 是多模型聚合 API，一个接口可调用多个开源模型聊天和写代码。",
+      "description": "Sybil 是多模型聚合 API，一个接口可调用多个开源模型聊天和写代码。活动内容：全模型限时免费，免绑卡。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
@@ -1213,7 +1213,7 @@
         "new_user"
       ],
       "value": "邀请码 300 积分 + 0.01 元 1,000 积分",
-      "description": "LobsterAI 是 Agent 平台，积分可调用模型执行任务。",
+      "description": "LobsterAI 是 Agent 平台，积分可调用模型执行任务。活动内容：邀请码 300 积分 + 0.01 元 1,000 积分。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -1231,7 +1231,7 @@
         "developer"
       ],
       "value": "新用户每模型约 100 万 Token，开通起 90 天",
-      "description": "百炼是阿里云模型 API 平台，可调用通义等模型写文案、脚本和做多模态任务。",
+      "description": "百炼是阿里云模型 API 平台，可调用通义等模型写文案、脚本和做多模态任务。活动内容：新用户每模型约 100 万 Token，开通起 90 天。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -1249,7 +1249,7 @@
         "developer"
       ],
       "value": "公测期 ¥0/月，支持 Hermes",
-      "description": "SenseNova 是国产大模型 API，可接 Agent 和脚本做文本任务。",
+      "description": "SenseNova 是国产大模型 API，可接 Agent 和脚本做文本任务。活动内容：公测期 ¥0/月，支持 Hermes。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -1285,7 +1285,7 @@
         "new_user"
       ],
       "value": "s3-pro-free 免费语音合成",
-      "description": "Fish Audio 是 AI 配音和声音克隆工具，免费档可生成口播和旁白音频。",
+      "description": "Fish Audio 是 AI 配音和声音克隆工具，免费档可生成口播和旁白音频。活动内容：s3-pro-free 免费语音合成。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -1303,7 +1303,7 @@
         "developer"
       ],
       "value": "内置模型 50 万 Token/月免费版",
-      "description": "EdgeOne Makers 可部署网站和 Agent，内置模型额度可用于站内 AI 功能。",
+      "description": "EdgeOne Makers 可部署网站和 Agent，内置模型额度可用于站内 AI 功能。活动内容：内置模型 50 万 Token/月免费版。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -1321,7 +1321,7 @@
         "developer"
       ],
       "value": "新账号 100 万 Token 免绑卡，不过期",
-      "description": "Arka 是模型 API，额度可接脚本和 Agent 做推理与编程任务。",
+      "description": "Arka 是模型 API，额度可接脚本和 Agent 做推理与编程任务。活动内容：新账号 100 万 Token 免绑卡，不过期。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
@@ -1339,7 +1339,7 @@
         "developer"
       ],
       "value": "实名每日 1 亿 Token 免费",
-      "description": "Conatus 是模型 API 平台，每日额度可调用大模型写文案和脚本。",
+      "description": "Conatus 是模型 API 平台，每日额度可调用大模型写文案和脚本。活动内容：实名每日 1 亿 Token 免费。",
       "eligibility": "实名认证。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -1357,7 +1357,7 @@
         "developer"
       ],
       "value": "新人每模型 100 万 Token，1 年有效；混元 3D 扩至 10 款模型各 500 积分",
-      "description": "TokenHub 是多模型 API 平台，额度可调用文本、图片和 3D 生成模型。",
+      "description": "TokenHub 是多模型 API 平台，额度可调用文本、图片和 3D 生成模型。活动内容：新人每模型 100 万 Token，1 年有效；混元 3D 扩至 10 款模型各 500 积分。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -1375,7 +1375,7 @@
         "developer"
       ],
       "value": "新账号 1 亿 Token 免绑卡",
-      "description": "Mercury 是扩散大模型 API，额度可用于快速文本生成和脚本任务。",
+      "description": "Mercury 是扩散大模型 API，额度可用于快速文本生成和脚本任务。活动内容：新账号 1 亿 Token 免绑卡。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
@@ -1393,7 +1393,7 @@
         "developer"
       ],
       "value": "未领用户 2,500 万 Token，实名领取",
-      "description": "MoMA 是模型 API 平台，额度可调用部分自营模型做文本任务。",
+      "description": "MoMA 是模型 API 平台，额度可调用部分自营模型做文本任务。活动内容：未领用户 2,500 万 Token，实名领取。",
       "eligibility": "实名认证，仅部分自营模型，限流 3,000/分钟。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -1411,7 +1411,7 @@
         "developer"
       ],
       "value": "首次实名 16 元通用券 + 邀请双方 16 元，券 180 天",
-      "description": "硅基流动是开源模型 API 聚合平台，券可抵扣 DeepSeek、Qwen 等模型调用费用。",
+      "description": "硅基流动是开源模型 API 聚合平台，券可抵扣 DeepSeek、Qwen 等模型调用费用。活动内容：首次实名 16 元通用券 + 邀请双方 16 元，券 180 天。",
       "eligibility": "首次实名认证。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -1429,7 +1429,7 @@
         "developer"
       ],
       "value": "新用户 2,000 万 Token 分项资源包免绑卡 + Flash 长期免费",
-      "description": "智谱开放平台提供 GLM 系列模型 API，额度可写文案、脚本和做 Agent。",
+      "description": "智谱开放平台提供 GLM 系列模型 API，额度可写文案、脚本和做 Agent。活动内容：新用户 2,000 万 Token 分项资源包免绑卡 + Flash 长期免费。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
@@ -1447,7 +1447,7 @@
         "new_user"
       ],
       "value": "新用户注册 2 亿 Tokens",
-      "description": "AutoClaw 是 AI Agent 客户端，额度在客户端内调用模型执行任务。",
+      "description": "AutoClaw 是 AI Agent 客户端，额度在客户端内调用模型执行任务。活动内容：新用户注册 2 亿 Tokens。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -1465,7 +1465,7 @@
         "developer"
       ],
       "value": "新 Gmail 用户 Gemini API 免费 90 天免绑卡",
-      "description": "Express Mode 可快速开通 Gemini API，免费期可调用模型做文本和多模态任务。",
+      "description": "Express Mode 可快速开通 Gemini API，免费期可调用模型做文本和多模态任务。活动内容：新 Gmail 用户 Gemini API 免费 90 天免绑卡。",
       "eligibility": "新 Gmail 用户，限额内使用。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
@@ -1483,7 +1483,7 @@
         "new_user"
       ],
       "value": "ElevenLabs Scale 免费 12 个月 / AWS $5,000 等创业工具包",
-      "description": "面向创业公司的工具礼包，含配音、云服务等额度，可用于产品开发和增长。",
+      "description": "面向创业公司的工具礼包，含配音、云服务等额度，可用于产品开发和增长。活动内容：ElevenLabs Scale 免费 12 个月 / AWS $5,000 等创业工具包。",
       "eligibility": "venture-backed 创始人，填表并加入 HubSpot for Startups。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
@@ -1519,14 +1519,14 @@
         "developer"
       ],
       "value": "新用户 17 个模型各 100 万 Token，开通起 3 个月 + 实名 20 元券",
-      "description": "千帆是百度大模型 API 平台，可调用文心、DeepSeek、Qwen、Kimi 等模型。",
+      "description": "千帆是百度大模型 API 平台，可调用文心、DeepSeek、Qwen、Kimi 等模型。活动内容：新用户 17 个模型各 100 万 Token，开通起 3 个月 + 实名 20 元券。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://cloud.baidu.com",
       "verified_at": "2026-12-28",
-      "notes": "官方文档口径经多源整理，转载口径，官方未确认；同意协议即自动开通计时。"
+      "notes": "官方文档口径经多源整理，转载口径，官方未确认；同意协议即自动开通计时。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "volcengine-ark-new-user",
@@ -1537,14 +1537,14 @@
         "developer"
       ],
       "value": "每基础模型赠 50 万 Token + Managed Agents 首开 30 小时运行时",
-      "description": "火山方舟是字节大模型 API 平台，含豆包等文本、视频、语音模型，额度可接脚本和 Agent。",
+      "description": "火山方舟是字节大模型 API 平台，含豆包等文本、视频、语音模型，额度可接脚本和 Agent。活动内容：每基础模型赠 50 万 Token + Managed Agents 首开 30 小时运行时。",
       "eligibility": "实名手动开通。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://www.volcengine.com",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认；额度外后付费扣费，请留意计费设置。"
+      "notes": "转载口径，官方未确认；额度外后付费扣费，请留意计费设置。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "sensetime-raccoon-points",
@@ -1555,14 +1555,14 @@
         "new_user"
       ],
       "value": "新用户三端首登共 9,000 积分 + 每日领 300",
-      "description": "小浣熊是 AI 办公助手，可做文档、PPT、数据分析；积分用于调用其 AI 功能。",
+      "description": "小浣熊是 AI 办公助手，可做文档、PPT、数据分析；积分用于调用其 AI 功能。活动内容：新用户三端首登共 9,000 积分 + 每日领 300。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://www.sensetime.com",
       "verified_at": "2026-12-28",
-      "notes": "积分有效期和截止口径冲突，转载口径，官方未确认，以任务页为准。"
+      "notes": "积分有效期和截止口径冲突，转载口径，官方未确认，以任务页为准。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "alibaba-token-plan-discount",
@@ -1573,7 +1573,7 @@
         "developer"
       ],
       "value": "新客首购 5 折，Lite 19.50 元/月起",
-      "description": "Token Plan 是多模型订阅包，可供 Agent 和脚本调用 20 多个模型。",
+      "description": "Token Plan 是多模型订阅包，可供 Agent 和脚本调用 20 多个模型。活动内容：新客首购 5 折，Lite 19.50 元/月起。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": true,
@@ -1591,14 +1591,14 @@
         "new_user"
       ],
       "value": "新用户首登 200 积分 + 标准版会员 5 天",
-      "description": "万镜一刻是全链路 AIGC 视频平台，可从剧本生成故事板和成片，积分用于生成。",
+      "description": "万镜一刻是全链路 AIGC 视频平台，可从剧本生成故事板和成片，积分用于生成。活动内容：新用户首登 200 积分 + 标准版会员 5 天。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://www.aliyun.com",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认，截止未公布。"
+      "notes": "转载口径，官方未确认，截止未公布。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "meoo-new-user-points",
@@ -1609,14 +1609,14 @@
         "new_user"
       ],
       "value": "个人新用户 5,000 积分 + 每日登录送积分",
-      "description": "Meoo 是 AI 应用搭建平台，积分可调用语言、图像、视频、语音模型生成应用。",
+      "description": "Meoo 是 AI 应用搭建平台，积分可调用语言、图像、视频、语音模型生成应用。活动内容：个人新用户 5,000 积分 + 每日登录送积分。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://www.meoo.com",
       "verified_at": "2026-12-28",
-      "notes": "每日积分数字口径冲突，转载口径，官方未确认。"
+      "notes": "每日积分数字口径冲突，转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "cloudflare-workers-ai-free",
@@ -1645,7 +1645,7 @@
         "developer"
       ],
       "value": "自家 API 免费不限量 + 新号 5,000 万 Token 口径，免绑卡",
-      "description": "ScaleDown 提供分类、抽取、摘要、压缩、工具调用等单任务模型 API，可批量处理文本素材。",
+      "description": "ScaleDown 提供分类、抽取、摘要、压缩、工具调用等单任务模型 API，可批量处理文本素材。活动内容：自家 API 免费不限量 + 新号 5,000 万 Token 口径，免绑卡。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
@@ -1663,7 +1663,7 @@
         "developer"
       ],
       "value": "z-ai/glm-5.4:free 价格 $0，1M 上下文",
-      "description": "OpenRouter 是多模型 API 网关，免费端点可调用旗舰多模态模型读长文档、看图写脚本。",
+      "description": "OpenRouter 是多模型 API 网关，免费端点可调用旗舰多模态模型读长文档、看图写脚本。活动内容：z-ai/glm-5.4:free 价格 $0，1M 上下文。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -1688,7 +1688,7 @@
       "deadline": "2026-12-31T23:59:59+08:00",
       "url": "https://openrouter.ai",
       "verified_at": "2026-12-28",
-      "notes": "时区未公布，限速数字为转载口径，官方未确认。"
+      "notes": "时区未公布，限速数字为转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "munito-free-tier",
@@ -1699,14 +1699,14 @@
         "developer"
       ],
       "value": "指定 4 模型各 100 万 Token/天，其余聊天模型各 400 万/天，免绑卡",
-      "description": "Munito 是开源模型 API，免费档可接脚本和 Agent 调用多个模型。",
+      "description": "Munito 是开源模型 API，免费档可接脚本和 Agent 调用多个模型。活动内容：指定 4 模型各 100 万 Token/天，其余聊天模型各 400 万/天，免绑卡。",
       "eligibility": "须验证手机号。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
       "deadline": null,
-      "url": "https://munito.ai",
+      "url": "https://docs.munito.ai",
       "verified_at": "2026-12-28",
-      "notes": "闲置算力低优先级，高峰可能 503；官方文档经转载核实。"
+      "notes": "闲置算力低优先级，高峰可能 503；官方文档经转载核实。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "unisound-u-plan-free",
@@ -1717,14 +1717,14 @@
         "developer"
       ],
       "value": "每周 2,500 积分 + ASR 8 小时 / TTS 4 万字等赠额",
-      "description": "云知声提供语音转写、合成、OCR 和模型 API，可做口播字幕和配音。",
+      "description": "云知声提供语音转写、合成、OCR 和模型 API，可做口播字幕和配音。活动内容：每周 2,500 积分 + ASR 8 小时 / TTS 4 万字等赠额。",
       "eligibility": "手机号 + 实名手动领取。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://www.unisound.com",
       "verified_at": "2026-12-28",
-      "notes": "本期截止和续领口径冲突，转载口径，官方未确认，以控制台为准。"
+      "notes": "本期截止和续领口径冲突，转载口径，官方未确认，以控制台为准。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "youdao-zhiyun-trial",
@@ -1735,7 +1735,7 @@
         "developer"
       ],
       "value": "注册 10 元 + 实名 40 元 = 50 元试用金",
-      "description": "有道智云提供翻译、语音、OCR API，可给视频做字幕翻译和转写。",
+      "description": "有道智云提供翻译、语音、OCR API，可给视频做字幕翻译和转写。活动内容：注册 10 元 + 实名 40 元 = 50 元试用金。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -1771,14 +1771,14 @@
         "developer"
       ],
       "value": "新 API 用户 $10 免费 credit 免绑卡",
-      "description": "VModel 是图片、视频、文本模型 API 聚合，可接脚本批量生成素材。",
+      "description": "VModel 是图片、视频、文本模型 API 聚合，可接脚本批量生成素材。活动内容：新 API 用户 $10 免费 credit 免绑卡。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
       "deadline": null,
       "url": "https://vmodel.ai",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认。"
+      "notes": "转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "hanzo-trial-credits",
@@ -1789,7 +1789,7 @@
         "developer"
       ],
       "value": "新账号 $5 试用 credits 免绑卡，30 天过期",
-      "description": "Hanzo 是多模型 API 和云平台，额度可接脚本和 Agent 跑模型。",
+      "description": "Hanzo 是多模型 API 和云平台，额度可接脚本和 Agent 跑模型。活动内容：新账号 $5 试用 credits 免绑卡，30 天过期。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
@@ -1825,14 +1825,14 @@
         "developer"
       ],
       "value": "实名后免费调用免绑卡，1M 上下文",
-      "description": "Nemotron 3 Ultra 是 550B 模型 API，长上下文可读长文档写脚本。",
+      "description": "Nemotron 3 Ultra 是 550B 模型 API，长上下文可读长文档写脚本。活动内容：实名后免费调用免绑卡，1M 上下文。",
       "eligibility": "实名认证。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
       "deadline": null,
       "url": "https://www.qiniu.com",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认，额度/限速以控制台为准。"
+      "notes": "转载口径，官方未确认，额度/限速以控制台为准。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "shunde-compute-voucher",
@@ -1843,7 +1843,7 @@
         "developer"
       ],
       "value": "个人 5,000 万 / 一人公司小微 1 亿 Token",
-      "description": "政府发放的免费模型词元，可通过 API 调用通义、DeepSeek 等模型。",
+      "description": "政府发放的免费模型词元，可通过 API 调用通义、DeepSeek 等模型。活动内容：个人 5,000 万 / 一人公司小微 1 亿 Token。",
       "eligibility": "需近 7 天 AI 使用量截图审核，先领先得。",
       "region": "属地资格未明，以官方发布和咨询结果为准。",
       "card_required": null,
@@ -1861,14 +1861,14 @@
         "new_user"
       ],
       "value": "Flash 系列模型试用价 $0 + 每日积分口径",
-      "description": "Agnes 是文本、图片、视频全模态模型，免费 Flash 档可批量生图生视频做素材。",
+      "description": "Agnes 是文本、图片、视频全模态模型，免费 Flash 档可批量生图生视频做素材。活动内容：Flash 系列模型试用价 $0 + 每日积分口径。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://agnes-ai.com",
       "verified_at": "2026-12-28",
-      "notes": "官方定价页经转载核实；Pavo 每日积分数字口径冲突，转载口径，官方未确认。"
+      "notes": "官方定价页经转载核实；Pavo 每日积分数字口径冲突，转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "zhipu-glm-coding-trial-card",
@@ -1879,14 +1879,14 @@
         "developer"
       ],
       "value": "体验卡 7 天 2,000 积分；Start Plan 新用户 5 天每日 800 万 Token",
-      "description": "编程 Agent 额度可写脚本和改代码，仅在对应客户端内使用。",
+      "description": "编程 Agent 额度可写脚本和改代码，仅在对应客户端内使用。活动内容：体验卡 7 天 2,000 积分；Start Plan 新用户 5 天每日 800 万 Token。",
       "eligibility": "体验卡限从未订阅者，每日限量 1 万张，领取即生效。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://www.zhipuai.cn",
       "verified_at": "2026-12-28",
-      "notes": "体验卡为聚合站口径，转载口径，官方未确认。"
+      "notes": "体验卡为聚合站口径，转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "qianwen-office-membership",
@@ -1897,14 +1897,14 @@
         "new_user"
       ],
       "value": "首次激活桌面端送 30 天个人基础版会员",
-      "description": "千问办公是 AI 办公助手，可做文档、PPT 和定时任务。",
+      "description": "千问办公是 AI 办公助手，可做文档、PPT 和定时任务。活动内容：首次激活桌面端送 30 天个人基础版会员。",
       "eligibility": "须桌面端跑任务激活；已在付费期改送 500 积分。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": "2026-12-31T23:59:59+08:00",
       "url": "https://www.qianwen.com",
       "verified_at": "2026-12-28",
-      "notes": "官方规则经社区转载整理。"
+      "notes": "官方规则经社区转载整理。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "zenmux-recharge-rebate",
@@ -1915,14 +1915,14 @@
         "developer"
       ],
       "value": "充值得等额返 credits 最高 $500",
-      "description": "ZenMux 是多模型 API 网关，返还额度可调用各家模型。",
+      "description": "ZenMux 是多模型 API 网关，返还额度可调用各家模型。活动内容：充值得等额返 credits 最高 $500。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": true,
       "deadline": "2027-01-07T23:59:59+00:00",
       "url": "https://zenmux.ai",
       "verified_at": "2026-12-28",
-      "notes": "需自有充值消费指定模型，转载口径，官方未确认。"
+      "notes": "需自有充值消费指定模型，转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "baichuan-open-platform-credit",
@@ -1933,14 +1933,14 @@
         "developer"
       ],
       "value": "新用户 80 元赠送金约 1,000 万 Token，注册自动到账",
-      "description": "百川大模型 API 可做摘要、改写和脚本辅助。",
+      "description": "百川大模型 API 可做摘要、改写和脚本辅助。活动内容：新用户 80 元赠送金约 1,000 万 Token，注册自动到账。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://www.baichuan-ai.com",
       "verified_at": "2026-12-28",
-      "notes": "领后 3 个月有效；官网横幅与控制台核验转载，抵扣模型范围未确认。"
+      "notes": "领后 3 个月有效；官网横幅与控制台核验转载，抵扣模型范围未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "retell-ai-credits",
@@ -1951,14 +1951,14 @@
         "developer"
       ],
       "value": "新账号 $10 credits",
-      "description": "Retell 是语音 Agent 平台，可做电话客服和语音交互应用。",
+      "description": "Retell 是语音 Agent 平台，可做电话客服和语音交互应用。活动内容：新账号 $10 credits。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://www.retellai.com",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认；绑卡口径未明，超额按量扣费。"
+      "notes": "转载口径，官方未确认；绑卡口径未明，超额按量扣费。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "ai21-labs-credits",
@@ -1969,14 +1969,14 @@
         "developer"
       ],
       "value": "新账号 $10 credits 免绑卡",
-      "description": "AI21 大模型 API 可写脚本和处理长文。",
+      "description": "AI21 大模型 API 可写脚本和处理长文。活动内容：新账号 $10 credits 免绑卡。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
       "deadline": null,
       "url": "https://www.ai21.com",
       "verified_at": "2026-12-28",
-      "notes": "有效期 7 天与 3 个月口径冲突，转载口径，官方未确认。"
+      "notes": "有效期 7 天与 3 个月口径冲突，转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "help-ai-workspace-credits",
@@ -1987,7 +1987,7 @@
         "new_user"
       ],
       "value": "邮箱确认新工作区送 $10 = 10,000 credits，免绑卡不过期",
-      "description": "help.ai 是 AI 客服/业务 Agent 平台，额度可运行一个接待办事的 Agent。",
+      "description": "help.ai 是 AI 客服/业务 Agent 平台，额度可运行一个接待办事的 Agent。活动内容：邮箱确认新工作区送 $10 = 10,000 credits，免绑卡不过期。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
@@ -2005,14 +2005,14 @@
         "developer"
       ],
       "value": "新用户 400 元实例额度 + 200 元 AI Credits",
-      "description": "AI 网关可统一路由调用多个模型 API，额度抵扣实例和内置模型费用。",
+      "description": "AI 网关可统一路由调用多个模型 API，额度抵扣实例和内置模型费用。活动内容：新用户 400 元实例额度 + 200 元 AI Credits。",
       "eligibility": "实名 + 产品新用户，分两张卡领取。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://www.aliyun.com",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认；用完转按量计费。"
+      "notes": "转载口径，官方未确认；用完转按量计费。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "alibaba-cloud-international-200",
@@ -2023,14 +2023,14 @@
         "developer"
       ],
       "value": "新账号人工审核 $200，60 天有效",
-      "description": "国际站额度可调用 Qwen、DeepSeek 等模型和云服务。",
+      "description": "国际站额度可调用 Qwen、DeepSeek 等模型和云服务。活动内容：新账号人工审核 $200，60 天有效。",
       "eligibility": "2025-04-01 后注册且无付费订单，需公司/项目信息。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://www.alibabacloud.com",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认。"
+      "notes": "转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "alibaba-opc-token-subsidy",
@@ -2041,14 +2041,14 @@
         "developer"
       ],
       "value": "申请加入解锁最低 1,000 元、最高 100 万元 Token 补贴",
-      "description": "面向一人公司/OPC 的模型 Token 补贴，可抵扣模型调用费用。",
+      "description": "面向一人公司/OPC 的模型 Token 补贴，可抵扣模型调用费用。活动内容：申请加入解锁最低 1,000 元、最高 100 万元 Token 补贴。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://www.aliyun.com",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认，资格和截止未明。"
+      "notes": "转载口径，官方未确认，资格和截止未明。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "mindcase-break-the-feed",
@@ -2059,14 +2059,14 @@
         "developer"
       ],
       "value": "报名送 $20 API credits 免绑卡，前 10 名分 $5,000 现金",
-      "description": "Mindcase 提供 120 多个平台的实时数据 API，可抓热点和素材数据做工具。",
+      "description": "Mindcase 提供 120 多个平台的实时数据 API，可抓热点和素材数据做工具。活动内容：报名送 $20 API credits 免绑卡，前 10 名分 $5,000 现金。",
       "eligibility": "须有 X 账号并做公开工具，按真实用户数排名。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
       "deadline": "2027-01-17T23:59:59-08:00",
       "url": "https://mindcase.co",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认。"
+      "notes": "转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "byteplus-v-start",
@@ -2077,14 +2077,14 @@
         "developer"
       ],
       "value": "获批 $2,000 模型 credits + 最高 $100,000",
-      "description": "字节海外云模型 API，含 Seedance 视频模型，可做短剧和应用生成。",
+      "description": "字节海外云模型 API，含 Seedance 视频模型，可做短剧和应用生成。活动内容：获批 $2,000 模型 credits + 最高 $100,000。",
       "eligibility": "合法注册公司，D 轮及以前。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://www.byteplus.com",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认。"
+      "notes": "转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "kiro-for-startups",
@@ -2095,14 +2095,14 @@
         "developer"
       ],
       "value": "早期至 A 轮初创最高 1 年 Pro+ credits",
-      "description": "Kiro 是 AI 编程 IDE，额度可写代码和跑 Agent 任务。",
+      "description": "Kiro 是 AI 编程 IDE，额度可写代码和跑 Agent 任务。活动内容：早期至 A 轮初创最高 1 年 Pro+ credits。",
       "eligibility": "公司域名邮箱 + 同邮箱 AWS 账号。",
       "region": "官方明确排除中国/GCR 居民，以官方页面为准。",
       "card_required": null,
       "deadline": "2026-12-31T23:59:59+08:00",
-      "url": "https://kiro.dev",
+      "url": "https://kiro.dev/startups",
       "verified_at": "2026-12-28",
-      "notes": "截止为转载口径，官方未确认。"
+      "notes": "截止为转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "elevenlabs-starter-creator",
@@ -2118,9 +2118,9 @@
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": true,
       "deadline": "2027-01-12T23:59:59+08:00",
-      "url": "https://elevenlabs.io",
+      "url": "https://elevenlabs.io/cpp",
       "verified_at": "2026-12-28",
-      "notes": "首月优惠后自动续费；Startup Grant 12 个月 3,300 万字符为转载口径，官方未确认。"
+      "notes": "首月优惠后自动续费；Startup Grant 12 个月 3,300 万字符为转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "google-vids-free-videos",
@@ -2131,7 +2131,7 @@
         "new_user"
       ],
       "value": "个人/Workspace 账号免费生成至多 25 条 AI 视频",
-      "description": "Google Vids 可用文字和素材生成视频，免费条数可做教程和短视频素材。",
+      "description": "Google Vids 可用文字和素材生成视频，免费条数可做教程和短视频素材。活动内容：个人/Workspace 账号免费生成至多 25 条 AI 视频。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -2154,7 +2154,7 @@
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
-      "url": "https://runware.ai",
+      "url": "https://runware.ai/creator-program",
       "verified_at": "2026-12-28",
       "notes": "活动内容以官方页面为准，条款可能变更。"
     },
@@ -2172,7 +2172,7 @@
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
-      "url": "https://runware.ai",
+      "url": "https://runware.ai/startup-program",
       "verified_at": "2026-12-28",
       "notes": "活动内容以官方页面为准，条款可能变更。"
     },
@@ -2185,7 +2185,7 @@
         "new_user"
       ],
       "value": "发评测视频获批送 1,000+ credits",
-      "description": "GenPixy 可一句话生成带配音字幕的动画视频，credits 用于生成视频。",
+      "description": "GenPixy 可一句话生成带配音字幕的动画视频，credits 用于生成视频。活动内容：发评测视频获批送 1,000+ credits。",
       "eligibility": "发布评测视频并获批，未见粉丝门槛。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -2203,7 +2203,7 @@
         "new_user"
       ],
       "value": "免费 Pro，获批 30 天 + 发帖续期，免绑卡",
-      "description": "Npati 是 AI Agent 工具，Pro 权限可使用其高级 Agent 功能。",
+      "description": "Npati 是 AI Agent 工具，Pro 权限可使用其高级 Agent 功能。活动内容：免费 Pro，获批 30 天 + 发帖续期，免绑卡。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
@@ -2221,7 +2221,7 @@
         "developer"
       ],
       "value": "预收入档 $200 credits",
-      "description": "Wiro 提供图片、视频等模型 API，credits 可调用多家生成模型做素材。",
+      "description": "Wiro 提供图片、视频等模型 API，credits 可调用多家生成模型做素材。活动内容：预收入档 $200 credits。",
       "eligibility": "创业团队申请，滚动审核。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -2239,7 +2239,7 @@
         "new_user"
       ],
       "value": "2,400 credits/月",
-      "description": "Beeble SwitchX 是视频特效生成工具，credits 可把实拍视频转成特效画面。",
+      "description": "Beeble SwitchX 是视频特效生成工具，credits 可把实拍视频转成特效画面。活动内容：2,400 credits/月。",
       "eligibility": "需 5,000+ 粉丝，公开账号，持续发布并提及 SwitchX。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -2257,12 +2257,12 @@
         "new_user"
       ],
       "value": "获批 2,000 欢迎 credits + 每月任务 2,000 credits",
-      "description": "Pollo AI 聚合多家视频和图片生成模型，credits 可生成短视频和图片素材。",
+      "description": "Pollo AI 聚合多家视频和图片生成模型，credits 可生成短视频和图片素材。活动内容：获批 2,000 欢迎 credits + 每月任务 2,000 credits。",
       "eligibility": "需发 5 条公开视频 + 1 帖，credits 2 个月有效。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
-      "url": "https://pollo.ai",
+      "url": "https://community.pollo.ai/creative-partner-program",
       "verified_at": "2026-12-28",
       "notes": "官方 community 页核实。"
     },
@@ -2275,14 +2275,14 @@
         "new_user"
       ],
       "value": "审核通过送 1 个月会员，30 万观看起 $300 最高 $5,000",
-      "description": "OiiOii 是 AI 视频创作工具，会员可生成短剧和动画视频，播放达标另有现金奖励。",
+      "description": "OiiOii 是 AI 视频创作工具，会员可生成短剧和动画视频，播放达标另有现金奖励。活动内容：审核通过送 1 个月会员，30 万观看起 $300 最高 $5,000。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": "2026-12-31T23:59:59+08:00",
       "url": "https://www.oiioii.ai",
       "verified_at": "2026-12-28",
-      "notes": "官方活动页经转载整理；不同地区版本门槛和奖金不同，以活动页为准。"
+      "notes": "官方活动页经转载整理；不同地区版本门槛和奖金不同，以活动页为准。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "higgsfield-earn",
@@ -2293,12 +2293,12 @@
         "new_user"
       ],
       "value": "发获批视频得固定报酬 + 播放奖励，单条首日上限 $1,000",
-      "description": "Higgsfield 是 AI 视频生成工具，Earn 计划按获批视频和播放量付报酬。",
+      "description": "Higgsfield 是 AI 视频生成工具，Earn 计划按获批视频和播放量付报酬。活动内容：发获批视频得固定报酬 + 播放奖励，单条首日上限 $1,000。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
-      "url": "https://higgsfield.ai",
+      "url": "https://higgsfield.ai/earn",
       "verified_at": "2026-12-28",
       "notes": "官方 earn 页核实；实际费率因人而异不公开。"
     },
@@ -2311,14 +2311,14 @@
         "new_user"
       ],
       "value": "Talent 获批 50,000~100,000 credits + 月度额度；CPP 获批月度套餐 + 额外 credits",
-      "description": "Higgsfield AI 视频生成，credits 可做短剧镜头和特效视频。",
+      "description": "Higgsfield AI 视频生成，credits 可做短剧镜头和特效视频。活动内容：Talent 获批 50,000~100,000 credits + 月度额度；CPP 获批月度套餐 + 额外 credits。",
       "eligibility": "Talent 须 6 个月排他并每月交 1~3 条 1 分钟片；CPP 无粉丝门槛口径。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://higgsfield.ai",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认。"
+      "notes": "转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "renoise-creator-program",
@@ -2329,7 +2329,7 @@
         "new_user"
       ],
       "value": "无粉丝门槛，获批 1,200 / 3,600 / 14,000 credits 三档",
-      "description": "Renoise 是 AI 视频和图片生成套件，credits 可生成短视频素材。",
+      "description": "Renoise 是 AI 视频和图片生成套件，credits 可生成短视频素材。活动内容：无粉丝门槛，获批 1,200 / 3,600 / 14,000 credits 三档。",
       "eligibility": "每周审核，按周期交 1~3 条视频续期。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -2347,7 +2347,7 @@
         "new_user"
       ],
       "value": "获批 500 credits + 30 天全功能，每条获批作品 +250 credits",
-      "description": "AIFACECRAFT 可用一张照片做写真和短视频，credits 用于生成。",
+      "description": "AIFACECRAFT 可用一张照片做写真和短视频，credits 用于生成。活动内容：获批 500 credits + 30 天全功能，每条获批作品 +250 credits。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -2365,12 +2365,12 @@
         "new_user"
       ],
       "value": "Tier1 每月 $20 credits 无粉丝门槛，播放达标升至 $50/$100/$200 月",
-      "description": "VidRush 是 AI 视频生成工具，credits 可做短视频素材。",
+      "description": "VidRush 是 AI 视频生成工具，credits 可做短视频素材。活动内容：Tier1 每月 $20 credits 无粉丝门槛，播放达标升至 $50/$100/$200 月。",
       "eligibility": "5 个工作日审核，须带指定话题标签。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
-      "url": "https://vidrush.ai",
+      "url": "https://vidrush.ai/creator-partners",
       "verified_at": "2026-12-28",
       "notes": "官方 creator-partners 页核实。"
     },
@@ -2383,12 +2383,12 @@
         "new_user"
       ],
       "value": "伙伴价、少数免费套餐、可申请额外 credits",
-      "description": "Athana 是 AI 影视和角色一致性短片工作室，可做情感短剧和系列视频。",
+      "description": "Athana 是 AI 影视和角色一致性短片工作室，可做情感短剧和系列视频。活动内容：伙伴价、少数免费套餐、可申请额外 credits。",
       "eligibility": "须在 IG/FB 每条标注官方账号并在 bio 注明。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
-      "url": "https://athana.ai",
+      "url": "https://athana.ai/creators",
       "verified_at": "2026-12-28",
       "notes": "官方 creators 页核实。"
     },
@@ -2401,14 +2401,14 @@
         "new_user"
       ],
       "value": "70% Bits 分成月结",
-      "description": "RUN 是互动故事、游戏和短视频平台，作品在平台内按分成变现。",
+      "description": "RUN 是互动故事、游戏和短视频平台，作品在平台内按分成变现。活动内容：70% Bits 分成月结。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
-      "url": "https://get.run.world",
+      "url": "https://get.run.world/creators/revshare",
       "verified_at": "2026-12-28",
-      "notes": "分成比例官方核实；Verified/Rising credits 数字为转载口径，官方未确认。"
+      "notes": "分成比例官方核实；Verified/Rising credits 数字为转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "swaybyte-creator-program",
@@ -2419,7 +2419,7 @@
         "new_user"
       ],
       "value": "免费 Tier1，25% 佣金 12 个月，发帖续免费生成额度",
-      "description": "SwayByte 是 AI 视频创作和分销平台，额度可生成视频，佣金来自付费转化。",
+      "description": "SwayByte 是 AI 视频创作和分销平台，额度可生成视频，佣金来自付费转化。活动内容：免费 Tier1，25% 佣金 12 个月，发帖续免费生成额度。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -2437,7 +2437,7 @@
         "new_user"
       ],
       "value": "获批会员 + credits + 现金奖励机会",
-      "description": "Topview 是 AI 视频生成工具，月度 credits 可做短视频。",
+      "description": "Topview 是 AI 视频生成工具，月度 credits 可做短视频。活动内容：获批会员 + credits + 现金奖励机会。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -2455,14 +2455,14 @@
         "new_user"
       ],
       "value": "获批最高档算力 + 项目 credits + 25% 联盟返佣",
-      "description": "Krea 可生成图片、视频和 3D 素材，算力额度用于创作。",
+      "description": "Krea 可生成图片、视频和 3D 素材，算力额度用于创作。活动内容：获批最高档算力 + 项目 credits + 25% 联盟返佣。",
       "eligibility": "窗口制报名，非长期开放。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://www.krea.ai",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认。"
+      "notes": "转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "aivideosugc-partner",
@@ -2473,7 +2473,7 @@
         "new_user"
       ],
       "value": "发带话题视频获批 20-60 credits，不过期",
-      "description": "AIVideosUGC 是 AI 视频平台，credits 约可生成一条 15 秒视频。",
+      "description": "AIVideosUGC 是 AI 视频平台，credits 约可生成一条 15 秒视频。活动内容：发带话题视频获批 20-60 credits，不过期。",
       "eligibility": "48 小时人工审核。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -2491,7 +2491,7 @@
         "new_user"
       ],
       "value": "获批每月免费 Personal Plan + 播放现金奖励",
-      "description": "AI Studios 是数字人口播视频工具，可做不露脸口播视频。",
+      "description": "AI Studios 是数字人口播视频工具，可做不露脸口播视频。活动内容：获批每月免费 Personal Plan + 播放现金奖励。",
       "eligibility": "YouTube 500 / TikTok·IG·FB 1,000 粉丝门槛，须月发 3 条，免费版带水印。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -2509,14 +2509,14 @@
         "new_user"
       ],
       "value": "发竖屏视频获批 7 天权限 + 1,000 credits + $15-30",
-      "description": "照片变 AI 视频 App，权限和 credits 可生成竖屏短视频。",
+      "description": "照片变 AI 视频 App，权限和 credits 可生成竖屏短视频。活动内容：发竖屏视频获批 7 天权限 + 1,000 credits + $15-30。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": "2026-12-30T23:59:59+08:00",
       "url": "https://genvora.com",
       "verified_at": "2026-12-28",
-      "notes": "第三方转载口径，官方未确认；视频须 2026-12-31 前上线。"
+      "notes": "第三方转载口径，官方未确认；视频须 2026-12-31 前上线。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "tripo-tripothon",
@@ -2527,14 +2527,14 @@
         "new_user"
       ],
       "value": "报名申请 25,000 credits",
-      "description": "Tripo 是 AI 3D 生成工具，credits 可生成游戏和短剧用的 3D 角色道具。",
+      "description": "Tripo 是 AI 3D 生成工具，credits 可生成游戏和短剧用的 3D 角色道具。活动内容：报名申请 25,000 credits。",
       "eligibility": "须提交 3-15 分钟可玩游戏开篇，审核发放。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": "2027-01-31T23:59:59+08:00",
       "url": "https://www.tripo3d.ai",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认。"
+      "notes": "转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "motionelements-cpp",
@@ -2550,7 +2550,7 @@
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
-      "url": "https://www.motionelements.com",
+      "url": "https://ai.motionelements.com/creator-partnership-program",
       "verified_at": "2026-12-28",
       "notes": "官方 CPP 页核实。"
     },
@@ -2563,14 +2563,14 @@
         "new_user"
       ],
       "value": "新账号 40 credits 免绑卡",
-      "description": "OpenArt 是 AI 图片和视频生成工具，40 credits 约可生成 40 张图片。",
+      "description": "OpenArt 是 AI 图片和视频生成工具，40 credits 约可生成 40 张图片。活动内容：新账号 40 credits 免绑卡。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
       "deadline": null,
       "url": "https://openart.ai",
       "verified_at": "2026-12-28",
-      "notes": "转载核官方页口径。"
+      "notes": "转载核官方页口径。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "cctv-ai-yunchuang-opc",
@@ -2581,7 +2581,7 @@
         "new_user"
       ],
       "value": "认证通过优先积分补贴 + 48 小时训练营",
-      "description": "AI 短剧和漫剧创作平台，积分可调用平台 AI 工具制作体育题材等短剧。",
+      "description": "AI 短剧和漫剧创作平台，积分可调用平台 AI 工具制作体育题材等短剧。活动内容：认证通过优先积分补贴 + 48 小时训练营。",
       "eligibility": "个人可报，邮件报名 + 平台认证，审核 5 个工作日。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -2599,14 +2599,14 @@
         "new_user"
       ],
       "value": "单部可申请 10 万算力积分，分成 ≥50%",
-      "description": "AI 剧一站式创作和发行平台，算力积分可制作短剧并参与分成。",
+      "description": "AI 剧一站式创作和发行平台，算力积分可制作短剧并参与分成。活动内容：单部可申请 10 万算力积分，分成 ≥50%。",
       "eligibility": "须每月至少 1 部制作能力、近 6 个月完整 AI 剧作品、试稿签约。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": "2027-01-31T23:59:59+08:00",
       "url": "https://www.miguvideo.com",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认。"
+      "notes": "转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "doubao-teacher-membership",
@@ -2622,9 +2622,9 @@
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": "2027-01-31T23:59:59+08:00",
-      "url": "https://www.doubao.com",
+      "url": "https://www.doubao.com/education",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认。"
+      "notes": "转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "moss-demo-credits",
@@ -2635,14 +2635,14 @@
         "developer"
       ],
       "value": "报名获 2,000 点 API 积分",
-      "description": "MOSS 是实时音视频 Agent 平台，积分可调用其 API 做演示应用。",
+      "description": "MOSS 是实时音视频 Agent 平台，积分可调用其 API 做演示应用。活动内容：报名获 2,000 点 API 积分。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": "2027-01-01T23:59:59+08:00",
       "url": "https://www.moss.cn",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认。"
+      "notes": "转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "bilibili-index-translate",
@@ -2653,14 +2653,14 @@
         "developer"
       ],
       "value": "150 语言文本 + 图片翻译 API 免费，免注册免 Key",
-      "description": "翻译 API 可给视频做字幕翻译和图片文字翻译。",
+      "description": "翻译 API 可给视频做字幕翻译和图片文字翻译。活动内容：150 语言文本 + 图片翻译 API 免费，免注册免 Key。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
       "deadline": null,
       "url": "https://www.bilibili.com",
       "verified_at": "2026-12-28",
-      "notes": "官方 GitHub 仓库口径经转载核实；额度、限速、期限未公布。"
+      "notes": "官方 GitHub 仓库口径经转载核实；额度、限速、期限未公布。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "iflytek-astudio-trial",
@@ -2671,14 +2671,14 @@
         "new_user"
       ],
       "value": "体验版 0 元：新用户 1,000 积分 + 每日登录 100 积分",
-      "description": "AStudio 是桌面 AI 工作台，可做文档、调研、代码和数据分析。",
+      "description": "AStudio 是桌面 AI 工作台，可做文档、调研、代码和数据分析。活动内容：体验版 0 元：新用户 1,000 积分 + 每日登录 100 积分。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
       "deadline": null,
       "url": "https://www.xfyun.cn",
       "verified_at": "2026-12-28",
-      "notes": "官方价格页经转载核实。"
+      "notes": "官方价格页经转载核实。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "runable-free-tier",
@@ -2689,14 +2689,14 @@
         "new_user"
       ],
       "value": "Free 档每日 1,500 credits，月上限 15,000，免绑卡",
-      "description": "Runable 是通用 Agent，可做网站、幻灯片、图片、文档和调研。",
+      "description": "Runable 是通用 Agent，可做网站、幻灯片、图片、文档和调研。活动内容：Free 档每日 1,500 credits，月上限 15,000，免绑卡。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": false,
       "deadline": null,
       "url": "https://runable.com",
       "verified_at": "2026-12-28",
-      "notes": "视频生成须 Pro；官方 pricing 经转载核实。"
+      "notes": "视频生成须 Pro；官方 pricing 经转载核实。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "eazo-3-waitlist",
@@ -2707,7 +2707,7 @@
         "new_user"
       ],
       "value": "waitlist / 邀请制抢先体验",
-      "description": "Eazo 是个人 AI Agent，可协调日程、跟进消息和安排计划。",
+      "description": "Eazo 是个人 AI Agent，可协调日程、跟进消息和安排计划。活动内容：waitlist / 邀请制抢先体验。",
       "eligibility": "waitlist / 邀请制，分批放行。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -2725,7 +2725,7 @@
         "new_user"
       ],
       "value": "waitlist / 邀请制抢先体验",
-      "description": "Solaira 是新 AI Agent 产品，waitlist 开放抢先注册。",
+      "description": "Solaira 是新 AI Agent 产品，waitlist 开放抢先注册。活动内容：waitlist / 邀请制抢先体验。",
       "eligibility": "waitlist / 邀请制，分批放行。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -2761,7 +2761,7 @@
         "new_user"
       ],
       "value": "waitlist / 邀请制抢先体验",
-      "description": "Vuel 是 iOS 个人 AI Agent，可代打电话、起草邮件和短信。",
+      "description": "Vuel 是 iOS 个人 AI Agent，可代打电话、起草邮件和短信。活动内容：waitlist / 邀请制抢先体验。",
       "eligibility": "iOS 个人 agent，邀请制 + waitlist。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -2779,7 +2779,7 @@
         "new_user"
       ],
       "value": "waitlist / 邀请制抢先体验",
-      "description": "Techne 提供多 coding agent 的统一项目视图，hosted beta 期免费。",
+      "description": "Techne 提供多 coding agent 的统一项目视图，hosted beta 期免费。活动内容：waitlist / 邀请制抢先体验。",
       "eligibility": "2026-12-27 开放 waitlist 分批放行，beta 期免费。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
@@ -2797,14 +2797,14 @@
         "new_user"
       ],
       "value": "waitlist / 邀请制抢先体验",
-      "description": "Instinct 是个人 AI Agent，可通过短信、电话等渠道下指令办事。",
+      "description": "Instinct 是个人 AI Agent，可通过短信、电话等渠道下指令办事。活动内容：waitlist / 邀请制抢先体验。",
       "eligibility": "waitlist / 邀请制，分批放行。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://instinct.com",
       "verified_at": "2026-12-28",
-      "notes": "beta 期免费口径经转载整理，官方未确认。"
+      "notes": "beta 期免费口径经转载整理，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "eden-waitlist",
@@ -2833,14 +2833,14 @@
         "new_user"
       ],
       "value": "waitlist / 邀请制抢先体验",
-      "description": "FableCut 是 AI 短剧系列视频工作室，角色参考和风格设定可跨集复用。",
+      "description": "FableCut 是 AI 短剧系列视频工作室，角色参考和风格设定可跨集复用。活动内容：waitlist / 邀请制抢先体验。",
       "eligibility": "invite-only beta，须邀请码建号。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
       "url": "https://fablecut.com",
       "verified_at": "2026-12-28",
-      "notes": "转载口径，官方未确认，免费额度未确认。"
+      "notes": "转载口径，官方未确认，免费额度未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "rellr-miu-lab-beta",
@@ -2858,7 +2858,7 @@
       "deadline": null,
       "url": "https://skipwaitlist.com",
       "verified_at": "2026-12-28",
-      "notes": "聚合站口径，转载口径，官方未确认。"
+      "notes": "聚合站口径，转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
     },
     {
       "id": "decibyl-early-access",
@@ -2869,12 +2869,12 @@
         "new_user"
       ],
       "value": "waitlist / 邀请制抢先体验",
-      "description": "Decibyl 是个人/团队 AI Bot，可办重复工作流和语音通话。",
+      "description": "Decibyl 是个人/团队 AI Bot，可办重复工作流和语音通话。活动内容：waitlist / 邀请制抢先体验。",
       "eligibility": "early access 免费 invite-only，waitlist 小批放行，免绑卡。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": null,
-      "url": "https://decibyl.ai",
+      "url": "https://decibyl.ai/waitlist",
       "verified_at": "2026-12-28",
       "notes": "官方 waitlist 页核实。"
     },
@@ -2887,12 +2887,12 @@
         "new_user"
       ],
       "value": "官方平台免费至 2026-12-31",
-      "description": "语音操控 Mac 的桌面 Agent，可口头指挥点按和打字办杂务。",
+      "description": "语音操控 Mac 的桌面 Agent，可口头指挥点按和打字办杂务。活动内容：官方平台免费至 2026-12-31。",
       "eligibility": "需 Apple Silicon Mac + 账号。",
       "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
       "card_required": null,
       "deadline": "2026-12-31T23:59:59+08:00",
-      "url": "https://hcompany.ai",
+      "url": "https://hcompany.ai/blog/hover",
       "verified_at": "2026-12-28",
       "notes": "官方博客 2026-12-23 核实，免费至 2026-12-31。"
     }

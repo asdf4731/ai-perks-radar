@@ -21,6 +21,7 @@ try {
 }
 
 const errors = [];
+const warnings = [];
 if (!data.updated_at || !/^\d{4}-\d{2}-\d{2}$/.test(data.updated_at)) {
   errors.push("updated_at 缺失或格式不对（应为 YYYY-MM-DD）");
 }
@@ -68,11 +69,32 @@ for (const [i, o] of (data.offers || []).entries()) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(o.verified_at || "")) {
     errors.push(`[${tag}] verified_at 格式应为 YYYY-MM-DD`);
   }
+  // 质量警告（不阻断）：描述应完整说明用途与活动内容
+  if (typeof o.description === "string" && o.description.trim().length < 40) {
+    warnings.push(`[${tag}] description 偏短（${o.description.trim().length} 字），应完整说明用途与活动内容`);
+  }
+  // 转载条目必须标注来源等级
+  if (typeof o.notes === "string" && o.notes.includes("转载") &&
+      !o.notes.includes("官方未确认") && !o.notes.includes("来源等级")) {
+    warnings.push(`[${tag}] notes 含转载但未标注来源等级（应写明官方未确认）`);
+  }
+  // 已过期条目提醒移除或标注
+  if (o.deadline && Date.parse(o.deadline) < Date.now() - 86400000) {
+    warnings.push(`[${tag}] deadline 已过期（${o.deadline}），确认后应移除或标注`);
+  }
 }
+
+// 未知字段统计（信息性警告，帮助跟踪数据完整度）
+const offers = data.offers || [];
+const unknownCard = offers.filter((o) => o.card_required === null).length;
+const unknownDeadline = offers.filter((o) => o.deadline === null).length;
+if (unknownCard) warnings.push(`card_required 未知 ${unknownCard}/${offers.length} 条，核实后应补齐`);
+if (unknownDeadline) warnings.push(`deadline 未知/长期 ${unknownDeadline}/${offers.length} 条，notes 应说明`);
 
 if (errors.length) {
   console.error(`✗ 校验失败，共 ${errors.length} 个问题:`);
   for (const e of errors) console.error("  - " + e);
   process.exit(1);
 }
-console.log(`✓ data/offers.json 校验通过：${data.offers.length} 条活动，updated_at=${data.updated_at}`);
+for (const w of warnings) console.warn("  ⚠ " + w);
+console.log(`✓ data/offers.json 校验通过：${data.offers.length} 条活动，updated_at=${data.updated_at}（${warnings.length} 条质量警告）`);
