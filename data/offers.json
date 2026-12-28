@@ -4953,6 +4953,158 @@
    "url": "https://socialtap.dev/apis/reddit/search-posts/",
    "verified_at": "2026-12-28",
    "notes": "官方socialtap.dev页面核实。"
+  },
+  {
+   "id": "matisai-signup-100",
+   "name": "MatisAI 12月31日前注册送100 credits",
+   "provider": "MatisAI",
+   "category": "新用户福利",
+   "group": "生视频",
+   "audience": [
+    "new_user"
+   ],
+   "value": "2026-12-31前建号送100免费credits免绑卡（约1条4秒Veo 3.1 Lite带声视频+20张图），2027-01-01起新号50 credits",
+   "description": "MatisAI 是多模型AI图片/视频生成工作室（7个视频模型），credits可生成短视频镜头和图片素材做短剧/教程。活动内容：2026-12-31前（希腊时间）创建账号得100免费credits免绑卡，Veo 3.1 Lite 15 credits/秒，4秒带声约60 credits，余量可做约20张快速图；2027-01-01起新账号改为50 credits。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": "2026-12-31T23:59:59+08:00",
+   "url": "https://matisai.com/blog/cheapest-ai-video-generator-cost-per-second",
+   "verified_at": "2026-12-28",
+   "notes": "官方matisai.com博客核实（2026-12-25前后发布）。"
+  },
+  {
+   "id": "reviral-signup-50",
+   "name": "Reviral 新账号50免费credits",
+   "provider": "Reviral",
+   "category": "新用户福利",
+   "group": "生视频",
+   "audience": [
+    "new_user"
+   ],
+   "value": "新账号50免费credits免绑卡（约1条21秒Muse Video 2 720p或15秒MiniMax H3 Pro），积分包不过期",
+   "description": "Reviral 是多模型AI视频生成工具，credits可生成短视频镜头做短剧/教程素材。活动内容：新账号邮箱确认后得50免费credits免绑卡，每人一份、同连接第二账号可能不给；可用Gmail/Outlook/Yahoo/iCloud邮箱或Google登录注册。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://reviral.ai/free-ai-video-generator",
+   "verified_at": "2026-12-28",
+   "notes": "官方reviral.ai页面核实，价格2026-12-23核对。"
+  },
+  {
+   "id": "framespark-signup-30",
+   "name": "FrameSpark 新账号30免费credits",
+   "provider": "FrameSpark",
+   "category": "新用户福利",
+   "group": "生视频",
+   "audience": [
+    "new_user"
+   ],
+   "value": "新账号30免费credits免绑卡（1条5秒竖屏720p视频25 credits+1张图4 credits）",
+   "description": "FrameSpark 是文生竖屏短视频工具，一句话生成5秒9:16镜头，适合短剧/教程竖屏素材。活动内容：注册得30免费credits免绑卡，5秒视频25 credits、图片4 credits，约够1条视频加1张图。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://framesparkai.com/guides/ai-video-generator-for-tiktok",
+   "verified_at": "2026-12-28",
+   "notes": "官方framesparkai.com指南核实，2026-12-25更新。"
+  },
+  {
+   "id": "storytok-trial-4",
+   "name": "StoryTok 新账号4免费credits",
+   "provider": "StoryTok",
+   "category": "新用户福利",
+   "group": "生视频",
+   "audience": [
+    "new_user"
+   ],
+   "value": "符合条件新账号4免费credits免绑卡不过期，试用带水印不可发布",
+   "description": "StoryTok 是无脸故事视频生成工具（Reddit故事/短信故事/AI故事），credits可做口播故事短视频。活动内容：新账号4免费credits免绑卡、不过期，约4分钟游戏背景故事或1分钟AI故事；试用渲染带水印且不可发布，适合先试效果。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://storytok.ai/tools/faceless-video-generator",
+   "verified_at": "2026-12-28",
+   "notes": "官方storytok.ai页面核实，2026-12-24更新。"
+  },
+  {
+   "id": "meshy-free-100",
+   "name": "Meshy 免费档每月100 credits",
+   "provider": "Meshy",
+   "category": "免费档/开源",
+   "group": "生图",
+   "audience": [
+    "new_user"
+   ],
+   "value": "Free档每月100 credits免绑卡，月初UTC重置不结转，CC BY 4.0署名商用",
+   "description": "Meshy 是AI 3D模型生成工具，可做短剧/游戏3D角色道具素材。活动内容：Free档$0免绑卡每月100 credits、每月1日00:00 UTC重置不结转、最多10个资产/10次Meshy 6 Lite下载、1并发，免费产出为CC BY 4.0（商用须署名），无API。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.meshy.ai/pricing",
+   "verified_at": "2026-12-28",
+   "notes": "官方meshy.ai/pricing核实。"
+  },
+  {
+   "id": "vmake-free-daily-20",
+   "name": "Vmake 免费档每日20 credits",
+   "provider": "Vmake Labs",
+   "category": "免费档/开源",
+   "group": "生视频",
+   "audience": [
+    "new_user"
+   ],
+   "value": "Free档每日20 credits免绑卡，当天有效不结转，720p带水印非商用",
+   "description": "Vmake Labs 是AI社交短视频工作室（多模型生图生视频/剪辑增强），credits可试生成短视频素材。活动内容：Free档每日20 credits、24小时过期不结转、限部分模型、导出720p带水印、无商用权，单条生成约20-100 credits，适合试模型效果。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://vmake.ai/pricing",
+   "verified_at": "2026-12-28",
+   "notes": "官方vmake.ai/pricing口径经2026-12-02/25多源核实转载，官方页未直读。（转载口径） 官方未确认数字以官方页面为准。"
+  },
+  {
+   "id": "agentrouter-free-credits",
+   "name": "AgentRouter 每日签到$25+邀请$50 credits",
+   "provider": "AgentRouter",
+   "category": "新用户福利",
+   "group": "代码与Token",
+   "audience": [
+    "developer"
+   ],
+   "value": "每日重登签到$25 credits、经邀请链接注册$50，免绑卡不可充值，须满1年GitHub或Linux.do账号",
+   "description": "AgentRouter 是社区公益多模型API中转（Claude/GPT/GLM/DeepSeek等），可接Claude Code/Codex/Cursor写脚本改代码。活动内容：免绑卡、平台不卖充值，靠免费credits运行：每日退出重登签到$25、经邀请链接新账号$50（邀请人得0口径）、绑邮箱偶有抽奖；注册须满365天GitHub或Linux.do账号。注意非官方中转，运营方与上游来源未公开，勿传敏感内容，额度规则变动频繁以控制台为准。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://agentrouter.org",
+   "verified_at": "2026-12-28",
+   "notes": "官方FAQ/status口径经2026-12-19/20多源核实转载，官方页未直读；$50为邀请口径。（转载口径） 官方未确认数字以官方页面为准。"
+  },
+  {
+   "id": "moss-platform-signup-30",
+   "name": "MOSS开放平台新用户30点",
+   "provider": "MOSS",
+   "category": "新用户福利",
+   "group": "代码与Token",
+   "audience": [
+    "developer"
+   ],
+   "value": "新用户注册30点、30天有效，可调语言/语音/转写/图片模型API，须大陆手机号",
+   "description": "MOSS开放平台是模思智能模型API平台（语言/语音/转写/图片及视频模型），积分可调API做配音转写和生成素材。活动内容：新用户注册得30点、有效期30天，须大陆手机号；与已收录MOSS Demo征集2000点（2027-01-01）为不同入口。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "中国大陆手机号。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://platform.moss.cn",
+   "verified_at": "2026-12-28",
+   "notes": "聚合报告2026-12-28核实口径，官方页未直读。（转载口径） 官方未确认数字以官方页面为准。"
   }
  ]
 }
