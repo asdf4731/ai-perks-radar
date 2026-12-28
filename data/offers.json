@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28",
+ "updated_at": "2026-12-29",
  "offers": [
   {
    "audience": [
@@ -5295,6 +5295,63 @@
    "url": "https://roboflow.com",
    "verified_at": "2026-12-28",
    "notes": "聚合站2026-12-25/28核厂商页转载，官方页未直读。（转载口径）（转载口径，官方未确认）"
+  },
+  {
+   "id": "spike-land-early-access",
+   "name": "Spike Land 早期访问每月10万次免费工具调用",
+   "provider": "Spike Land",
+   "category": "Waitlist/早期访问",
+   "group": "代码与Token",
+   "audience": [
+    "developer"
+   ],
+   "value": "入选early access每月100,000次免费工具调用，455+工具",
+   "description": "Spike Land 是 MCP 工具聚合服务器，给 AI Agent 一次接上 455+ 现成工具（搜索、抓取、办事等），省去自己逐个对接。活动内容：Wave 2 早期访问 waitlist 开放，填开发者邮箱排队，入选后每月 100,000 次工具调用免费。",
+   "eligibility": "填工作/开发者邮箱加入 waitlist，分批发放 API key；活跃开源开发者优先。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.spike.land/waitlist",
+   "verified_at": "2026-12-29",
+   "notes": "官方 waitlist 页 2026-12-29 查核实；免费额度为官方页口径，绑卡要求官方未写。"
+  },
+  {
+   "id": "naver-bird-invite",
+   "name": "Naver Bird 邀请制免费个人Agent",
+   "provider": "Naver",
+   "category": "邀请制/Waitlist",
+   "group": "Agent与办公",
+   "audience": [
+    "new_user"
+   ],
+   "value": "免费使用，每日限额04:00 KST重置",
+   "description": "Bird 是 Naver 的个人 AI Agent，能在一个对话里办购物、订位、地图、日历和邮件。活动内容：2026-12-16 上线，邀请制加 waitlist 分批放行，免费但有每日用量上限，邀请好友可得重置券。",
+   "eligibility": "须 19 岁以上、完成实名与手机号验证的 Naver 个人账号；无邀请先在 App 内排 waitlist。",
+   "region": "韩国限定（官方口径）。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://bird.naver.com",
+   "verified_at": "2026-12-29",
+   "notes": "转载 2026-12-16~22 引 Naver 官方公告；圣诞拉新 2000 韩元活动已于 2026-12-24 结束。（转载口径，官方未确认）"
+  },
+  {
+   "id": "pocket-agent-waitlist",
+   "name": "Pocket Agent 邀请制购物Agent waitlist",
+   "provider": "Pocket Agent",
+   "category": "邀请制/Waitlist",
+   "group": "Agent与办公",
+   "audience": [
+    "new_user"
+   ],
+   "value": "邀请制抢先使用，免费额度未公布",
+   "description": "Pocket Agent 是可自建的 AI 购物 Agent：给它一个钱包、让它学你的口味，自动查尺码库存并下单。活动内容：目前邀请制，须朋友的 PA-XXXX 码才能建 Agent，无码可进 waitlist 排队。",
+   "eligibility": "须朋友邀请码，或加入官方 waitlist；涉及钱包资金，充值前先看官方条款。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": null,
+   "deadline": null,
+   "url": "https://pocketagent.to",
+   "verified_at": "2026-12-29",
+   "notes": "聚合站 2026-12-23 查官方页转载，waitlist 排位约 1428 为当时快照；定价/绑卡未确认。（转载口径，官方未确认）"
   }
  ]
 }
