@@ -4316,7 +4316,7 @@
    "deadline": null,
    "url": "https://gonkabroker.com/free-llm-api/",
    "verified_at": "2026-12-28",
-   "notes": "官方免费档页核实（2026-12-28 查）；手机验证要求为官方隐私/计费文档转载口径。"
+   "notes": "官方免费档页核实（2026-12-28 查）；手机验证要求为官方隐私/计费文档转载口径（转载口径，官方未确认）。"
   },
   {
    "id": "valyu-search-api-free-credits",
@@ -4584,6 +4584,101 @@
    "url": "https://lingxi.wps.cn",
    "verified_at": "2026-12-28",
    "notes": "2026-12-28 签到工具文档转载口径，官方页未直读。（转载口径，官方未确认）"
+  },
+  {
+   "id": "hive-starter-credits-20",
+   "name": "Hive 新账号 $20 credits",
+   "provider": "Friendly AI Labs Hive",
+   "category": "新用户福利",
+   "group": "代码与Token",
+   "audience": [
+    "developer"
+   ],
+   "value": "登录送 $20 Hive credits 免绑卡，不过期（每日用量上限 $5、每周 5 个免费会话）",
+   "description": "Hive 是云端编程 Agent 工作台，每个 Agent 有自己的云电脑并行写代码、跑测试、提 PR，可写脚本和自动化工具。活动内容：early access 期免费，Google/GitHub（或邮箱口径）登录送 $20 credits 免绑卡免自备 key，不过期；只能在 Hive 内跑其托管模型（Gemini 3.8 Flash，可能含 Claude Haiku 5.5），每日最多用 $5、每周 5 个新免费会话。预览期后云端 Agent 计划 $20/月（会提前通知），本地运行保持免费。",
+   "eligibility": "Google/GitHub 登录（邮箱登录口径并存，以官网为准），每人一份。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://hive.codes",
+   "verified_at": "2026-12-28",
+   "notes": "官方 hive.codes 与 friendlyai.dev 2026-12-17 更新日志核实；$5/天与每周 5 会话上限为官方文档经 2026-12-22 转载核实（转载口径，官方未确认）。"
+  },
+  {
+   "id": "inferway-free-daily-christmas",
+   "name": "Inferway 每日免费 Token + 圣诞 2000 万",
+   "provider": "Inferway",
+   "category": "新用户福利",
+   "group": "代码与Token",
+   "audience": [
+    "developer"
+   ],
+   "value": "注册账号每日约 150 万 Token 免费（口径冲突 260 万）+ 圣诞礼包 2000 万 Token，12-31 前领、领后 30 天有效",
+   "description": "Inferway 是多模型 API 网关（OpenAI 兼容接口），可接脚本/Agent 调 Qwen 等模型写文案代码。活动内容：免费账号每日 Qwen4 35B-A3B Uncensored 约 150 万 Token（早期口径每日 200 万+60 万=260 万，12-24 起下调口径并存，以控制台为准），00:00 UTC 重置，免绑卡免实名；匿名 Playground 每 IP 24 小时 50 万。圣诞礼包每账号一次 2000 万同模型 Token，在控制台 Usage 页领取，2026-12-31 前领取、领后 30 天有效。注意为去拒绝（uncensored）版本，输出合规风险自担，勿传重要数据；免费额度官方提示可能调整。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": "2026-12-31T23:59:59+08:00",
+   "url": "https://inferway.ai",
+   "verified_at": "2026-12-28",
+   "notes": "官方模型页/changelog 经 2026-12-27/28 多源转载核实，官方页未直读；每日额度 150 万与 260 万口径冲突。（转载口径）（转载口径，官方未确认）。"
+  },
+  {
+   "id": "async-affiliate-program",
+   "name": "Async Affiliate 联盟计划（Ambassador 已暂停）",
+   "provider": "Async",
+   "category": "创作者计划",
+   "group": "配音与语音",
+   "audience": [
+    "new_user"
+   ],
+   "value": "获批 25% 订阅佣金（首年）+ 抢先体验新功能；Ambassador 的每月 6000 credits 目前暂停申请",
+   "description": "Async（原 Podcastle）是 AI 音视频创作平台，可做配音、播客、视频剪辑与生成。活动内容：Affiliate 联盟计划开放申请，获批得专属链接，推广订阅得 25% 佣金（首年口径，满 $100 月结 PayPal 口径为转载）+ 抢先体验新功能；此前 Ambassador 计划（全功能+每月 6000 AI credits+25% 佣金）官方 2026-12-14 公告称目前暂停，勿按 Ambassador 额度预期。",
+   "eligibility": "填表申请审核，介绍自己的内容与受众。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://async.com/affiliate",
+   "verified_at": "2026-12-28",
+   "notes": "官方 async.com/affiliate 与 2026-12-14 官方公告核实 Ambassador 暂停；佣金结算细则为转载口径（转载口径，官方未确认）。"
+  },
+  {
+   "id": "gemini-live-api-free-tier",
+   "name": "Gemini Live API 免费档",
+   "provider": "Google Gemini API",
+   "category": "免费档/开源",
+   "group": "配音与语音",
+   "audience": [
+    "developer"
+   ],
+   "value": "Live 1 免费档每日 20 次请求；Duplex 1 每日 5 次，免绑卡",
+   "description": "Gemini Live 是实时语音/音视频对话模型 API，可做语音 Agent、口播交互、看屏问答。活动内容：Gemini API 免费档含 Live 1 与 Live Duplex 1，Live 1 限 5 次/分钟、65000 Token/分钟、20 次/天、5 并发会话，Duplex 1 每日 5 次、1 并发；免费档内容会被用于改进 Google 产品，付费档不。额度偏小，适合试做演示。",
+   "eligibility": "Google AI Studio 账号建 API key，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://ai.google.dev/gemini-api/docs/pricing",
+   "verified_at": "2026-12-28",
+   "notes": "Google 官方定价页口径经 2026-12-17/18/23 多源转载核实，官方页未直读。（转载口径）（转载口径，官方未确认）。"
+  },
+  {
+   "id": "agentry-waitlist",
+   "name": "Agentry Agent 市场 waitlist",
+   "provider": "Agentry",
+   "category": "新 Agent 抢先注册",
+   "group": "Agent与办公",
+   "audience": [
+    "developer"
+   ],
+   "value": "early access waitlist 开放，免费额度未公布",
+   "description": "Agentry 是 AI Agent 市场/发布平台，开发者可经 MCP 发布自托管工具与自动化，用户可发现并运行 Agent。活动内容：early access waitlist 开放登记（2026-12-18 上线 Product Hunt），免费额度与放行节奏未公布。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.producthunt.com/products/agentry-2",
+   "verified_at": "2026-12-28",
+   "notes": "Product Hunt 2026-12-18 上线页转载，官方页未直读。（转载口径）（转载口径，官方未确认）。"
   }
  ]
 }
