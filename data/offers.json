@@ -4344,7 +4344,7 @@
    "category": "新 Agent 抢先注册",
    "group": "其他",
    "audience": [
-    "creator",
+    "new_user",
     "developer"
    ],
    "value": "Beta/waitlist 1000 免费 credits",
