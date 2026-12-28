@@ -762,7 +762,7 @@
       "audience": [
         "new_user"
       ],
-      "value": "Oracle 全球 $50/人最高 $250，其余插件额度限美国",
+      "value": "Oracle 全球 $50/人最高 $250；扩充插件单人实测约 $220、工作区上限约 $840（转载口径）",
       "description": "ChatGPT Business 插件额度可抵扣工作区内第三方插件/连接器的使用费用。活动内容：Oracle 全球 $50/人最高 $250，其余插件额度限美国。",
       "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
       "region": "Oracle 额度全球可用；其余插件额度限美国，以官方活动页为准。",
@@ -770,7 +770,7 @@
       "deadline": null,
       "url": "https://chatgpt.com",
       "verified_at": "2026-12-28",
-      "notes": "活动内容以官方页面为准，条款可能变更。"
+      "notes": "活动内容以官方页面为准，条款可能变更。 2026-12-28 扩充（博主实测转载，官方未确认）：QuickStart、Klaviyo、Docusign、PayPal 各 1250 点，Adobe 500 点，单人实测合计 5500 点约 $220；8 个插件工作区上限约 $840，30 天有效。须先接受横幅再安装连接并在 7 天内调用，提前安装会失去资格；名额与地区限制以官方为准。"
     },
     {
       "id": "openai-skydive-weekly",
@@ -3632,6 +3632,412 @@
       "url": "https://freeaiapi.ai",
       "verified_at": "2026-12-28",
       "notes": "tinylaunch 2026-12-28 上线转载，官方页未直读；为第三方网关，模型可用性与计费以站内为准。（转载口径，官方未确认）"
+    },
+    {
+      "id": "ateve-free-search-fetch-api",
+      "name": "Ateve 免费搜索与抓取 API",
+      "provider": "Ateve",
+      "category": "限时免费额度",
+      "audience": [
+        "developer",
+        "new_user"
+      ],
+      "value": "免费档每日 1000 次 Search + 1000 次 Fetch，免绑卡；Decisions API 限时免费",
+      "description": "Ateve 是面向 AI Agent 的联网搜索与网页抓取 API：Search 返回带来源的搜索结果，Fetch 把网页转成便于模型阅读的文本，可供脚本和 Agent 抓取热点与素材。活动内容：免费档每日各 1000 次，免绑卡，Decisions API 限时免费。",
+      "eligibility": "注册账号并创建 API Key。",
+      "region": "官方未公布地区名单，以官方页面和账号实际显示为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://ateve.ai",
+      "verified_at": "2026-12-28",
+      "notes": "转载实测 2026-12-27，官方页未直读，转载口径、官方未确认；限时免费项的结束时间未公布。"
+    },
+    {
+      "id": "openai-subscription-api-credits",
+      "name": "ChatGPT 付费订阅 API 赠金",
+      "provider": "OpenAI",
+      "category": "限时免费额度",
+      "audience": [
+        "developer"
+      ],
+      "value": "Pro 每月 $100/$200/$500，Business 普通席 $20/高级席 $100、全组最高 $500",
+      "description": "ChatGPT 付费订阅附带可用于 OpenAI API 的月度赠金，API 是让脚本和 Agent 调用模型的接口，赠金可抵扣模型调用费用。活动内容：按订阅档位每月发放，须付费满 7 天并绑定同邮箱的 API 组织，当月不结转。",
+      "eligibility": "持有相应付费订阅满 7 天，API 组织与订阅使用同一邮箱。",
+      "region": "官方未公布地区名单，以官方页面和账号实际显示为准。",
+      "card_required": true,
+      "deadline": null,
+      "url": "https://openai.com",
+      "verified_at": "2026-12-28",
+      "notes": "转载 2026-12-28 引官方文档口径，官方页未直读，转载口径、官方未确认；为付费订阅权益，不是免费注册赠送。"
+    },
+    {
+      "id": "anthropic-subscription-api-credits",
+      "name": "Claude 付费订阅 API 赠金",
+      "provider": "Anthropic",
+      "category": "限时免费额度",
+      "audience": [
+        "developer"
+      ],
+      "value": "Max 每月 $100，Ultra $200，Team $20/$100",
+      "description": "Claude 付费订阅附带可用于 Anthropic API 的月度赠金，可供脚本和 Agent 调用 Claude 模型并抵扣费用。活动内容：按订阅档位每月发放，须付费满 7 天并绑定同邮箱的 API 组织，当月不结转。",
+      "eligibility": "持有相应付费订阅满 7 天，API 组织与订阅使用同一邮箱。",
+      "region": "官方未公布地区名单，以官方页面和账号实际显示为准。",
+      "card_required": true,
+      "deadline": null,
+      "url": "https://www.anthropic.com",
+      "verified_at": "2026-12-28",
+      "notes": "转载 2026-12-28 引官方文档口径，官方页未直读，转载口径、官方未确认；为付费订阅权益。"
+    },
+    {
+      "id": "google-ai-subscription-api-credits",
+      "name": "Google AI 付费订阅 API 赠金",
+      "provider": "Google",
+      "category": "限时免费额度",
+      "audience": [
+        "developer"
+      ],
+      "value": "AI Pro 每月 $10，Ultra $40/$100",
+      "description": "Google AI 付费订阅附带可用于 Google 模型 API 的月度赠金，可供脚本和 Agent 调用 Gemini 等模型并抵扣费用。活动内容：按订阅档位每月发放，须付费满 7 天并绑定同邮箱的 API 组织。",
+      "eligibility": "持有相应付费订阅满 7 天，API 组织与订阅使用同一邮箱。",
+      "region": "官方未公布地区名单，以官方页面和账号实际显示为准。",
+      "card_required": true,
+      "deadline": null,
+      "url": "https://gemini.google.com",
+      "verified_at": "2026-12-28",
+      "notes": "转载 2026-12-28 引官方文档口径，官方页未直读，转载口径、官方未确认；为付费订阅权益，结转规则以官方为准。"
+    },
+    {
+      "id": "devsky-free-vm",
+      "name": "Devsky 首台免费云主机",
+      "provider": "Devsky",
+      "category": "免费档/开源",
+      "audience": [
+        "developer",
+        "new_user"
+      ],
+      "value": "邮箱注册免绑卡免实名，巴黎 4 核 8G/30G Debian，带公网 IP、CLI/MCP",
+      "description": "Devsky 提供可长期运行的云主机，可挂 Agent、机器人和定时脚本，也可装编程 Agent 远程开发。活动内容：邮箱注册，免绑卡免实名，巴黎节点 4 核 8G 内存、30G 硬盘 Debian 系统，带公网 IP，支持 CLI/MCP；每账号每 IP 限 1 台，免费池满需等待。",
+      "eligibility": "邮箱注册；每账号每 IP 限 1 台，免费资源池有空位时开通。",
+      "region": "服务器位于巴黎；注册地区限制未公布，以官方页面为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://devsky.cloud",
+      "verified_at": "2026-12-28",
+      "notes": "转载 2026-12-28，官方页未直读，转载口径、官方未确认；免费池容量有限。"
+    },
+    {
+      "id": "kaggle-free-tpu",
+      "name": "Kaggle 免费 TPU 算力",
+      "provider": "Kaggle",
+      "category": "免费档/开源",
+      "audience": [
+        "developer"
+      ],
+      "value": "手机+身份验证后 TPU v5e-8 每周最高 20 小时，128GB HBM",
+      "description": "Kaggle 是数据科学与机器学习平台，免费 TPU 算力可用于训练和实验大模型、跑推理与数据处理任务。活动内容：完成手机与身份验证后，每周最高 20 小时 TPU v5e-8，128GB HBM，每周重置。",
+      "eligibility": "Kaggle 账号完成手机与身份验证。",
+      "region": "官方未公布地区名单，以官方页面和账号实际显示为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://www.kaggle.com",
+      "verified_at": "2026-12-28",
+      "notes": "转载教程 2026-12-27，官方页未直读，转载口径、官方未确认；配额以账号实际显示为准。"
+    },
+    {
+      "id": "hyperset-december-build-pass",
+      "name": "Hyperset December Build Pass",
+      "provider": "Hyperset",
+      "category": "限时免费额度",
+      "audience": [
+        "developer",
+        "new_user"
+      ],
+      "value": "新老账号免绑卡送 100 Credits，不自动转付费，仅 macOS",
+      "description": "Hyperset 是带运行时视角的编程 Agent，能结合程序实际运行数据写代码和排查问题。活动内容：December Build Pass 新老账号免绑卡送 100 Credits，不自动转为付费，目前仅 macOS，余额 2027-01-04 07:59（北京时间）清零。",
+      "eligibility": "Hyperset 账号，macOS 设备。",
+      "region": "官方未公布地区名单，以官方页面和账号实际显示为准。",
+      "card_required": false,
+      "deadline": "2027-01-03T23:59:00Z",
+      "url": "https://hypersetai.com/december",
+      "verified_at": "2026-12-28",
+      "notes": "转载 2026-12-27，官方页未直读，转载口径、官方未确认。"
+    },
+    {
+      "id": "ibm-linuxone-free-container",
+      "name": "IBM LinuxONE 免费云容器",
+      "provider": "IBM",
+      "category": "免费档/开源",
+      "audience": [
+        "developer",
+        "new_user"
+      ],
+      "value": "免绑卡申请 120 天 2 核 4G/50G（s390x）",
+      "description": "IBM LinuxONE 免费云容器可挂机器人、定时脚本和轻量服务，适合学习 Linux 与 s390x 架构。活动内容：免绑卡申请，120 天使用期，2 核 4G 内存、50G 存储，s390x 架构。",
+      "eligibility": "按官方页面申请。",
+      "region": "官方未公布地区名单，以官方页面和账号实际显示为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://www.ibm.com",
+      "verified_at": "2026-12-28",
+      "notes": "转载 2026-12-27/28，官方页未直读，转载口径、官方未确认；s390x 架构与常见 x86 软件兼容性需留意。"
+    },
+    {
+      "id": "wispbyte-free-hosting",
+      "name": "Wispbyte 永久免费托管",
+      "provider": "Wispbyte",
+      "category": "免费档/开源",
+      "audience": [
+        "developer",
+        "new_user"
+      ],
+      "value": "永久 512MB 内存免费托管，圣诞活动另加 50MB/1G 盘，14 天登录保活",
+      "description": "Wispbyte 提供免费应用与机器人托管，可运行 Discord/Telegram 机器人、轻量 API 和定时脚本。活动内容：永久免费 512MB 内存，圣诞活动另加 50MB 内存与 1G 硬盘；每 14 天登录一次保活。",
+      "eligibility": "注册免费账号并定期登录。",
+      "region": "官方未公布地区名单，以官方页面和账号实际显示为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://wispbyte.com",
+      "verified_at": "2026-12-28",
+      "notes": "转载 2026-12-27/28，官方页未直读，转载口径、官方未确认；圣诞加量活动的期限以官方为准。"
+    },
+    {
+      "id": "solare-free-container",
+      "name": "Solare 免费容器",
+      "provider": "Solare",
+      "category": "免费档/开源",
+      "audience": [
+        "developer",
+        "new_user"
+      ],
+      "value": "新加坡永久 2.5G 内存/12.5G 硬盘容器，抢位开通",
+      "description": "Solare 提供免费云容器，可挂机器人、定时脚本和轻量服务。活动内容：新加坡节点永久免费容器，2.5G 内存、12.5G 硬盘，名额有限需抢位。",
+      "eligibility": "注册账号，节点有空位时开通。",
+      "region": "服务器位于新加坡；注册地区限制未公布。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://me.solare.cc/register",
+      "verified_at": "2026-12-28",
+      "notes": "转载 2026-12-27/28，官方页未直读，转载口径、官方未确认；规格与可用节点以控制台为准。"
+    },
+    {
+      "id": "proxyon-free-traffic",
+      "name": "Proxyon 注册送住宅代理流量",
+      "provider": "Proxyon",
+      "category": "新用户福利",
+      "audience": [
+        "developer",
+        "new_user"
+      ],
+      "value": "注册送 100MB 住宅代理流量，免绑卡免实名",
+      "description": "Proxyon 提供住宅代理服务，程序可经代理 IP 访问网页，用于数据采集、自动化测试等合规场景。活动内容：注册送 100MB 流量，免绑卡免实名。",
+      "eligibility": "注册新账号。",
+      "region": "官方未公布地区名单，以官方页面和账号实际显示为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://proxyon.io",
+      "verified_at": "2026-12-28",
+      "notes": "聚合站 2026-12-27/28 核厂商页转载，转载口径、官方未确认；使用须遵守目标站点与当地规则。"
+    },
+    {
+      "id": "pangolinfo-free-credits",
+      "name": "Pangolinfo 亚马逊抓取 API 免费档",
+      "provider": "Pangolinfo",
+      "category": "限时免费额度",
+      "audience": [
+        "developer",
+        "new_user"
+      ],
+      "value": "免费 60 credits/月，免绑卡",
+      "description": "Pangolinfo 提供亚马逊等电商数据抓取 API，可获取商品、价格、评论等结构化数据供脚本和 Agent 分析。活动内容：免费档每月 60 credits，免绑卡。",
+      "eligibility": "注册新账号。",
+      "region": "官方未公布地区名单，以官方页面和账号实际显示为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://www.pangolinfo.com",
+      "verified_at": "2026-12-28",
+      "notes": "聚合站 2026-12-27/28 核厂商页转载，转载口径、官方未确认；credits 消耗与有效期以控制台为准。"
+    },
+    {
+      "id": "plixsa-free-photo-restoration",
+      "name": "Plixsa 浏览器本地老照片修复",
+      "provider": "Plixsa",
+      "category": "免费档/开源",
+      "audience": [
+        "new_user"
+      ],
+      "value": "浏览器本地修复无限免费，720P 无水印，免注册",
+      "description": "Plixsa 是老照片修复工具，模型在浏览器本地运行、照片不上传，可修复划痕褪色并下载结果。活动内容：无限次免费修复，720P 无水印下载，免注册。",
+      "eligibility": "打开网页即可使用，无需注册。",
+      "region": "官方未公布地区名单，以官方页面和账号实际显示为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://plixsa.com",
+      "verified_at": "2026-12-28",
+      "notes": "聚合站 2026-12-27/28 核厂商页转载，官方页未直读，转载口径、官方未确认。"
+    },
+    {
+      "id": "phanthywork-new-user-points",
+      "name": "PhanthyWork 新用户积分",
+      "provider": "PhanthyWork",
+      "category": "新用户福利",
+      "audience": [
+        "new_user",
+        "developer"
+      ],
+      "value": "注册每 30 天 3000 积分，桌面签到每日 300，邀请双方各 3000（上限 20 人）",
+      "description": "PhanthyWork 是 AI 编程与办公 Agent，可写脚本、处理文档和自动化任务，积分在调用模型与工具时消耗。活动内容：手机号注册每 30 天 3000 积分，桌面端签到每日 300 积分，邀请双方各得 3000 积分、上限 20 人，积分 30 天有效。",
+      "eligibility": "手机号注册；邀请奖励按活动规则发放。",
+      "region": "注册手机号地区要求以官方页面为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://code.phanthy.com",
+      "verified_at": "2026-12-28",
+      "notes": "官方 code.phanthy.com 经 2026-12-25 核实转载；积分消耗规则以产品内显示为准。（转载口径，官方未确认）"
+    },
+    {
+      "id": "google-dialogflow-new-user-credits",
+      "name": "Google Dialogflow 新用户额度",
+      "provider": "Google",
+      "category": "新用户福利",
+      "audience": [
+        "developer"
+      ],
+      "value": "新用户 $1600 credits（Flows $600 + Playbooks $1000），12 个月有效",
+      "description": "Google Dialogflow 是对话式 AI 平台，可搭建客服机器人、语音助手和多轮对话 Agent。活动内容：新用户 $1600 credits，其中 Flows $600、Playbooks $1000，12 个月有效。",
+      "eligibility": "新用户按官方页面开通。",
+      "region": "官方未公布地区名单，以官方页面和账号实际显示为准。",
+      "card_required": null,
+      "deadline": null,
+      "url": "https://cloud.google.com/dialogflow",
+      "verified_at": "2026-12-28",
+      "notes": "转载 2026-12-24，官方页未直读，转载口径、官方未确认；绑卡要求以开通页面为准。"
+    },
+    {
+      "id": "x-premium-free-trial",
+      "name": "X Premium 14 天免费试用",
+      "provider": "X",
+      "category": "限时免费订阅",
+      "audience": [
+        "new_user"
+      ],
+      "value": "14 天免费试用，须美国 IP + 官方链接",
+      "description": "X Premium 是 X 平台付费会员，提供长帖、编辑、优先排序等权益。活动内容：14 天免费试用，须使用美国 IP 并通过官方链接开通。",
+      "eligibility": "通过官方试用链接开通；地区与 IP 要求见活动说明。",
+      "region": "转载口径称须美国 IP，以官方页面为准。",
+      "card_required": null,
+      "deadline": null,
+      "url": "https://x.com",
+      "verified_at": "2026-12-28",
+      "notes": "转载 2026-12-24，官方页未直读，转载口径、官方未确认；试用后自动续费与绑卡要求以开通页面为准。"
+    },
+    {
+      "id": "heygen-ambassador-program",
+      "name": "HeyGen Ambassador 计划",
+      "provider": "HeyGen",
+      "category": "创作者计划",
+      "audience": [
+        "new_user"
+      ],
+      "value": "获批送生成 credits，可申请活动资金，金额未公布",
+      "description": "HeyGen 是数字人口播视频平台，可生成虚拟主播讲解视频。Ambassador 计划面向创作者与推广者，获批送生成 credits，并可申请活动资金，金额未公布。",
+      "eligibility": "提交申请并经审核获批。",
+      "region": "官方未公布地区名单，以官方页面和账号实际显示为准。",
+      "card_required": null,
+      "deadline": null,
+      "url": "https://www.heygen.com",
+      "verified_at": "2026-12-28",
+      "notes": "聚合站 2026-12-28 查官方页转载，转载口径、官方未确认；credits 与资金数额以审核结果为准。"
+    },
+    {
+      "id": "resoloot-waitlist-free-months",
+      "name": "Resoloot 创作者平台 waitlist 福利",
+      "provider": "Resoloot",
+      "category": "新 Agent 抢先注册",
+      "audience": [
+        "new_user"
+      ],
+      "value": "waitlist 用户免费 2 个月，之后 $10/月",
+      "description": "Resoloot 是创作者平台，2026-12-28 上线 waitlist。活动内容：waitlist 名单用户免费使用 2 个月，之后 $10/月。",
+      "eligibility": "加入 waitlist 并获邀开通。",
+      "region": "官方未公布地区名单，以官方页面和账号实际显示为准。",
+      "card_required": null,
+      "deadline": null,
+      "url": "https://resoloot.com",
+      "verified_at": "2026-12-28",
+      "notes": "官方 resoloot.com 核实；免费期后收费与绑卡要求以开通页面为准。"
+    },
+    {
+      "id": "liveterminal-mini-free-trial",
+      "name": "LiveTerminal Mini 免费试用 1 个月",
+      "provider": "LiveTerminal",
+      "category": "限时免费订阅",
+      "audience": [
+        "developer",
+        "new_user"
+      ],
+      "value": "Mini 2 核 4G 免费试用 1 个月，须绑卡 $4.99 预授权冻结 4 天后退",
+      "description": "LiveTerminal 提供云终端与云电脑，可远程运行 Agent、编程工具和常驻脚本。活动内容：Mini 规格 2 核 4G 免费试用 1 个月，须绑卡，$4.99 预授权冻结 4 天后退还。",
+      "eligibility": "注册并绑卡开通试用。",
+      "region": "官方未公布地区名单，以官方页面和账号实际显示为准。",
+      "card_required": true,
+      "deadline": null,
+      "url": "https://liveterminal.ai",
+      "verified_at": "2026-12-28",
+      "notes": "官方定价页经 2026-12-28 核实转载；试用后自动续费规则以官方页面为准，绑卡项请留意。（转载口径，官方未确认）"
+    },
+    {
+      "id": "handshake-openai-chatgpt-plus",
+      "name": "Handshake × OpenAI 送 ChatGPT Plus 4 个月",
+      "provider": "Handshake / OpenAI",
+      "category": "学生优惠",
+      "audience": [
+        "student"
+      ],
+      "value": "ChatGPT Plus 免费 4 个月（原价约 $80），做愿景板任务领取",
+      "description": "Handshake 是高校学生求职平台，与 OpenAI 合作向学生赠送 ChatGPT Plus，可用于学习、写作和求职准备。活动内容：免费 4 个月 Plus，完成愿景板任务领取；限美国高校在校生并需 .edu 邮箱验证，2026-12-29 截止。",
+      "eligibility": "美国高校在校生，.edu 邮箱验证，完成指定任务。",
+      "region": "限美国高校在校生。",
+      "card_required": null,
+      "deadline": "2026-12-29T23:59:59Z",
+      "url": "https://joinhandshake.com",
+      "verified_at": "2026-12-28",
+      "notes": "转载 2026-12-27，官方页未直读，转载口径、官方未确认；截止时区未公布。"
+    },
+    {
+      "id": "manus-christmas-gift-pro",
+      "name": "Manus 圣诞赠送 Pro 1 个月",
+      "provider": "Manus",
+      "category": "拉新奖励",
+      "audience": [
+        "new_user"
+      ],
+      "value": "付费会员 2026-12-30 前可赠好友 1 个月 Pro",
+      "description": "Manus 是通用 AI Agent，可做调研、文档、幻灯片和自动化任务。活动内容：付费会员在 2026-12-30 前可赠送好友 1 个月 Pro。",
+      "eligibility": "赠送方为 Manus 付费会员，受赠方按活动规则领取。",
+      "region": "官方未公布地区名单，以官方页面和账号实际显示为准。",
+      "card_required": true,
+      "deadline": "2026-12-30T23:59:59Z",
+      "url": "https://manus.im",
+      "verified_at": "2026-12-28",
+      "notes": "转载口径，官方页未直读，官方未确认；赠送次数与领取规则以产品内显示为准。"
+    },
+    {
+      "id": "github-copilot-fusion-discount",
+      "name": "GitHub Copilot Fusion 模型 7 折",
+      "provider": "GitHub",
+      "category": "限时免费额度",
+      "audience": [
+        "developer"
+      ],
+      "value": "付费 Copilot 用户 Fusion 模型成本 7 折至 2026-12-31，免优惠码",
+      "description": "GitHub Copilot 是 AI 编程助手，Fusion 为模型路由功能，可在编程时自动选择模型。活动内容：付费 Copilot 用户使用 Fusion 模型成本 7 折，免优惠码，至 2026-12-31。",
+      "eligibility": "付费 GitHub Copilot 用户。",
+      "region": "官方未公布地区名单，以官方页面和账号实际显示为准。",
+      "card_required": true,
+      "deadline": "2026-12-31T23:59:59Z",
+      "url": "https://github.com/features/copilot",
+      "verified_at": "2026-12-28",
+      "notes": "官方 GitHub 文档经 2026-12-26 核实转载；为付费用户折扣，不是免费额度。（转载口径，官方未确认）"
     }
   ]
 }
