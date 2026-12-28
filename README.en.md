@@ -4,7 +4,22 @@
 
 A curated index of AI tool perks and support programs: free subscriptions, free credits, student discounts, open-source maintainer programs, creator programs, early-access/waitlist launches, and referral rewards. Every entry explains **what the tool does and what the credits can be used for**, plus the offer details, eligibility, regional restrictions, whether a payment card is required, the deadline, a link, and the date it was last checked — written for readers in any country.
 
-Currently **160 offers** (data updated 2026-12-28), updated continuously: new offers and term changes are added as they are found, and confirmed-expired entries are removed.
+Currently **222 offers** (data updated 2026-12-28), updated continuously: new offers and term changes are added as they are found, and confirmed-expired entries are removed.
+
+## Groups
+
+All offers are published grouped by primary use, and every entry carries its official URL so you can go straight to the vendor's site:
+
+| Group | Count | Contents |
+| --- | ---: | --- |
+| 🖼️ 生图 (Image generation) | 9 | Free image generation, editing, portraits, photo restoration |
+| 🎬 生视频 (Video generation) | 39 | Free video generation, short drama/anime, digital humans, creator programs |
+| 💻 代码与Token (Code & tokens) | 95 | Coding tools, model APIs and token credits, LLM subscription perks |
+| 🎙️ 配音与语音 (Voice & audio) | 11 | TTS, transcription, voice agents, video sound/music |
+| 🤖 Agent与办公 (Agents & office) | 38 | Personal/general agents, office assistants, automation tools |
+| 🧩 其他 (Other) | 30 | Hosting/containers, data APIs, translation, 3D, membership trials |
+
+Offers spanning multiple uses are filed under their primary use; see each entry for the full description. The live site has group navigation with counts at the top and renders one section per group.
 
 ## Sources and trust levels
 
@@ -18,6 +33,7 @@ Not included: reseller/mirror credits, shared accounts, group-buy schemes, or co
 
 ## Features
 
+- 🗂️ Grouped publishing: image generation / video generation / code & tokens / voice & audio / agents & office / other, with group navigation and counts; every card prominently shows the official URL
 - 📋 Offer cards with search, audience filters (maintainer / student / new user / developer), "no card required" and "not expired" toggles, and deadline sorting
 - ⏰ Deadline badges, highlighted when an offer ends within 3 days
 - 🔍 GitHub repo eligibility check: enter `owner/repo` to see stars, forks, license, and activity, roughly matched against maintainer programs such as Copilot, Codex for Open Source, Claude for Open Source, Qoder, and JetBrains
@@ -53,6 +69,7 @@ Offers live in [`data/offers.json`](data/offers.json) as `{ "updated_at": "YYYY-
 | `name` | string | Offer name |
 | `provider` | string | Vendor |
 | `category` | string | Category, e.g. open-source maintainer program, student discount |
+| `group` | string | Primary-use group: `生图` / `生视频` / `代码与Token` / `配音与语音` / `Agent与办公` / `其他` |
 | `audience` | string[] | `maintainer` / `student` / `new_user` / `developer` |
 | `value` | string | Value summary, e.g. "6 months of ChatGPT Pro" |
 | `description` | string | Full explanation: what the tool does, what credits are for, offer details |
@@ -60,7 +77,7 @@ Offers live in [`data/offers.json`](data/offers.json) as `{ "updated_at": "YYYY-
 | `region` | string | Regional restrictions, stated factually (including exclusions) |
 | `card_required` | boolean \| null | Whether a payment card is required; `null` if unknown, explained in notes |
 | `deadline` | string \| null | ISO timestamp, or `null` for ongoing/unknown, explained in notes |
-| `url` | string | Vendor-owned domain, official offer page preferred |
+| `url` | string | Official URL on the vendor-owned domain, official offer page preferred, shown in full on each card |
 | `verified_at` | string | Date last checked, `YYYY-MM-DD` |
 | `notes` | string | Caveats and source level: auto-renewal, expiry rules, caps, second-hand labels |
 

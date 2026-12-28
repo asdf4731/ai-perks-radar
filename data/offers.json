@@ -7,6 +7,7 @@
       ],
       "card_required": false,
       "category": "开源维护者计划",
+      "group": "代码与Token",
       "deadline": null,
       "description": "入选的开源维护者获得 6 个月 ChatGPT Pro、有条件的 Codex Security 访问和项目 API 额度。",
       "eligibility": "被广泛使用项目的核心/主要维护者；审核看项目使用量、生态重要性和真实维护记录（review PR、分拣 issue、发版本）。无公开 Star 硬门槛。",
@@ -26,6 +27,7 @@
       ],
       "card_required": false,
       "category": "开源维护者计划",
+      "group": "代码与Token",
       "deadline": null,
       "description": "符合任一赛道的开源维护者/贡献者可申请 6 个月免费 Claude Ultra，含 Claude Code。",
       "eligibility": "任一：500+ 依赖仓库或 100+ 依赖包或 20 万+ 月下载；基金会/语言项目核心贡献者；近 12 个月 100+ 被合并的外部 PR；仓库 20+ 外部贡献者；OpenSSF criticality ≥0.4。另需 GitHub 账号满 2 年、近 90 天有公开活动、OSI 许可证项目。",
@@ -44,6 +46,7 @@
       ],
       "card_required": false,
       "category": "开源维护者计划",
+      "group": "代码与Token",
       "deadline": null,
       "description": "受欢迎的开源仓库维护者和认证教师可免费使用 Copilot Pro，资格每月复核。活动内容：Copilot Pro 免费（标价 $10/月，含每月 AI Credits）。",
       "eligibility": "热门开源仓库的维护者；GitHub 未公布 Star/下载量门槛，以账号 Copilot 设置页是否显示资格为准。",
@@ -63,6 +66,7 @@
       ],
       "card_required": true,
       "category": "限时送积分",
+      "group": "代码与Token",
       "deadline": "2026-12-31T23:59:59Z",
       "description": "活动期内 Free 用户升级个人付费版，送 10,000 bonus credits，3 个工作日内到账，2027-01-31 过期。",
       "eligibility": "18 岁以上个人用户，社交或 Builder ID 登录的个人付费订阅；组织/企业/创业账号除外；每人每账号一次。",
@@ -82,6 +86,7 @@
       ],
       "card_required": true,
       "category": "新用户福利",
+      "group": "代码与Token",
       "deadline": null,
       "description": "首次从 Free 升级任意付费档，当月剩余时间免费，另送 500 trial credits。活动内容：升级当月剩余时间免费 + 500 trial credits（12 个月有效）。",
       "eligibility": "首次升级的个人用户（社交或 Builder ID 登录）。月初升级免费时间最长。",
@@ -101,6 +106,7 @@
       ],
       "card_required": false,
       "category": "开源维护者计划",
+      "group": "代码与Token",
       "deadline": null,
       "description": "成熟开源项目的项目负责人/核心贡献者可申请免费 All Products Pack 及 Team Tools 许可证。",
       "eligibility": "活跃、有生态影响力的非商业开源项目；需公开仓库和开源许可证，逐个审核。个人非商业使用可直接用免费版 IDE，无需申请。",
@@ -120,6 +126,7 @@
       ],
       "card_required": false,
       "category": "开源维护者计划",
+      "group": "代码与Token",
       "deadline": null,
       "description": "公开仓库可免费使用 CodeRabbit 的 PR 评审（Team 档功能），无时间限制。活动内容：公开仓库 AI 代码评审免费（Team 功能）。",
       "eligibility": "公开的 GitHub/GitLab 等仓库；限流随项目热度变化，低 Star 仓库需手动触发评审。",
@@ -138,6 +145,7 @@
       ],
       "card_required": false,
       "category": "新 Agent 抢先注册",
+      "group": "Agent与办公",
       "deadline": null,
       "description": "个人 AI Agent Hey Momo 的付费内测：等候名单申请，通过后报告 Momo 做错的任务和 App Bug 赚礼品卡。",
       "eligibility": "等候名单审核通过；iPhone/iPad/Mac；需开启 Help improve Momo（对话会被团队查看用于改进）。",
@@ -157,6 +165,7 @@
       ],
       "card_required": true,
       "category": "限时免费订阅",
+      "group": "Agent与办公",
       "deadline": null,
       "description": "符合资格的账号新建 Business 工作区，首月免费，次月起 $25/席位/月自动续费。活动内容：首月 $0（1 个 Standard 席位 $25，或受邀账号最多 5 席位）。",
       "eligibility": "定向优惠：需在 ChatGPT 内看到试用入口、收到邮件邀请，或通过优惠链接且账号通过资格校验（近期有付费计划的账号通常不符合）。资格以账号实际显示为准。",
@@ -175,6 +184,7 @@
       ],
       "card_required": true,
       "category": "学生优惠",
+      "group": "代码与Token",
       "deadline": "2026-12-31T23:59:59Z",
       "description": "18 岁以上高校学生经 SheerID 验证，可免费一年 Google AI 计划，含 Gemini 高级功能和云存储。",
       "eligibility": "18+ 高校在读学生，个人 Google 账号，SheerID 学生验证；美国高校学生得 AI Pro，其他 140+ 市场得 AI Plus。",
@@ -194,6 +204,7 @@
       ],
       "card_required": false,
       "category": "开源维护者计划",
+      "group": "代码与Token",
       "deadline": null,
       "description": "开源维护者/活跃贡献者申请通过后，无付费订阅的账号得 1 个月 Ultra；付费账号得 20,000 加量 Credits（3 个月有效）。",
       "eligibility": "GitHub 账号满 2 年、近 90 天有公开开源活动，且满足任一：维护仓库合计 1,000+ Star、100+ 依赖仓库、5 万+ 月下载、近一年 20+ 被合并外部 PR、10+ 外部贡献者等。",
@@ -213,6 +224,7 @@
       ],
       "card_required": false,
       "category": "开发者扶持计划",
+      "group": "代码与Token",
       "deadline": null,
       "description": "面向用 Grok 构建产品的开发者和开源维护者，入选者得 Ultra 订阅、新功能抢先体验和与团队直连的反馈渠道。",
       "eligibility": "申请制，滚动审核；需提交 GitHub 主页和作品链接，开源维护者需填维护的仓库。官方未公布量化门槛。",
@@ -232,6 +244,7 @@
       ],
       "card_required": null,
       "category": "开发者扶持计划",
+      "group": "其他",
       "deadline": null,
       "description": "成立 2 年内、融资少于 $5M 的创业公司可申请 $50,000 credits；无公司背书、年收入低于 $200k 的小型开源项目可申请豁免 12 个月过期限制。",
       "eligibility": "创业公司或小型开源项目；credits 不可用于 AI 工具类产品（2026-09-14 起）。",
@@ -251,6 +264,7 @@
       ],
       "card_required": false,
       "category": "开源维护者计划",
+      "group": "代码与Token",
       "deadline": null,
       "description": "使用 OSI 批准许可证的非商业开源项目可申请免费使用 Greptile AI PR 评审。活动内容：AI 代码评审免费（合格开源项目）。",
       "eligibility": "公开的 GitHub/GitLab 项目，OSI 许可证，非商业；需申请审核。",
@@ -269,6 +283,7 @@
       ],
       "card_required": false,
       "category": "学生优惠",
+      "group": "代码与Token",
       "deadline": null,
       "description": "认证学生免费获得 GitHub Pro、Copilot Student、Codespaces 及 Azure $100、JetBrains、1Password 等伙伴福利。",
       "eligibility": "13 岁以上在读学生（学位/文凭课程），个人 GitHub 账号，需学生身份验证。",
@@ -288,6 +303,7 @@
       ],
       "card_required": true,
       "category": "开源维护者计划",
+      "group": "其他",
       "deadline": null,
       "description": "非营利开源项目可申请每年续期的 Cloudflare 服务额度，含 Pro/Business/Enterprise 计划升级和更高的 Workers、Pages、R2 配额。",
       "eligibility": "使用公认开源许可证的开源项目，且以非营利方式运营并契合项目使命；额度按项目需求核定。",
@@ -306,6 +322,7 @@
       ],
       "card_required": null,
       "category": "开源维护者计划",
+      "group": "其他",
       "deadline": null,
       "description": "开源项目团队可免费使用 1Password Teams，含开发者工具（SSH 密钥管理、Git 签名等）。",
       "eligibility": "项目核心贡献者；项目至少 30 天、活跃、宽松开源许可证、非商业；需 Teams 账号且申请人为 Owner。",
@@ -325,6 +342,7 @@
       ],
       "card_required": false,
       "category": "开源维护者计划",
+      "group": "其他",
       "deadline": null,
       "description": "开源项目可申请免费 Sentry 赞助计划，含错误追踪、性能监控、回放和 Seer AI 功能额度。",
       "eligibility": "使用 Apache/MIT 等友好许可证的开源项目，申请审核。",
@@ -343,6 +361,7 @@
       ],
       "card_required": null,
       "category": "限时送积分",
+      "group": "代码与Token",
       "deadline": "2026-12-31T23:59:59+08:00",
       "description": "二期报名成功后获得 AI 资源包；根据报名时的微信云开发环境情况，还可获得 6 个月个人版环境或 120 元云开发代金券。文本模型不只混元，官方二期列表含 hy4、deepseek-v4.1-flash 等。",
       "eligibility": "一个小程序账号只能参与一次，报名时仅支持选择微信云开发环境；无腾讯云账号时报名会默认创建。个人主体是否可参加以微信公众平台报名页实际显示为准。",
@@ -362,6 +381,7 @@
       ],
       "card_required": null,
       "category": "创作比赛送额度",
+      "group": "生视频",
       "deadline": "2027-02-20T23:59:59Z",
       "description": "以 The Solo Agency 为主题，用 CapCut AI 独立完成一部节日短片；官方确认可申请 CapCut AI credits，免费参赛。",
       "eligibility": "按 ADC 106 AI Filmmaking - CapCut AI 类别规则提交节日短片；credits 申请入口和所需账号信息以官方参赛页为准。",
@@ -380,6 +400,7 @@
       ],
       "card_required": null,
       "category": "新 Agent 抢先注册",
+      "group": "Agent与办公",
       "deadline": null,
       "description": "个人 AI 助理，官方定价页称免费档可使用邮件、日程、购物、文档和定时任务等功能；升级主要增加用量。",
       "eligibility": "注册账号后使用免费档；官方定价页未公布邀请或审核门槛。",
@@ -399,6 +420,7 @@
       ],
       "card_required": false,
       "category": "免费档/开源",
+      "group": "Agent与办公",
       "deadline": null,
       "description": "Hermes Agent 可用 Free 档体验免费模型，也可本地下载开源版并接自己的模型服务商；付费档包含托管工具、付费模型和一个云端 Agent。",
       "eligibility": "Free 档仅可使用免费模型；本地版需自行准备模型 API 或本地模型。Plus 为 $20/月，Super $100/月，Ultra $200/月。",
@@ -416,6 +438,7 @@
       "name": "Devin 连接付费 ChatGPT 送额度",
       "provider": "Devin",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "new_user"
       ],
@@ -434,6 +457,7 @@
       "name": "Perplexity 节日积分",
       "provider": "Perplexity",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "new_user"
       ],
@@ -452,6 +476,7 @@
       "name": "Claude 付费档用量优惠",
       "provider": "Anthropic",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "new_user"
       ],
@@ -470,6 +495,7 @@
       "name": "Claude Duet 推广额度",
       "provider": "Anthropic",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "new_user"
       ],
@@ -488,6 +514,7 @@
       "name": "WorkBuddy 限免与拉新",
       "provider": "腾讯",
       "category": "拉新奖励",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -506,6 +533,7 @@
       "name": "Google Antigravity 额度重置",
       "provider": "Google",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -524,6 +552,7 @@
       "name": "Google Antigravity Apps 免费部署",
       "provider": "Google",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -542,6 +571,7 @@
       "name": "Google Antigravity 科研计划",
       "provider": "Google",
       "category": "开发者扶持计划",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -560,6 +590,7 @@
       "name": "Qoder 国际版首月优惠",
       "provider": "Qoder",
       "category": "限时免费订阅",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -578,6 +609,7 @@
       "name": "Qoder CN 新用户试用",
       "provider": "阿里巴巴",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -596,6 +628,7 @@
       "name": "Replit Pro 免费 2 个月",
       "provider": "Replit",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -614,6 +647,7 @@
       "name": "Vercel Holiday Bundle",
       "provider": "Vercel",
       "category": "限时免费订阅",
+      "group": "其他",
       "audience": [
         "developer"
       ],
@@ -632,6 +666,7 @@
       "name": "JetBrains Junie Lite 免费档",
       "provider": "JetBrains",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -650,6 +685,7 @@
       "name": "Manus 首次订阅加赠积分",
       "provider": "Manus",
       "category": "限时免费订阅",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -668,6 +704,7 @@
       "name": "LightVela 免费 1 个月",
       "provider": "LightVela",
       "category": "新用户福利",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -686,6 +723,7 @@
       "name": "TRAE 中国版新用户积分",
       "provider": "字节跳动",
       "category": "新用户福利",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -704,6 +742,7 @@
       "name": "OpenCode 免费模型",
       "provider": "OpenCode",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -722,6 +761,7 @@
       "name": "Clixad 免费模型额度",
       "provider": "Clixad",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -740,6 +780,7 @@
       "name": "华为云码道新用户积分",
       "provider": "华为云",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer",
         "student"
@@ -759,6 +800,7 @@
       "name": "ChatGPT Business 插件额度",
       "provider": "OpenAI",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "new_user"
       ],
@@ -777,6 +819,7 @@
       "name": "OpenAI Skydive 每周免费分钟",
       "provider": "OpenAI",
       "category": "限时免费额度",
+      "group": "其他",
       "audience": [
         "new_user"
       ],
@@ -795,6 +838,7 @@
       "name": "OpenAI Codex 预览 waitlist",
       "provider": "OpenAI",
       "category": "新 Agent 抢先注册",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -813,6 +857,7 @@
       "name": "Claude SMB Workshop 送 Max 1 个月",
       "provider": "Anthropic",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "new_user"
       ],
@@ -831,6 +876,7 @@
       "name": "Claude Guest Pass 拉新",
       "provider": "Anthropic",
       "category": "拉新奖励",
+      "group": "代码与Token",
       "audience": [
         "new_user"
       ],
@@ -849,6 +895,7 @@
       "name": "Grok Bot 每周用量翻倍",
       "provider": "xAI",
       "category": "限时免费额度",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -867,6 +914,7 @@
       "name": "Zapier MCP 工具调用暂免费",
       "provider": "Zapier",
       "category": "限时免费额度",
+      "group": "Agent与办公",
       "audience": [
         "developer"
       ],
@@ -885,6 +933,7 @@
       "name": "Google AI Studio Agent 部署",
       "provider": "Google",
       "category": "新 Agent 抢先注册",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -903,6 +952,7 @@
       "name": "Prompt2Agent Free Early Access",
       "provider": "Prompt2Agent",
       "category": "新 Agent 抢先注册",
+      "group": "Agent与办公",
       "audience": [
         "developer"
       ],
@@ -921,6 +971,7 @@
       "name": "OpenHands 申请额度",
       "provider": "OpenHands",
       "category": "开发者扶持计划",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -939,6 +990,7 @@
       "name": "Fireworks AI 免费微调训练",
       "provider": "Fireworks AI",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -957,6 +1009,7 @@
       "name": "Daytona 新账号沙箱额度",
       "provider": "Daytona",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -975,6 +1028,7 @@
       "name": "Altare Always Free 云容器",
       "provider": "Altare",
       "category": "限时免费额度",
+      "group": "其他",
       "audience": [
         "developer"
       ],
@@ -993,6 +1047,7 @@
       "name": "pc.place 云电脑额度",
       "provider": "pc.place",
       "category": "限时免费额度",
+      "group": "其他",
       "audience": [
         "developer"
       ],
@@ -1011,6 +1066,7 @@
       "name": "天翼 AI 云电脑免费 1 个月",
       "provider": "天翼云",
       "category": "限时免费额度",
+      "group": "其他",
       "audience": [
         "new_user"
       ],
@@ -1029,6 +1085,7 @@
       "name": "Render 假期额度",
       "provider": "Render",
       "category": "限时免费额度",
+      "group": "其他",
       "audience": [
         "developer"
       ],
@@ -1047,6 +1104,7 @@
       "name": "Botkeep 圣诞免费托管",
       "provider": "Botkeep",
       "category": "限时免费额度",
+      "group": "其他",
       "audience": [
         "developer"
       ],
@@ -1065,6 +1123,7 @@
       "name": "Muse 拉新词元",
       "provider": "Muse",
       "category": "拉新奖励",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -1083,6 +1142,7 @@
       "name": "小红书 Dots API 免费体验",
       "provider": "小红书",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1101,6 +1161,7 @@
       "name": "dl.new Free 每周额度",
       "provider": "dl.new",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1119,6 +1180,7 @@
       "name": "科大讯飞星辰 MaaS 新用户额度",
       "provider": "科大讯飞",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1137,6 +1199,7 @@
       "name": "SCNet 新客额度",
       "provider": "SCNet",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1155,6 +1218,7 @@
       "name": "腾讯网盘 AI 网盘内测",
       "provider": "腾讯",
       "category": "新 Agent 抢先注册",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -1173,6 +1237,7 @@
       "name": "Sybil 全模型限时免费",
       "provider": "Sybil",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1191,6 +1256,7 @@
       "name": "有道龙虾 LobsterAI 积分",
       "provider": "有道",
       "category": "拉新奖励",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -1209,6 +1275,7 @@
       "name": "阿里云百炼新用户额度",
       "provider": "阿里云",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1227,6 +1294,7 @@
       "name": "商汤 SenseNova 公测免费",
       "provider": "商汤科技",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1245,6 +1313,7 @@
       "name": "蚂蚁数科 DTMaaS Credits",
       "provider": "蚂蚁数科",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1263,6 +1332,7 @@
       "name": "Fish Audio 免费 TTS",
       "provider": "Fish Audio",
       "category": "限时免费额度",
+      "group": "配音与语音",
       "audience": [
         "new_user"
       ],
@@ -1281,6 +1351,7 @@
       "name": "腾讯 EdgeOne Makers 免费模型额度",
       "provider": "腾讯云",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1299,6 +1370,7 @@
       "name": "Arka 新账号额度",
       "provider": "Arka",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1317,6 +1389,7 @@
       "name": "七牛云 Conatus 每日免费 Token",
       "provider": "七牛云",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1335,6 +1408,7 @@
       "name": "腾讯 TokenHub 新人包",
       "provider": "腾讯云",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1353,6 +1427,7 @@
       "name": "Inception Mercury 新账号额度",
       "provider": "Inception Labs",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1371,6 +1446,7 @@
       "name": "中国移动云 MoMA 额度",
       "provider": "中国移动云",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1389,6 +1465,7 @@
       "name": "硅基流动实名券",
       "provider": "硅基流动",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1407,6 +1484,7 @@
       "name": "智谱开放平台新用户额度",
       "provider": "智谱",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1425,6 +1503,7 @@
       "name": "智谱 AutoClaw 注册额度",
       "provider": "智谱",
       "category": "限时免费额度",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -1443,6 +1522,7 @@
       "name": "Google Cloud Express Mode",
       "provider": "Google",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1461,6 +1541,7 @@
       "name": "HubSpot Christmas AI GTM Stack",
       "provider": "HubSpot",
       "category": "开发者扶持计划",
+      "group": "其他",
       "audience": [
         "new_user"
       ],
@@ -1479,6 +1560,7 @@
       "name": "GeeksforGeeks Build with Codex 送 Plus",
       "provider": "GeeksforGeeks",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "new_user"
       ],
@@ -1497,6 +1579,7 @@
       "name": "百度千帆新用户额度",
       "provider": "百度智能云",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1515,6 +1598,7 @@
       "name": "火山方舟新用户额度",
       "provider": "火山引擎",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1533,6 +1617,7 @@
       "name": "商汤小浣熊新用户积分",
       "provider": "商汤科技",
       "category": "限时免费额度",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -1551,6 +1636,7 @@
       "name": "阿里云 Token Plan 新客 5 折",
       "provider": "阿里云",
       "category": "限时免费订阅",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1569,6 +1655,7 @@
       "name": "阿里云万镜一刻新用户福利",
       "provider": "阿里云",
       "category": "限时免费额度",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -1587,6 +1674,7 @@
       "name": "秒悟 Meoo 新用户积分",
       "provider": "秒悟",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "new_user"
       ],
@@ -1605,6 +1693,7 @@
       "name": "Cloudflare Workers AI 每日免费额度",
       "provider": "Cloudflare",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1623,6 +1712,7 @@
       "name": "ScaleDown 限时免费 API",
       "provider": "ScaleDown",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1641,6 +1731,7 @@
       "name": "OpenRouter GLM-5.4 免费端点",
       "provider": "OpenRouter",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1659,6 +1750,7 @@
       "name": "OpenRouter Inworld 语音免费版",
       "provider": "OpenRouter",
       "category": "限时免费额度",
+      "group": "配音与语音",
       "audience": [
         "developer"
       ],
@@ -1677,6 +1769,7 @@
       "name": "Munito AI 免费档",
       "provider": "Munito AI",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1695,6 +1788,7 @@
       "name": "云知声 U Plan Free",
       "provider": "云知声",
       "category": "限时免费额度",
+      "group": "配音与语音",
       "audience": [
         "developer"
       ],
@@ -1713,6 +1807,7 @@
       "name": "有道智云新用户试用金",
       "provider": "有道",
       "category": "限时免费额度",
+      "group": "其他",
       "audience": [
         "developer"
       ],
@@ -1731,6 +1826,7 @@
       "name": "Entrim 新用户额度",
       "provider": "Entrim",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1749,6 +1845,7 @@
       "name": "VModel 新用户额度",
       "provider": "VModel",
       "category": "限时免费额度",
+      "group": "生视频",
       "audience": [
         "developer"
       ],
@@ -1767,6 +1864,7 @@
       "name": "Hanzo AI 新账号试用额度",
       "provider": "Hanzo AI",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1785,6 +1883,7 @@
       "name": "OpenAdapter Free 档",
       "provider": "OpenAdapter",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1803,6 +1902,7 @@
       "name": "七牛云 Nemotron 3 Ultra 免费版",
       "provider": "七牛云",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1821,6 +1921,7 @@
       "name": "顺德算力体验券",
       "provider": "佛山市顺德区政府",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1839,6 +1940,7 @@
       "name": "Agnes AI / Pavo Flash 免费试用",
       "provider": "Agnes AI",
       "category": "限时免费额度",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -1857,6 +1959,7 @@
       "name": "智谱 GLM Coding 体验卡 / ZCode Start Plan",
       "provider": "智谱",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1875,6 +1978,7 @@
       "name": "千问办公首激活会员",
       "provider": "阿里巴巴",
       "category": "限时免费额度",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -1893,6 +1997,7 @@
       "name": "ZenMux 假期充值返额度",
       "provider": "ZenMux",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1911,6 +2016,7 @@
       "name": "百川智能开放平台赠送金",
       "provider": "百川智能",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1929,6 +2035,7 @@
       "name": "Retell AI 新账号额度",
       "provider": "Retell AI",
       "category": "限时免费额度",
+      "group": "配音与语音",
       "audience": [
         "developer"
       ],
@@ -1947,6 +2054,7 @@
       "name": "AI21 Labs 新账号额度",
       "provider": "AI21 Labs",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -1965,6 +2073,7 @@
       "name": "help.ai 新工作区额度",
       "provider": "help.ai",
       "category": "限时免费额度",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -1983,6 +2092,7 @@
       "name": "阿里云 AI 网关试用额度",
       "provider": "阿里云",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -2001,6 +2111,7 @@
       "name": "阿里云国际新账号额度",
       "provider": "Alibaba Cloud",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -2019,6 +2130,7 @@
       "name": "阿里云 OPC Token 补贴",
       "provider": "阿里云",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -2037,6 +2149,7 @@
       "name": "Mindcase Break the Feed",
       "provider": "Mindcase",
       "category": "限时免费额度",
+      "group": "其他",
       "audience": [
         "developer"
       ],
@@ -2055,6 +2168,7 @@
       "name": "BytePlus V-Start 创业加速",
       "provider": "BytePlus",
       "category": "开发者扶持计划",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -2073,6 +2187,7 @@
       "name": "Kiro for Startups",
       "provider": "Kiro (AWS)",
       "category": "开发者扶持计划",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -2091,6 +2206,7 @@
       "name": "ElevenLabs Starter 首月与创作者计划",
       "provider": "ElevenLabs",
       "category": "限时免费额度",
+      "group": "配音与语音",
       "audience": [
         "new_user"
       ],
@@ -2109,6 +2225,7 @@
       "name": "Google Vids 免费 AI 视频",
       "provider": "Google",
       "category": "限时免费额度",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2127,6 +2244,7 @@
       "name": "Runware Creator Program",
       "provider": "Runware",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2145,6 +2263,7 @@
       "name": "Runware Startup Program",
       "provider": "Runware",
       "category": "开发者扶持计划",
+      "group": "生视频",
       "audience": [
         "developer"
       ],
@@ -2163,6 +2282,7 @@
       "name": "GenPixy Creator Program",
       "provider": "GenPixy",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2181,6 +2301,7 @@
       "name": "Npati Creator Program",
       "provider": "Npati",
       "category": "创作者计划",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -2199,6 +2320,7 @@
       "name": "Wiro for Startups",
       "provider": "Wiro",
       "category": "开发者扶持计划",
+      "group": "生视频",
       "audience": [
         "developer"
       ],
@@ -2217,6 +2339,7 @@
       "name": "Beeble Creator Program",
       "provider": "Beeble",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2235,6 +2358,7 @@
       "name": "Pollo AI Creative Partner Program",
       "provider": "Pollo AI",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2253,6 +2377,7 @@
       "name": "OiiOii CPP 3.0 创作者计划",
       "provider": "OiiOii",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2271,6 +2396,7 @@
       "name": "Higgsfield Earn",
       "provider": "Higgsfield",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2289,6 +2415,7 @@
       "name": "Higgsfield Talent / CPP",
       "provider": "Higgsfield",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2307,6 +2434,7 @@
       "name": "Renoise Creator Program",
       "provider": "Renoise",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2325,6 +2453,7 @@
       "name": "AIFACECRAFT Creator Partner",
       "provider": "AIFACECRAFT",
       "category": "创作者计划",
+      "group": "生图",
       "audience": [
         "new_user"
       ],
@@ -2343,6 +2472,7 @@
       "name": "VidRush Creator Partnership",
       "provider": "VidRush",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2361,6 +2491,7 @@
       "name": "Athana Creator Partner",
       "provider": "Athana",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2379,6 +2510,7 @@
       "name": "RUN Creator Program",
       "provider": "RUN",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2397,6 +2529,7 @@
       "name": "SwayByte Creator Program",
       "provider": "SwayByte",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2415,6 +2548,7 @@
       "name": "Topview AI Creator Partnership",
       "provider": "Topview AI",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2433,6 +2567,7 @@
       "name": "Krea Creator Program",
       "provider": "Krea",
       "category": "创作者计划",
+      "group": "生图",
       "audience": [
         "new_user"
       ],
@@ -2451,6 +2586,7 @@
       "name": "AIVideosUGC Partner",
       "provider": "AIVideosUGC",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2469,6 +2605,7 @@
       "name": "AI Studios Creator Promotion",
       "provider": "DeepBrain AI Studios",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2487,6 +2624,7 @@
       "name": "GenVora / Modaora UGC",
       "provider": "GenVora",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2505,6 +2643,7 @@
       "name": "Tripo TRIPOTHON S1.5",
       "provider": "Tripo",
       "category": "创作比赛送额度",
+      "group": "其他",
       "audience": [
         "new_user"
       ],
@@ -2523,6 +2662,7 @@
       "name": "MotionElements 创作者计划",
       "provider": "MotionElements",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2541,6 +2681,7 @@
       "name": "OpenArt 新账号额度",
       "provider": "OpenArt",
       "category": "限时免费额度",
+      "group": "生图",
       "audience": [
         "new_user"
       ],
@@ -2559,6 +2700,7 @@
       "name": "央视网 AI 云创 OPC",
       "provider": "央视网",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2577,6 +2719,7 @@
       "name": "咪咕悦创计划",
       "provider": "咪咕",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2595,6 +2738,7 @@
       "name": "豆包工作教师会员",
       "provider": "字节跳动",
       "category": "限时免费额度",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -2613,6 +2757,7 @@
       "name": "MOSS Demo 征集积分",
       "provider": "MOSS",
       "category": "限时免费额度",
+      "group": "配音与语音",
       "audience": [
         "developer"
       ],
@@ -2631,6 +2776,7 @@
       "name": "哔哩哔哩 Index-Translate 免费 API",
       "provider": "哔哩哔哩",
       "category": "限时免费额度",
+      "group": "其他",
       "audience": [
         "developer"
       ],
@@ -2649,6 +2795,7 @@
       "name": "科大讯飞 AStudio 体验版",
       "provider": "科大讯飞",
       "category": "限时免费额度",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -2667,6 +2814,7 @@
       "name": "Runable Free 档",
       "provider": "Runable",
       "category": "限时免费额度",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -2685,6 +2833,7 @@
       "name": "Eazo 3.0 waitlist",
       "provider": "Eazo",
       "category": "新 Agent 抢先注册",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -2703,6 +2852,7 @@
       "name": "Solaira waitlist",
       "provider": "Solaira",
       "category": "新 Agent 抢先注册",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -2721,6 +2871,7 @@
       "name": "Hyperagent 2.0 waitlist",
       "provider": "Hyperagent",
       "category": "新 Agent 抢先注册",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -2739,6 +2890,7 @@
       "name": "Vuel 邀请制 waitlist",
       "provider": "Vuel",
       "category": "新 Agent 抢先注册",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -2757,6 +2909,7 @@
       "name": "Techne hosted beta waitlist",
       "provider": "Techne",
       "category": "新 Agent 抢先注册",
+      "group": "代码与Token",
       "audience": [
         "new_user"
       ],
@@ -2775,6 +2928,7 @@
       "name": "Instinct 邀请制 beta",
       "provider": "Instinct",
       "category": "新 Agent 抢先注册",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -2793,6 +2947,7 @@
       "name": "Eden invite-only waitlist",
       "provider": "Eden",
       "category": "新 Agent 抢先注册",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -2811,6 +2966,7 @@
       "name": "FableCut invite-only beta",
       "provider": "FableCut",
       "category": "新 Agent 抢先注册",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -2829,6 +2985,7 @@
       "name": "RELLR / Miu Lab 邀请内测",
       "provider": "RELLR / Miu Lab",
       "category": "新 Agent 抢先注册",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -2847,6 +3004,7 @@
       "name": "Decibyl early access",
       "provider": "Decibyl",
       "category": "新 Agent 抢先注册",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -2865,6 +3023,7 @@
       "name": "H Company Hover 限时免费",
       "provider": "H Company",
       "category": "新 Agent 抢先注册",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -2883,6 +3042,7 @@
       "name": "Inferaft DeepSeek 免费额度",
       "provider": "Inferaft",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer",
         "new_user"
@@ -2902,6 +3062,7 @@
       "name": "Deepgram 新账号 $200 额度",
       "provider": "Deepgram",
       "category": "新用户福利",
+      "group": "配音与语音",
       "audience": [
         "developer",
         "new_user"
@@ -2921,6 +3082,7 @@
       "name": "Liquid AI 试用额度",
       "provider": "Liquid AI",
       "category": "新用户福利",
+      "group": "代码与Token",
       "audience": [
         "developer",
         "new_user"
@@ -2940,6 +3102,7 @@
       "name": "Kydanet 邀请制 Agent",
       "provider": "Kydanet",
       "category": "新 Agent 抢先注册",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -2958,6 +3121,7 @@
       "name": "Pana 邀请制个人助理",
       "provider": "Pana",
       "category": "新 Agent 抢先注册",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -2976,6 +3140,7 @@
       "name": "豆包小豆邀请公测",
       "provider": "豆包",
       "category": "新 Agent 抢先注册",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -2994,6 +3159,7 @@
       "name": "阿里云机器翻译免费额度",
       "provider": "阿里云",
       "category": "免费档/开源",
+      "group": "其他",
       "audience": [
         "developer",
         "new_user"
@@ -3013,6 +3179,7 @@
       "name": "Muse AI Video 注册免费额度",
       "provider": "Muse AI Video",
       "category": "新用户福利",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -3031,6 +3198,7 @@
       "name": "Demo Tool AI 免费额度",
       "provider": "Demo Tool AI",
       "category": "新用户福利",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -3049,6 +3217,7 @@
       "name": "POP CREATOR 注册免费额度",
       "provider": "POP CREATOR",
       "category": "新用户福利",
+      "group": "生图",
       "audience": [
         "new_user"
       ],
@@ -3067,6 +3236,7 @@
       "name": "Zyte Agent 新客户试用与额外额度",
       "provider": "Zyte",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "new_user",
         "developer"
@@ -3086,6 +3256,7 @@
       "name": "LangChain raven-1 限时免费",
       "provider": "LangChain / Vercel",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -3104,6 +3275,7 @@
       "name": "HeyDeer 免费档",
       "provider": "HeyDeer",
       "category": "免费档/开源",
+      "group": "代码与Token",
       "audience": [
         "developer",
         "new_user"
@@ -3123,6 +3295,7 @@
       "name": "Zanima（GOKKO）AI 视频平台抢先体验",
       "provider": "GOKKO",
       "category": "新 Agent 抢先注册",
+      "group": "生视频",
       "audience": [
         "new_user",
         "developer"
@@ -3142,6 +3315,7 @@
       "name": "腾讯 Cheso 免费档积分",
       "provider": "腾讯",
       "category": "新用户福利",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -3160,6 +3334,7 @@
       "name": "PixAI 邀请拉新奖励",
       "provider": "PixAI",
       "category": "拉新奖励",
+      "group": "生图",
       "audience": [
         "new_user"
       ],
@@ -3178,6 +3353,7 @@
       "name": "Gamma 免费档 credits",
       "provider": "Gamma",
       "category": "新用户福利",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -3196,6 +3372,7 @@
       "name": "You.com API 新账号 credits",
       "provider": "You.com",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer",
         "new_user"
@@ -3215,6 +3392,7 @@
       "name": "Stability AI 开发者 credits",
       "provider": "Stability AI",
       "category": "新用户福利",
+      "group": "生图",
       "audience": [
         "developer",
         "new_user"
@@ -3234,6 +3412,7 @@
       "name": "千问 Go 年终加油季拉新",
       "provider": "千问（阿里）",
       "category": "拉新奖励",
+      "group": "代码与Token",
       "audience": [
         "new_user"
       ],
@@ -3252,6 +3431,7 @@
       "name": "VideoVenture Creator Partners",
       "provider": "VideoVenture",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user",
         "developer"
@@ -3271,6 +3451,7 @@
       "name": "Elser AI Creative Partner",
       "provider": "Elser AI",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -3289,6 +3470,7 @@
       "name": "Mirelo Creative Partnerships",
       "provider": "Mirelo",
       "category": "创作者计划",
+      "group": "配音与语音",
       "audience": [
         "new_user"
       ],
@@ -3307,6 +3489,7 @@
       "name": "Keyframe Creator Partnership",
       "provider": "Keyframe",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user",
         "developer"
@@ -3326,6 +3509,7 @@
       "name": "即梦创作者成长计划「造梦新章」",
       "provider": "即梦（字节跳动）",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -3344,6 +3528,7 @@
       "name": "阶跃 StepCode 邀请礼",
       "provider": "阶跃星辰",
       "category": "拉新奖励",
+      "group": "代码与Token",
       "audience": [
         "new_user",
         "developer"
@@ -3363,6 +3548,7 @@
       "name": "AssemblyAI 新账号免费额度",
       "provider": "AssemblyAI",
       "category": "限时免费额度",
+      "group": "配音与语音",
       "audience": [
         "developer",
         "new_user"
@@ -3382,6 +3568,7 @@
       "name": "Runway 免费档",
       "provider": "Runway",
       "category": "免费档/开源",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -3400,6 +3587,7 @@
       "name": "Synthesia Basic 免费档",
       "provider": "Synthesia",
       "category": "免费档/开源",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -3418,6 +3606,7 @@
       "name": "Tavus 免费档",
       "provider": "Tavus",
       "category": "免费档/开源",
+      "group": "生视频",
       "audience": [
         "new_user",
         "developer"
@@ -3437,6 +3626,7 @@
       "name": "Krea 免费档",
       "provider": "Krea",
       "category": "免费档/开源",
+      "group": "生图",
       "audience": [
         "new_user"
       ],
@@ -3455,6 +3645,7 @@
       "name": "Perplexity 编程 Agent 免费编排模型",
       "provider": "Perplexity",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -3473,6 +3664,7 @@
       "name": "百度搭子 DuMate 个人体验版",
       "provider": "百度",
       "category": "限时免费额度",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -3491,6 +3683,7 @@
       "name": "Redly 新账号 credits",
       "provider": "Redly",
       "category": "限时免费额度",
+      "group": "其他",
       "audience": [
         "developer",
         "new_user"
@@ -3510,6 +3703,7 @@
       "name": "VideoGen Model 1 免费 credits 池",
       "provider": "VideoGen",
       "category": "新 Agent 抢先注册",
+      "group": "生视频",
       "audience": [
         "new_user",
         "developer"
@@ -3529,6 +3723,7 @@
       "name": "小红书 redminitool 小工具 CLI",
       "provider": "小红书",
       "category": "开发者扶持计划",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -3547,6 +3742,7 @@
       "name": "Telnyx Startups Program",
       "provider": "Telnyx",
       "category": "开发者扶持计划",
+      "group": "配音与语音",
       "audience": [
         "developer"
       ],
@@ -3565,6 +3761,7 @@
       "name": "BosAgent 新人配对礼",
       "provider": "BosAgent",
       "category": "限时免费额度",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -3583,6 +3780,7 @@
       "name": "Free AI Image Editor 每日免费 credits",
       "provider": "Free AI Image Editor",
       "category": "免费档/开源",
+      "group": "生图",
       "audience": [
         "new_user"
       ],
@@ -3601,6 +3799,7 @@
       "name": "Mantis Ai 注册 credits",
       "provider": "Mantis Ai",
       "category": "限时免费额度",
+      "group": "其他",
       "audience": [
         "new_user"
       ],
@@ -3619,6 +3818,7 @@
       "name": "freeaiapi.ai 试用 credit",
       "provider": "freeaiapi.ai",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer",
         "new_user"
@@ -3638,6 +3838,7 @@
       "name": "Ateve 免费搜索与抓取 API",
       "provider": "Ateve",
       "category": "限时免费额度",
+      "group": "其他",
       "audience": [
         "developer",
         "new_user"
@@ -3657,6 +3858,7 @@
       "name": "ChatGPT 付费订阅 API 赠金",
       "provider": "OpenAI",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -3675,6 +3877,7 @@
       "name": "Claude 付费订阅 API 赠金",
       "provider": "Anthropic",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -3693,6 +3896,7 @@
       "name": "Google AI 付费订阅 API 赠金",
       "provider": "Google",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],
@@ -3711,6 +3915,7 @@
       "name": "Devsky 首台免费云主机",
       "provider": "Devsky",
       "category": "免费档/开源",
+      "group": "其他",
       "audience": [
         "developer",
         "new_user"
@@ -3730,6 +3935,7 @@
       "name": "Kaggle 免费 TPU 算力",
       "provider": "Kaggle",
       "category": "免费档/开源",
+      "group": "其他",
       "audience": [
         "developer"
       ],
@@ -3748,6 +3954,7 @@
       "name": "Hyperset December Build Pass",
       "provider": "Hyperset",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer",
         "new_user"
@@ -3767,6 +3974,7 @@
       "name": "IBM LinuxONE 免费云容器",
       "provider": "IBM",
       "category": "免费档/开源",
+      "group": "其他",
       "audience": [
         "developer",
         "new_user"
@@ -3786,6 +3994,7 @@
       "name": "Wispbyte 永久免费托管",
       "provider": "Wispbyte",
       "category": "免费档/开源",
+      "group": "其他",
       "audience": [
         "developer",
         "new_user"
@@ -3805,6 +4014,7 @@
       "name": "Solare 免费容器",
       "provider": "Solare",
       "category": "免费档/开源",
+      "group": "其他",
       "audience": [
         "developer",
         "new_user"
@@ -3824,6 +4034,7 @@
       "name": "Proxyon 注册送住宅代理流量",
       "provider": "Proxyon",
       "category": "新用户福利",
+      "group": "其他",
       "audience": [
         "developer",
         "new_user"
@@ -3843,6 +4054,7 @@
       "name": "Pangolinfo 亚马逊抓取 API 免费档",
       "provider": "Pangolinfo",
       "category": "限时免费额度",
+      "group": "其他",
       "audience": [
         "developer",
         "new_user"
@@ -3862,6 +4074,7 @@
       "name": "Plixsa 浏览器本地老照片修复",
       "provider": "Plixsa",
       "category": "免费档/开源",
+      "group": "生图",
       "audience": [
         "new_user"
       ],
@@ -3880,6 +4093,7 @@
       "name": "PhanthyWork 新用户积分",
       "provider": "PhanthyWork",
       "category": "新用户福利",
+      "group": "代码与Token",
       "audience": [
         "new_user",
         "developer"
@@ -3899,6 +4113,7 @@
       "name": "Google Dialogflow 新用户额度",
       "provider": "Google",
       "category": "新用户福利",
+      "group": "配音与语音",
       "audience": [
         "developer"
       ],
@@ -3917,6 +4132,7 @@
       "name": "X Premium 14 天免费试用",
       "provider": "X",
       "category": "限时免费订阅",
+      "group": "其他",
       "audience": [
         "new_user"
       ],
@@ -3935,6 +4151,7 @@
       "name": "HeyGen Ambassador 计划",
       "provider": "HeyGen",
       "category": "创作者计划",
+      "group": "生视频",
       "audience": [
         "new_user"
       ],
@@ -3953,6 +4170,7 @@
       "name": "Resoloot 创作者平台 waitlist 福利",
       "provider": "Resoloot",
       "category": "新 Agent 抢先注册",
+      "group": "其他",
       "audience": [
         "new_user"
       ],
@@ -3971,6 +4189,7 @@
       "name": "LiveTerminal Mini 免费试用 1 个月",
       "provider": "LiveTerminal",
       "category": "限时免费订阅",
+      "group": "其他",
       "audience": [
         "developer",
         "new_user"
@@ -3990,6 +4209,7 @@
       "name": "Handshake × OpenAI 送 ChatGPT Plus 4 个月",
       "provider": "Handshake / OpenAI",
       "category": "学生优惠",
+      "group": "代码与Token",
       "audience": [
         "student"
       ],
@@ -4008,6 +4228,7 @@
       "name": "Manus 圣诞赠送 Pro 1 个月",
       "provider": "Manus",
       "category": "拉新奖励",
+      "group": "Agent与办公",
       "audience": [
         "new_user"
       ],
@@ -4026,6 +4247,7 @@
       "name": "GitHub Copilot Fusion 模型 7 折",
       "provider": "GitHub",
       "category": "限时免费额度",
+      "group": "代码与Token",
       "audience": [
         "developer"
       ],

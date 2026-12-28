@@ -57,3 +57,13 @@ main{max-width:1080px;margin:0 auto;padding:0 1rem 2rem}
 @media (prefers-color-scheme: dark){.ok{color:#4ade80}}
 footer{text-align:center;color:var(--muted);font-size:.88rem;padding:1.5rem 1rem 2.5rem}
 code{background:var(--badge);padding:.05rem .35rem;border-radius:4px}
+.group-nav{margin-bottom:.8rem}
+.group-nav .chips{gap:.5rem}
+.group-nav .chip{font-size:.98rem;padding:.5rem 1rem;font-weight:600}
+.group-section{margin-top:1.8rem}
+.group-title{font-size:1.3rem;margin:0 0 .8rem;padding-bottom:.4rem;border-bottom:2px solid var(--border)}
+.group-count{color:var(--muted);font-size:.95rem;font-weight:400}
+.badge.group-badge{font-weight:700}
+.card .official-url{font-size:.88rem;word-break:break-all;background:var(--badge);border-radius:8px;padding:.45rem .6rem}
+.card .official-url a{color:var(--accent);font-weight:600;text-decoration:none}
+.card .official-url a:hover{text-decoration:underline}

@@ -7,7 +7,9 @@ const AUDIENCE_LABELS = {
   developer: "开发者",
 };
 
-const state = { offers: [], audience: "all" };
+const GROUPS = ["生图", "生视频", "代码与Token", "配音与语音", "Agent与办公", "其他"];
+const GROUP_ICONS = { "生图": "🖼️", "生视频": "🎬", "代码与Token": "💻", "配音与语音": "🎙️", "Agent与办公": "🤖", "其他": "🧩" };
+const state = { offers: [], audience: "all", group: "all" };
 const $ = (sel) => document.querySelector(sel);
 
 function esc(s) {
@@ -33,7 +35,7 @@ function cardHtml(offer, now) {
   const cardText = offer.card_required === true ? "需要绑卡" : offer.card_required === false ? "不绑卡" : "绑卡情况见官方";
   return `<article class="card${d.expired ? " expired" : ""}">
     <div class="badges">
-      <span class="badge">${esc(offer.category)}</span>${audiences}
+      <span class="badge group-badge">${esc(GROUP_ICONS[offer.group] || "")} ${esc(offer.group || "其他")}</span><span class="badge">${esc(offer.category)}</span>${audiences}
       <span class="badge ${d.urgent ? "urgent" : d.expired ? "expired-badge" : ""}">${esc(d.label)}</span>
     </div>
     <h3>${esc(offer.name)}</h3>
@@ -46,8 +48,9 @@ function cardHtml(offer, now) {
       <dt>绑卡</dt><dd>${esc(cardText)}</dd>
     </dl>
     ${offer.notes ? `<p class="notes">${esc(offer.notes)}</p>` : ""}
+    <div class="official-url">官方网址：<a href="${esc(offer.url)}" target="_blank" rel="noopener noreferrer">${esc(offer.url)}</a></div>
     <div class="foot">
-      <a class="btn" href="${esc(offer.url)}" target="_blank" rel="noopener noreferrer">官方链接 →</a>
+      <a class="btn" href="${esc(offer.url)}" target="_blank" rel="noopener noreferrer">去官网领取 →</a>
       <span class="verified">核实于 ${esc(offer.verified_at)}</span>
     </div>
   </article>`;
@@ -61,11 +64,12 @@ function render() {
   const sort = $("#sort").value;
 
   let list = state.offers.filter((o) => {
+    if (state.group !== "all" && (o.group || "其他") !== state.group) return false;
     if (state.audience !== "all" && !(o.audience || []).includes(state.audience)) return false;
     if (noCard && o.card_required !== false) return false;
     if (notExpired && deadlineInfo(o, now).expired) return false;
     if (q) {
-      const hay = [o.name, o.provider, o.category, o.description, o.value].join(" ").toLowerCase();
+      const hay = [o.name, o.provider, o.category, o.group, o.description, o.value, o.url].join(" ").toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -77,7 +81,15 @@ function render() {
     return deadlineInfo(a, now).ts - deadlineInfo(b, now).ts;
   });
 
-  $("#cards").innerHTML = list.map((o) => cardHtml(o, now)).join("");
+  const sections = GROUPS
+    .map((g) => ({ g, items: list.filter((o) => (o.group || "其他") === g) }))
+    .filter(({ items }) => items.length > 0)
+    .map(({ g, items }) => `<section class="group-section" id="group-${esc(g)}">
+      <h2 class="group-title">${esc(GROUP_ICONS[g] || "")} ${esc(g)} <span class="group-count">${items.length} 条</span></h2>
+      <div class="cards">${items.map((o) => cardHtml(o, now)).join("")}</div>
+    </section>`)
+    .join("");
+  $("#groups").innerHTML = sections;
   $("#empty").hidden = list.length > 0;
   $("#count").textContent = `共 ${list.length} 条活动（数据更新于 ${state.updatedAt || "未知"}）`;
 }
@@ -89,7 +101,12 @@ async function load() {
     const data = await res.json();
     state.offers = data.offers || [];
     state.updatedAt = data.updated_at;
-    $("#meta").textContent = `已收录 ${state.offers.length} 条官方活动 · 数据更新于 ${data.updated_at}`;
+    $("#meta").textContent = `已收录 ${state.offers.length} 条活动 · 数据更新于 ${data.updated_at}`;
+    const counts = {};
+    for (const o of state.offers) counts[o.group || "其他"] = (counts[o.group || "其他"] || 0) + 1;
+    $("#group-chips").innerHTML =
+      `<button data-group="all" class="chip active">全部 ${state.offers.length}</button>` +
+      GROUPS.map((g) => `<button data-group="${esc(g)}" class="chip">${esc(GROUP_ICONS[g] || "")} ${esc(g)} ${counts[g] || 0}</button>`).join("");
     render();
   } catch (e) {
     $("#load-error").hidden = false;
@@ -101,6 +118,13 @@ $("#search").addEventListener("input", render);
 $("#no-card").addEventListener("change", render);
 $("#not-expired").addEventListener("change", render);
 $("#sort").addEventListener("change", render);
+$("#group-chips").addEventListener("click", (e) => {
+  const btn = e.target.closest("button[data-group]");
+  if (!btn) return;
+  state.group = btn.dataset.group;
+  document.querySelectorAll("#group-chips .chip").forEach((c) => c.classList.toggle("active", c === btn));
+  render();
+});
 $("#audience-chips").addEventListener("click", (e) => {
   const btn = e.target.closest("button[data-audience]");
   if (!btn) return;

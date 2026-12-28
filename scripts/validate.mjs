@@ -8,9 +8,10 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const path = join(root, "data", "offers.json");
 
 const REQUIRED = ["id", "name", "provider", "category", "audience", "value",
-  "description", "eligibility", "region", "card_required", "deadline",
+  "description", "eligibility", "region", "card_required", "deadline", "group",
   "url", "verified_at", "notes"];
 const AUDIENCES = new Set(["maintainer", "student", "new_user", "developer"]);
+const GROUPS = new Set(["生图", "生视频", "代码与Token", "配音与语音", "Agent与办公", "其他"]);
 
 let data;
 try {
@@ -52,6 +53,7 @@ for (const [i, o] of (data.offers || []).entries()) {
       if (!AUDIENCES.has(a)) errors.push(`[${tag}] audience 含非法值: ${a}`);
     }
   }
+  if (!GROUPS.has(o.group)) errors.push(`[${tag}] group 必须是 生图/生视频/代码与Token/配音与语音/Agent与办公/其他 之一，当前: ${o.group}`);
   if (!(o.card_required === true || o.card_required === false || o.card_required === null)) {
     errors.push(`[${tag}] card_required 必须是 true / false / null`);
   }

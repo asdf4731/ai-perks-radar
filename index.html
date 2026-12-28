@@ -10,22 +10,26 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AI 福利雷达 · ai-perks-radar">
 <meta property="og:title" content="AI 福利雷达 · ai-perks-radar">
-<meta property="og:description" content="160 条 AI 工具福利与扶持计划：免费额度、学生优惠、开源维护者与创作者计划、新 Agent 抢先注册。完整用途说明，标注资格、地区、绑卡、截止与来源等级。">
+<meta property="og:description" content="222 条 AI 工具福利（生图 / 生视频 / 代码与 Token / 配音与语音 / Agent 与办公 / 其他分组）与扶持计划：免费额度、学生优惠、开源维护者与创作者计划、新 Agent 抢先注册。完整用途说明，标注资格、地区、绑卡、截止与来源等级。">
 <meta property="og:url" content="https://asdf4731.github.io/ai-perks-radar/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="AI 福利雷达 · ai-perks-radar">
-<meta name="twitter:description" content="160 条 AI 工具福利与扶持计划：免费额度、学生优惠、开源维护者与创作者计划、新 Agent 抢先注册。完整用途说明，标注资格、地区、绑卡、截止与来源等级。">
+<meta name="twitter:description" content="222 条 AI 工具福利（生图 / 生视频 / 代码与 Token / 配音与语音 / Agent 与办公 / 其他分组）与扶持计划：免费额度、学生优惠、开源维护者与创作者计划、新 Agent 抢先注册。完整用途说明，标注资格、地区、绑卡、截止与来源等级。">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <header class="hero">
   <h1>🛰️ AI 福利雷达</h1>
   <p class="tagline">AI 工具福利与扶持计划：免费订阅 · 送积分 · 学生优惠 · 开源维护者计划 · 创作者计划 · 新 Agent 抢先注册</p>
-  <p class="sub">每条完整说明用途与活动内容，标注资格、地区限制、是否绑卡、截止时间和来源等级。官方核实优先，转载条目如实标注；活动以官方条款为准。</p>
+  <p class="sub">按生图、生视频、代码与 Token、配音与语音、Agent 与办公、其他分组；每条带官方网址，完整说明用途与活动内容，标注资格、地区限制、是否绑卡、截止时间和来源等级。官方核实优先，转载条目如实标注；活动以官方条款为准。</p>
   <p class="meta" id="meta">加载中…</p>
 </header>
 
 <main>
+  <nav class="group-nav" aria-label="按组别浏览">
+    <div class="chips" id="group-chips" role="group" aria-label="按组别筛选"></div>
+  </nav>
+
   <section class="toolbar" aria-label="筛选">
     <input id="search" type="search" placeholder="搜索活动 / 厂商，如 Kiro、Claude、学生…" aria-label="搜索">
     <div class="chips" id="audience-chips" role="group" aria-label="按身份筛选">
@@ -47,7 +51,7 @@
   </section>
 
   <p id="count" class="count"></p>
-  <section id="cards" class="cards" aria-live="polite"></section>
+  <div id="groups" aria-live="polite"></div>
   <p id="empty" class="empty" hidden>没有符合条件的活动。试试放宽筛选，或去 GitHub 提 PR 补充新活动。</p>
   <p id="load-error" class="empty" hidden>数据加载失败：请通过静态服务器打开本页（直接双击 file:// 打开时浏览器会拦截读取 data/offers.json）。本地运行：<code>python3 -m http.server</code> 后访问 localhost:8000。</p>
 
