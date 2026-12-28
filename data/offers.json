@@ -4758,6 +4758,201 @@
    "url": "https://dify.ai",
    "verified_at": "2026-12-28",
    "notes": "聚合站2026-12-27核对转载，官方页未直读。（转载口径，官方未确认）"
+  },
+  {
+   "id": "kreatorflow-free-credits",
+   "name": "KreatorFlow 新账号110 credits",
+   "provider": "KreatorFlow",
+   "category": "生视频",
+   "group": "生视频",
+   "audience": [
+    "new_user"
+   ],
+   "value": "110 credits（注册10+绑Discord100）",
+   "description": "KreatorFlow 是 AI 视频生成工具，credits 可生成图片与短视频素材。活动内容：新账号注册得10 credits、绑定Discord再得100，免费 credits 可用于生图，生视频需付费档/积分包/试用；免费 credits 每月1日重置。圣诞促销付费首月赠视频至2026-12-30 23:59 UK。",
+   "eligibility": "注册新账号并绑定Discord。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://kreatorflow.ai/pricing?tab=unlimited",
+   "verified_at": "2026-12-28",
+   "notes": "官方pricing页核实（2026-12-28查）。"
+  },
+  {
+   "id": "chunkify-welcome-credit",
+   "name": "Chunkify 新账号$10欢迎额度",
+   "provider": "Chunkify",
+   "category": "生视频",
+   "group": "生视频",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "$10欢迎额度不过期",
+   "description": "Chunkify 是视频转码与流媒体准备 API，可把成片转成多清晰度版本并生成字幕/翻译/缩略图。活动内容：新账号得$10免费额度、免绑卡、不过期，1080p准备约$0.03/分钟。",
+   "eligibility": "注册新账号（Pay as you go）。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://chunkify.dev/pricing",
+   "verified_at": "2026-12-28",
+   "notes": "官方chunkify.dev/pricing核实。"
+  },
+  {
+   "id": "opusclip-free-plan",
+   "name": "OpusClip 免费档每月60 credits",
+   "provider": "OpusClip",
+   "category": "生视频",
+   "group": "生视频",
+   "audience": [
+    "new_user"
+   ],
+   "value": "每月60 credits约60分钟素材",
+   "description": "OpusClip 是长视频切短视频工具，自动挑片段、加字幕、竖屏重构，适合把教程/口播长素材切成短条。活动内容：Free档每月60 credits（1 credit=1分钟原视频），最高1080p、带水印、不可编辑、3天后不可导出、限个人非商用。",
+   "eligibility": "注册账号。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.opus.pro/pricing",
+   "verified_at": "2026-12-28",
+   "notes": "官方定价页口径经2026-12多源转载核实，官方页未直读。（转载口径，官方未确认）"
+  },
+  {
+   "id": "ace-music-free",
+   "name": "ACE Music 免费版每天4首歌",
+   "provider": "ACE Music",
+   "category": "配音与语音",
+   "group": "配音与语音",
+   "audience": [
+    "new_user"
+   ],
+   "value": "每天4首歌+ACE-Step v1.5不限量下载",
+   "description": "ACE Music 是 AI 作曲工具，一句话/歌词生成带人声歌曲，可给短剧做配乐主题曲。活动内容：Free版每天4首、共享队列、不可下载不可商用；开源ACE-Step v1.5不限次数生成并可下载MP3、可商用。",
+   "eligibility": "注册账号。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://acemusic.ai/pricing/",
+   "verified_at": "2026-12-28",
+   "notes": "官方acemusic.ai/pricing核实。"
+  },
+  {
+   "id": "webflow-source-beta",
+   "name": "Webflow Source 私有Beta申请",
+   "provider": "Webflow",
+   "category": "Agent与办公",
+   "group": "Agent与办公",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "私有Beta申请，2027年1月起每周放行",
+   "description": "Webflow Source 是 Agent 参与建站的平台，一句话生成站点并管理内容，可做项目官网/落地页。活动内容：2026-12-21进入私有Beta，填表申请，2027年1月起每周扩大放行，正式版预计2027年初，定价未公布、免费额度未确认。",
+   "eligibility": "在官方页填表申请Beta。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://origin.webflow.com/source",
+   "verified_at": "2026-12-28",
+   "notes": "官方Webflow博客2026-12-21+Source页核实。"
+  },
+  {
+   "id": "scnet-client-100m",
+   "name": "超算互联网客户端新用户1亿Token",
+   "provider": "SCNet",
+   "category": "代码与Token",
+   "group": "代码与Token",
+   "audience": [
+    "new_user"
+   ],
+   "value": "1亿Token，领后30天有效",
+   "description": "超算互联网（SCNet）是大模型调用平台，Token 可接脚本/Agent调用国产模型写脚本改稿。活动内容：活动期首次注册、下载登录客户端在新人专享入口领1亿Token，每人一次、每日库存有限，首期默认GLM-5.3-Flash，到账30天有效；赠额用完自动扣现金余额。与已收录MaaS新客1000万为不同入口。",
+   "eligibility": "活动期首次注册新用户，实名，每日限量。",
+   "region": "中国大陆实名（身份证/港澳台居住证），海外护照不支持（官方FAQ转载口径）。",
+   "card_required": false,
+   "deadline": "2026-12-31",
+   "url": "https://www.scnet.cn/home/subject/maas/index.html",
+   "verified_at": "2026-12-28",
+   "notes": "聚合站2026-12-28核官方页转载，官方页未直读。（转载口径，官方未确认）"
+  },
+  {
+   "id": "runta-trial-50",
+   "name": "Runta 新账号$50试用额度",
+   "provider": "Runta",
+   "category": "Agent与办公",
+   "group": "Agent与办公",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "$50试用额度免绑卡",
+   "description": "Runta 是云端 Agent 运行时，可挂常驻Agent跑任务写脚本。活动内容：新账号/每组织一次$50试用额度、免绑卡，按vCPU/内存/磁盘用量扣，官方称约可跑一个月，试用总量上限32 vCPU/64GiB。",
+   "eligibility": "注册新账号，每组织限一次，须年满18岁。",
+   "region": "部分司法辖区可能受限，以官方条款为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://runta.com/terms-of-use/",
+   "verified_at": "2026-12-28",
+   "notes": "官方条款页核实$50试用额度。"
+  },
+  {
+   "id": "vidjoy-free-credits",
+   "name": "VidJoy 新用户140 credits免注册起步",
+   "provider": "VidJoy",
+   "category": "生视频",
+   "group": "生视频",
+   "audience": [
+    "new_user"
+   ],
+   "value": "140一次性credits",
+   "description": "VidJoy 是多模型 AI 图片/视频生成站（含Kling/Seedance等），可做短剧镜头与产品视频。活动内容：新用户140一次性免费credits、免注册免绑卡起步用免费模型，高峰免费任务可能受限，无水印/商用为付费档权益。",
+   "eligibility": "新用户，首页直接起步。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://vidjoy.ai/blog/how-to-use-seedance-2-6-for-free",
+   "verified_at": "2026-12-28",
+   "notes": "聚合站2026-12-28转载140数字，官方博客核实免注册免绑卡起步。（转载口径，官方未确认）"
+  },
+  {
+   "id": "citerocket-free-1000",
+   "name": "CiteRocket 新账号1000免费credits",
+   "provider": "CiteRocket",
+   "category": "代码与Token",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "1000 credits=1000次Reddit读取",
+   "description": "CiteRocket 是 Reddit 数据 API，可给Agent抓海外热点/选题素材。活动内容：新账号一次性1000免费credits（1 credit=1次读取），免绑卡、免Reddit OAuth审批。",
+   "eligibility": "邮箱注册新账号。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.citerocket.com/",
+   "verified_at": "2026-12-28",
+   "notes": "聚合站2026-12-28核实转载，官方页未直读。（转载口径，官方未确认）"
+  },
+  {
+   "id": "socialtap-free-100",
+   "name": "SocialTap 新账号100免费credits",
+   "provider": "SocialTap",
+   "category": "代码与Token",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "100 credits+免key每天25次",
+   "description": "SocialTap 是社交媒体数据 API（含Reddit等），可给Agent抓热点素材。活动内容：新账号100免费credits免绑卡，多数请求1 credit、失败不扣，另可免key每天试25次。",
+   "eligibility": "注册新账号领API key。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://socialtap.dev/apis/reddit/search-posts/",
+   "verified_at": "2026-12-28",
+   "notes": "官方socialtap.dev页面核实。"
   }
  ]
 }
