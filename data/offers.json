@@ -3172,6 +3172,80 @@
       "url": "https://cheso.ai",
       "verified_at": "2026-12-28",
       "notes": "转载整理口径（2026-12-20），积分数字口径冲突、绑卡要求与截止时间官方未确认。付费档积分有效期等以官网为准。"
+    },
+    {
+      "id": "pixai-referral-credits",
+      "name": "PixAI 邀请拉新奖励",
+      "provider": "PixAI",
+      "category": "拉新奖励",
+      "audience": [
+        "new_user"
+      ],
+      "value": "双方各得 50,000 credits（约 50 张图），好友充值再返 10%",
+      "description": "二次元风格 AI 图片与短视频生成平台，可生成动漫风插画、角色图和短视频素材。活动内容：新用户经邀请链接注册、连续两天领取每日奖励并生成 1 张图或视频后，邀请人与新用户各得 50,000 credits；邀请人数无上限，好友充值时邀请人另得 10% 返利；免绑卡。",
+      "eligibility": "新用户通过邀请链接注册并完成每日奖励与首次生成任务",
+      "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://pixai.art",
+      "verified_at": "2026-12-28",
+      "notes": "官方博客（blog.pixai.art，2026-12-08 更新）核实。不要自邀多开账号，违规可能被取消奖励或封号；credits 消耗与有效期以站内规则为准。"
+    },
+    {
+      "id": "gamma-free-credits",
+      "name": "Gamma 免费档 credits",
+      "provider": "Gamma",
+      "category": "新用户福利",
+      "audience": [
+        "new_user"
+      ],
+      "value": "注册一次性 400 credits，拉新每人 +200",
+      "description": "AI 演示工具：一句话或大纲生成 PPT、文档和网页，可做演示文稿、教程大纲和图文素材。活动内容：Free 档注册一次性发放 400 credits、免绑卡、不刷新，约可完成几份短演示；每邀请一位新用户另得 200 credits。",
+      "eligibility": "注册 Gamma 账号",
+      "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://gamma.app",
+      "verified_at": "2026-12-28",
+      "notes": "官方 pricing 页经 2026-12-26/27 转载核实。credits 一次性发放不按月刷新，单份演示消耗以站内实际为准。"
+    },
+    {
+      "id": "you-com-api-credits",
+      "name": "You.com API 新账号 credits",
+      "provider": "You.com",
+      "category": "限时免费额度",
+      "audience": [
+        "developer",
+        "new_user"
+      ],
+      "value": "新账号 $100 credits（$10 注册 + $90 验证），初创可另申请最高 $1,000",
+      "description": "实时网页搜索、内容抓取与深度研究 API，可为 Agent 和脚本提供联网搜索、热点与素材数据。活动内容：新账号得 $100 credits 免绑卡（$10 注册发放 + $90 验证发放，60 天有效）；另有免 key 的 MCP 搜索每天 100 次；初创团队可另申请最高 $1,000 credits、6 个月有效，须公司邮箱。",
+      "eligibility": "新账号注册并完成验证；初创额度须以公司邮箱申请",
+      "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://you.com",
+      "verified_at": "2026-12-28",
+      "notes": "官方 you.com/startup-grant 与 pricing 页核实。$100 credits 领后 60 天有效；初创额度为申请制，金额与通过以官方审核为准。"
+    },
+    {
+      "id": "stability-ai-developer-credits",
+      "name": "Stability AI 开发者 credits",
+      "provider": "Stability AI",
+      "category": "新用户福利",
+      "audience": [
+        "developer",
+        "new_user"
+      ],
+      "value": "新开发者账号 25 credits（约 $0.25）",
+      "description": "图片、音频与 3D 生成 API，可生成插画、素材图、音效和 3D 资产供创作使用。活动内容：新开发者账号发放 25 credits、免绑卡，额度较小，适合试调用接口效果。",
+      "eligibility": "注册 Stability AI 开发者账号",
+      "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://stability.ai",
+      "verified_at": "2026-12-28",
+      "notes": "转载口径（2026-12-22/24），官方页面未直读，额度数字与截止时间官方未确认，以账号实际显示为准。"
     }
   ]
 }
