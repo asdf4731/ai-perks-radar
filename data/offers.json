@@ -4679,6 +4679,85 @@
    "url": "https://www.producthunt.com/products/agentry-2",
    "verified_at": "2026-12-28",
    "notes": "Product Hunt 2026-12-18 上线页转载，官方页未直读。（转载口径）（转载口径，官方未确认）。"
+  },
+  {
+   "id": "vaaya-free-llm-api",
+   "name": "Vaaya 每日20万Token免费API",
+   "provider": "Vaaya",
+   "category": "代码与Token",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "每日200,000 Token免绑卡",
+   "description": "Vaaya 是多模型 API 网关，一个 key 调用 DeepSeek V4.1 Flash、GPT-OSS、Gemma 4 等开源模型，可接脚本/Agent 写脚本改稿，同一 key 还含每日 100 万 embedding Token、5000 字语音合成和 30 分钟转写。活动内容：每日 20 万 Token 四模型共享、30 次/分钟，印度时间零点重置不结转，免绑卡，须连接注册满 90 天的 GitHub 账号、一号一份；邀请好友成功调用各加 10 万/天、上限 100 万/天。",
+   "eligibility": "GitHub 账号满90天；新账号可一次性付$1或₹99解锁（转入付费余额）。",
+   "region": "官方明确免费模型不在中国大陆提供。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://vaaya.ai/free-llm-api",
+   "verified_at": "2026-12-28",
+   "notes": "官方 vaaya.ai/free-llm-api 与 terms 核实。"
+  },
+  {
+   "id": "openorange-sunport-trial",
+   "name": "OpenOrange Sunport 免费试用",
+   "provider": "OpenOrange",
+   "category": "新 Agent 抢先注册",
+   "group": "Agent与办公",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "免费试用含模型与搜索额度（社区口径$20/7天）",
+   "description": "OpenOrange 给每个用户一台私有云电脑工作区 Sunport，可跑 OpenClaw、Hermes 等 Agent 并调用 230+ 模型或自带 key。活动内容：新账号用 GitHub/Apple/X 验证（免绑卡不扣费）开启免费试用，含部分平台模型与网络搜索额度；社区口径先送 $10、用完可再领 $10 共 $20、约 7 天，官方未公布金额与天数，以工作区 Billing 显示为准。充值任意金额即结束试用，勿误付。",
+   "eligibility": "新账号完成 GitHub/Apple/X/卡任一验证。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://openorange.ai/pricing/",
+   "verified_at": "2026-12-28",
+   "notes": "官方 pricing 页核实免费试用存在；$20/7天为2026-12-24/27社区转载口径，官方未确认，模型真实性有争议。"
+  },
+  {
+   "id": "superbot-invite-credits",
+   "name": "Superbot 邀请双方各5000 credits",
+   "provider": "Superbot",
+   "category": "新 Agent 抢先注册",
+   "group": "Agent与办公",
+   "audience": [
+    "new_user"
+   ],
+   "value": "免费档每月最高10000 credits，邀请各+5000",
+   "description": "Superbot 是在自己电脑上实际执行任务的个人 AI Agent。活动内容：免费档每月最高 10,000 credits，早期邀请链接注册双方各加 5,000 credits。",
+   "eligibility": "经邀请链接注册；发帖者称仅剩5个名额，时效未确认。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://superbot.gg/invite/CXDZ-RM3N-BG57-DMZH",
+   "verified_at": "2026-12-28",
+   "notes": "2026-12-23 社区帖转载，官方页未直读；邀请人为发帖者本人。（转载口径，官方未确认）"
+  },
+  {
+   "id": "dify-sandbox-free",
+   "name": "Dify Sandbox 免费档",
+   "provider": "Dify",
+   "category": "代码与Token",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "一次性200 AI credits+500次运行/月",
+   "description": "Dify 是 AI 应用与工作流搭建平台，可把模型、工具和自动化流程搭成小应用。活动内容：云端 Sandbox 免费档含一次性 200 AI credits 与每月 500 次应用运行；社区版开源自建免费。",
+   "eligibility": "注册云端账号或自建社区版。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://dify.ai",
+   "verified_at": "2026-12-28",
+   "notes": "聚合站2026-12-27核对转载，官方页未直读。（转载口径，官方未确认）"
   }
  ]
 }
