@@ -4394,6 +4394,196 @@
    "url": "https://www.ucloud.cn",
    "verified_at": "2026-12-28",
    "notes": "聚合核实站 2026-12-24 查官方页转载口径，官方页未直读。（转载口径，官方未确认）"
+  },
+  {
+   "id": "modelscope-magicubes-daily",
+   "name": "魔搭社区每日魔粒（API 免费调用）",
+   "provider": "ModelScope 魔搭社区",
+   "category": "免费档/开源",
+   "group": "代码与Token",
+   "audience": [
+    "developer"
+   ],
+   "value": "每日登录 200 魔粒+绑阿里云每日再 50 魔粒，新人任务另有长期魔粒",
+   "description": "魔搭是阿里开源模型社区，魔粒可抵扣 API-Inference 调用（OpenAI/Anthropic 双协议），接脚本/Agent 调 DeepSeek、Qwen、Kimi 等开源模型，也可生图生视频。活动内容：每日登录领 200 短期魔粒（24 小时有效），绑定阿里云账号每日再加 50；验邮箱、填简介、置顶主页各 50 长期魔粒（90 天），邀请注册另有 50。主流模型约 1 魔粒/次。非商业用途、无 SLA、动态限流，API 需阿里云实名。",
+   "eligibility": "注册并验邮箱；API 调用需绑定阿里云账号并实名。",
+   "region": "modelscope.cn 面向中国内地，国际站为 modelscope.ai。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://modelscope.cn",
+   "verified_at": "2026-12-28",
+   "notes": "官方魔粒体系说明经 2026-12-23 核实转载；2026-12-16 开发者大会报道每日 250 魔粒。官方页未直读。（转载口径，官方未确认）"
+  },
+  {
+   "id": "doubao-desktop-checkin",
+   "name": "豆包电脑版每日签到额度",
+   "provider": "字节跳动 豆包",
+   "category": "免费档/开源",
+   "group": "Agent与办公",
+   "audience": [
+    "new_user"
+   ],
+   "value": "每日签到 200 额度（周一翻倍），累计 30 天共 8800，另有 30 天免费体验",
+   "description": "豆包电脑版/工作版是 AI 办公助手，额度可写脚本大纲、做 PPT/表格、整理文档、调技能。活动内容：每日签到 200 额度、周一翻倍，累计达 500/2000/5000 再送 200/500/1300，30 天共 8800（接近标准档月额度），赠额 30 天有效；首次登录电脑版新用户另领 30 天免费体验（不含视频生成与 Pro 模型口径）。入口在电脑版头像菜单「免费用豆包」。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.doubao.com",
+   "verified_at": "2026-12-28",
+   "notes": "IT之家 2026-10-30 报道活动规则，2026-12 初整理仍在进行；截止官方未公布，官方页未直读。（转载口径，官方未确认）"
+  },
+  {
+   "id": "minimax-code-checkin",
+   "name": "MiniMax Code 每日签到积分",
+   "provider": "MiniMax",
+   "category": "免费档/开源",
+   "group": "代码与Token",
+   "audience": [
+    "developer"
+   ],
+   "value": "每日签到 400 积分，第 4/7 天 1000，周累计 4000，30 天有效",
+   "description": "MiniMax Code 是 AI 编程/办公/内容创作客户端，积分可跑编程与创作任务、写脚本。活动内容：免费版每日登录签到 400 积分，连续第 4、7 天单日 1000，一周累计 4000，积分 30 天有效；CLI 用 /checkin 签到。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://agent.minimax.cn",
+   "verified_at": "2026-12-28",
+   "notes": "官方对比表与更新日志口径经 2026-12-15 核实转载，2026-12-24 仍有签到 400 实测记录。官方页未直读。（转载口径，官方未确认）"
+  },
+  {
+   "id": "fal-sandbox-free-daily",
+   "name": "fal Sandbox 每日免费生成",
+   "provider": "fal.ai",
+   "category": "免费档/开源",
+   "group": "生视频",
+   "audience": [
+    "new_user"
+   ],
+   "value": "Sandbox 每日约 6 次免费生成免账号；免费生图工具免注册",
+   "description": "fal 是图片/视频/音频模型 API 聚合平台，可生成短剧镜头与素材图。活动内容：Sandbox 每日约 6 次免费生成、无需账号（2026-12 下旬转载口径，次数以页面显示为准）；免费生图小工具（抠图/放大等）免注册无水印，下载需免费账号。视频生成超出免费次数后按秒付费。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://fal.ai",
+   "verified_at": "2026-12-28",
+   "notes": "2026-12 下旬多源转载 Sandbox 每日 6 次；官方 tools 页口径为免费次数以页面显示为准。（转载口径，官方未确认）"
+  },
+  {
+   "id": "yomi-ai-free",
+   "name": "Yomi AI 免费个人 Agent",
+   "provider": "Yomi AI",
+   "category": "新 Agent 抢先注册",
+   "group": "Agent与办公",
+   "audience": [
+    "new_user"
+   ],
+   "value": "免费档每日 25 条消息全功能",
+   "description": "Yomi AI 是短信式个人 Agent，可在 Telegram/网页等下指令查邮件、排日程、做调研、跑定时任务，发送/预订/删除类动作先征得同意。活动内容：2026-12-28 上线，免费档每日 25 条消息含全部功能，付费档 $4.99/月起。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.tinylaunch.com/launch/36145-yomi-ai",
+   "verified_at": "2026-12-28",
+   "notes": "tinylaunch 2026-12-28 上线转载，官方页未直读；地区/手机号要求未确认。（转载口径，官方未确认）"
+  },
+  {
+   "id": "omi-cli-free",
+   "name": "Omi CLI 免费档",
+   "provider": "Omi",
+   "category": "免费档/开源",
+   "group": "代码与Token",
+   "audience": [
+    "developer"
+   ],
+   "value": "免费档 $0 免绑卡，13+ 模型",
+   "description": "Omi CLI 是终端 AI 编程 Agent，可写脚本改代码、跑测试、做 PR 审查。活动内容：2026-12-28 上线，免费档 $0 免绑卡，一个计划含 13+ 模型，也可接本地 Ollama 与自有 API key；免费档额度上限未公布。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.tinylaunch.com/launch/34085-omi-cli",
+   "verified_at": "2026-12-28",
+   "notes": "tinylaunch 2026-12-28 上线转载，官方页未直读。（转载口径，官方未确认）"
+  },
+  {
+   "id": "click-mementoai-invite",
+   "name": "Click（MementoAI）邀请制免费 Agent",
+   "provider": "MementoAI",
+   "category": "新 Agent 抢先注册",
+   "group": "Agent与办公",
+   "audience": [
+    "new_user"
+   ],
+   "value": "免费（每日限额），邀请制分批放行",
+   "description": "Click 是韩国个人 AI Agent，直接操作安卓手机上已登录的 App 办聊天、点餐、打车、购物等事，不索要登录凭据，付款前再确认。活动内容：2026-12-14 Google Play 上线，免费带每日限额，下载后排队等邀请分批开通；iOS 版 waitlist。韩国以外可用性未公布。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "以韩国市场为主，其他地区未公布。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://clickapp.io",
+   "verified_at": "2026-12-28",
+   "notes": "韩媒 2026-12-14/15 报道转载，官方页未直读。（转载口径，官方未确认）"
+  },
+  {
+   "id": "huawei-deveco-code-free",
+   "name": "华为 DevEco Code 免费模型",
+   "provider": "华为",
+   "category": "免费档/开源",
+   "group": "代码与Token",
+   "audience": [
+    "developer"
+   ],
+   "value": "内置免费模型，单账号每分钟 50 次请求、无月度总量封顶（官方口径）",
+   "description": "DevEco Code 是面向鸿蒙开发的终端 AI 编程工具，内置 DeepSeek V4.1 Flash 1017 与 GLM 5.3 免费模型，可写代码改脚本。活动内容：华为账号登录+开发者实名后免费使用，免 API key 免绑卡；官方口径单账号每分钟 50 次请求、无月度封顶、未设截止。「每天 5 亿 Token」为转载说法，官方未确认。仅 Windows 11 22H2+/较新 macOS，无 Linux。",
+   "eligibility": "华为账号登录并完成开发者实名认证。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://developer.huawei.com",
+   "verified_at": "2026-12-28",
+   "notes": "官方规则经 2026-12-25 澄清文转载；5 亿 Token 数字官方未公布。（转载口径，官方未确认）"
+  },
+  {
+   "id": "longcat-realname-10m",
+   "name": "美团 LongCat 实名送 1000 万 Token",
+   "provider": "美团 LongCat",
+   "category": "新用户福利",
+   "group": "代码与Token",
+   "audience": [
+    "developer"
+   ],
+   "value": "实名送 1000 万 Token，邀请好友实名双方各再 1000 万",
+   "description": "LongCat 是美团大模型 API 平台（LongCat-2.5，1M 上下文，兼容 OpenAI/Anthropic 接口），可接脚本/Agent 写文案代码。活动内容：完成实名认证送 1000 万 Tokens，邀请好友实名双方各再得 1000 万（30 天有效，上限 50 人）。每日免费额度口径冲突（500 万/天与 5000 万/天两说），以控制台为准。",
+   "eligibility": "注册并完成实名认证。",
+   "region": "国内平台，实名要求以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://longcat.chat/platform/",
+   "verified_at": "2026-12-28",
+   "notes": "2026-12-12 控制台核实转载，官方页未直读。（转载口径，官方未确认）"
+  },
+  {
+   "id": "wps-lingxi-checkin",
+   "name": "WPS 灵犀每日签到智点",
+   "provider": "WPS 灵犀",
+   "category": "免费档/开源",
+   "group": "Agent与办公",
+   "audience": [
+    "new_user"
+   ],
+   "value": "每日签到 100 智点，第 7 天起 200/天",
+   "description": "WPS 灵犀是 AI 办公助手，智点可跑文档/PPT/数据等办公任务。活动内容：每日签到 100 智点，连续第 7 天起 200/天，断签回退到第 1 天（转载口径，2026-12-28 仍在进行）。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区名单，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://lingxi.wps.cn",
+   "verified_at": "2026-12-28",
+   "notes": "2026-12-28 签到工具文档转载口径，官方页未直读。（转载口径，官方未确认）"
   }
  ]
 }
