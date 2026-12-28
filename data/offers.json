@@ -1423,25 +1423,6 @@
    "notes": "活动内容以官方页面为准，条款可能变更。"
   },
   {
-   "id": "inception-mercury-tokens",
-   "name": "Inception Mercury 新账号额度",
-   "provider": "Inception Labs",
-   "category": "限时免费额度",
-   "group": "代码与Token",
-   "audience": [
-    "developer"
-   ],
-   "value": "新账号 1 亿 Token 免绑卡",
-   "description": "Mercury 是扩散大模型 API，额度可用于快速文本生成和脚本任务。活动内容：新账号 1 亿 Token 免绑卡。",
-   "eligibility": "按官方页面要求注册/申请，资格以官方审核和账号显示为准。",
-   "region": "官方未公布地区限制，以官方页面和账号实际显示为准",
-   "card_required": false,
-   "deadline": "2026-12-28T23:59:59+08:00",
-   "url": "https://www.inceptionlabs.ai",
-   "verified_at": "2026-12-28",
-   "notes": "官方 wind-down 口径：API 于 2026-12-28 后停服，请及时导出数据。"
-  },
-  {
    "id": "china-mobile-moma-tokens",
    "name": "中国移动云 MoMA 额度",
    "provider": "中国移动云",
@@ -5799,6 +5780,65 @@
    "card_required": false,
    "url": "https://cloudinary.com/pricing",
    "notes": "1 credit 约 1000 次变换或 1GB 存储或 1GB 带宽，共享扣除。",
+   "verified_at": "2026-12-29"
+  },
+  {
+   "id": "openference-free-models",
+   "name": "Openference 两款模型限时免费 API",
+   "provider": "Openference",
+   "group": "代码与Token",
+   "category": "限时免费",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "DeepSeek 1214 免费至2027-01-31，Qwen4 免费至2026-12-31",
+   "description": "多模型 API 网关，一个接口接脚本或 Agent 写代码、改稿、看图；DeepSeek-V4.1-Flash-1214-Free（1M 上下文）免费至 2027-01-31 UTC，Qwen4-35B-A3B-Uncensored-Free（512K）免费至 2026-12-31 UTC，须流式调用。",
+   "eligibility": "注册建 API key；免费调用不扣费，但无套餐账号须先有至少 $1 余额；30 RPM。",
+   "region": "官方未公布地区限制",
+   "deadline": "2027-01-31T23:59:59Z",
+   "card_required": null,
+   "url": "https://openference.com/free-ai-api",
+   "notes": "绑卡要求官方未公布；模型到期即停服，勿押长期生产；非官方中转勿发敏感内容。",
+   "verified_at": "2026-12-29"
+  },
+  {
+   "id": "ucloud-global-1b-tokens",
+   "name": "UCloud Global $1 买 10 亿 Token 盲盒",
+   "provider": "UCloud Global",
+   "group": "代码与Token",
+   "category": "付费优惠",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "$1 得 10 亿 Token，有效期随机最高 6 个月",
+   "description": "海外云模型 API，可接脚本或 Agent 调用 DeepSeek、GLM、Kimi 等模型；$1 买 10 亿 Token，但有效期靠盲盒随机决定，转载口径有 30 分钟、1 天、3 个月、6 个月四档，概率未公布。",
+   "eligibility": "注册用户每账号限 1 盒，付费 $1，不可退不可转。",
+   "region": "官方未公布地区限制",
+   "deadline": null,
+   "card_required": true,
+   "url": "https://www.ucloud-global.com/en/blog/ucloud-global-year-end-sale-1-for-1-b-tokens-90-off",
+   "notes": "付费项；抽到 30 分钟或 1 天基本用不完，慎买；随机档位为转载口径、官方未确认，官方只确认上限 6 个月。",
+   "verified_at": "2026-12-29"
+  },
+  {
+   "id": "paypal-chatgpt-plus-cashback",
+   "name": "PayPal 订 ChatGPT Plus 前 6 次各返 $10",
+   "provider": "PayPal × OpenAI",
+   "group": "Agent与办公",
+   "category": "订阅返现",
+   "audience": [
+    "new_user"
+   ],
+   "value": "最高返 $60（前 6 次付款各 $10）",
+   "description": "ChatGPT Plus 可写脚本大纲、改稿、跑 Agent 任务；经 PayPal App 保存优惠并在 App 内订阅 Plus，前 6 次付款每次返 $10 到 PayPal 余额，相当于半价用半年。",
+   "eligibility": "美国居民、18 岁以上、美国个人 PayPal 账号持有至少 3 个月、近 30 天无 ChatGPT 交易；Plus $20/月自动续费。",
+   "region": "仅美国",
+   "deadline": "2026-12-31T23:59:59-08:00",
+   "card_required": true,
+   "url": "https://www.paypal.com/us/campaign/openai_tnc",
+   "notes": "79000 名额满提前结束；12 月才加入能否拿满 6 次返现条款口径不明确。",
    "verified_at": "2026-12-29"
   }
  ]
