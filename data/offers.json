@@ -3246,6 +3246,227 @@
       "url": "https://stability.ai",
       "verified_at": "2026-12-28",
       "notes": "转载口径（2026-12-22/24），官方页面未直读，额度数字与截止时间官方未确认，以账号实际显示为准。"
+    },
+    {
+      "id": "qianwen-go-year-end-referral",
+      "name": "千问 Go 年终加油季拉新",
+      "provider": "千问（阿里）",
+      "category": "拉新奖励",
+      "audience": [
+        "new_user"
+      ],
+      "value": "邀请双方各得 1 亿 Token 额度（以 3000 积分发放），最多邀 10 人",
+      "description": "千问是 AI 助手应用（App 与电脑版），可用于写脚本大纲、做小应用、查资料和日常问答。活动期间每邀请 1 位新用户，邀请者与被邀请者各得 1 亿 Token 额度，以 3000 积分形式发放；另有每日签到、每周进阶礼和每月补给。",
+      "eligibility": "邀请新用户注册使用；最多邀请 10 人，最高合计 10 亿 Token 额度。",
+      "region": "以官方活动页公布的适用范围为准",
+      "card_required": false,
+      "deadline": "2027-01-18T23:59:59+08:00",
+      "url": "https://www.qianwen.com",
+      "verified_at": "2026-12-28",
+      "notes": "转载口径，官方活动页未直读：活动期据报道为 2026-12-25 至 2027-01-18，邀请者加量卡有效期至 2027-01-18 且无 5 小时/7 天限额。勿自邀多开，以免违反活动规则。（转载口径，官方未确认）"
+    },
+    {
+      "id": "videoventure-creator-partners",
+      "name": "VideoVenture Creator Partners",
+      "provider": "VideoVenture",
+      "category": "创作者计划",
+      "audience": [
+        "new_user",
+        "developer"
+      ],
+      "value": "获批免费 1 个月 Pro + 7,900 credits",
+      "description": "VideoVenture 是 AI 短片制作工具，credits 可用于生成镜头、音乐和剪辑，适合制作情感短剧等短片。创作者合作计划获批后提供免费 1 个月 Pro 与 7,900 credits。",
+      "eligibility": "无粉丝门槛口径；21 天内须公开发布成片与真实教程，并披露获得免费 Pro。",
+      "region": "官方页面未公布地区名单",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://videoventure.ai/creators",
+      "verified_at": "2026-12-28",
+      "notes": "官方创作者页核实，常驻滚动审核。30 天自动结束，赞助 credits 随之过期。"
+    },
+    {
+      "id": "elser-ai-creative-partner",
+      "name": "Elser AI Creative Partner",
+      "provider": "Elser AI",
+      "category": "创作者计划",
+      "audience": [
+        "new_user"
+      ],
+      "value": "获批每月 Standard High 会员（含 3,800 credits/月）+ 新模型抢先体验",
+      "description": "Elser AI 是 AI 动漫/短剧生成平台，覆盖角色、分镜、配音与音乐，适合制作漫剧和短剧。创意伙伴计划获批后每月提供 Standard High 会员及 3,800 credits，并可抢先体验新模型。",
+      "eligibility": "须每月分享至少 2 条作品并带 #elserai 与 @elserai；粉丝门槛未公布。",
+      "region": "官方页面未公布地区名单",
+      "card_required": null,
+      "deadline": null,
+      "url": "https://elser.ai/creative-partner-program",
+      "verified_at": "2026-12-28",
+      "notes": "官方计划页核实，常驻滚动审核。"
+    },
+    {
+      "id": "mirelo-creative-partnerships",
+      "name": "Mirelo Creative Partnerships",
+      "provider": "Mirelo",
+      "category": "创作者计划",
+      "audience": [
+        "new_user"
+      ],
+      "value": "获批每月 Mirelo credits 刷新（$500/月与 $299/月两种口径）+ 抢先体验",
+      "description": "Mirelo 是为视频自动生成音效与音乐的 AI 音频工具，适合给短剧配乐和拟音。创意合作计划获批后每月刷新 credits 并提供抢先体验；其免费档另有 5,000 credits/月，商用须付费。",
+      "eligibility": "须有 2,000+ 活跃粉丝或较强社区影响力。",
+      "region": "官方页面未公布地区名单",
+      "card_required": null,
+      "deadline": null,
+      "url": "https://mirelo.ai/creative-partnerships",
+      "verified_at": "2026-12-28",
+      "notes": "官方计划页核实，常驻滚动审核。口径冲突：每月 $500 credits 与另一官方页 $299/月并存，以申请页实际条款为准。"
+    },
+    {
+      "id": "keyframe-creator-partnership",
+      "name": "Keyframe Creator Partnership",
+      "provider": "Keyframe",
+      "category": "创作者计划",
+      "audience": [
+        "new_user",
+        "developer"
+      ],
+      "value": "获批 10,000 credits + 抢先体验与推荐奖励",
+      "description": "Keyframe 是 AI 影视制作工作室，提供多模型生图、生视频与时间线编辑，适合制作短剧和教程。创作者合作计划获批后提供 10,000 credits 用于项目，并可抢先体验和获得推荐奖励。",
+      "eligibility": "无粉丝门槛口径；须提交作品集与短片/工作流/教程提案。",
+      "region": "官方页面未公布地区名单",
+      "card_required": null,
+      "deadline": null,
+      "url": "https://keyframe.art/creator-partnership-program",
+      "verified_at": "2026-12-28",
+      "notes": "官方计划页核实，常驻滚动审核；计划于 2026-12-11 开放为转载口径。（转载口径，官方未确认）"
+    },
+    {
+      "id": "jimeng-creator-growth-plan",
+      "name": "即梦创作者成长计划「造梦新章」",
+      "provider": "即梦（字节跳动）",
+      "category": "创作者计划",
+      "audience": [
+        "new_user"
+      ],
+      "value": "入选首次 10,000 积分，投稿与播放另有积分和现金激励",
+      "description": "即梦是 AI 图片与视频生成工具，积分可用于出图、出视频，适合制作教程和短剧。创作者成长计划报名审核入选后首次发放 10,000 积分；站内投稿按档位发放 1,888/6,888/精选 28,888 积分每条，优质档每月 5,000 积分加 1 个月高级会员，抖音播放激励单条最高 13 万元。",
+      "eligibility": "须提交 1 分钟以上代表作并通过审核入选。",
+      "region": "以官方活动页公布的适用范围为准",
+      "card_required": null,
+      "deadline": "2026-12-31T23:59:59+08:00",
+      "url": "https://jimeng.jianying.com",
+      "verified_at": "2026-12-28",
+      "notes": "转载整理口径，官方活动页未直读；报名至 2026-12-31，各档积分与现金激励以官方规则为准。（转载口径，官方未确认）"
+    },
+    {
+      "id": "stepfun-stepcode-invite",
+      "name": "阶跃 StepCode 邀请礼",
+      "provider": "阶跃星辰",
+      "category": "拉新奖励",
+      "audience": [
+        "new_user",
+        "developer"
+      ],
+      "value": "新人 50M 额度，邀请人 300M/人（上限 5 份）",
+      "description": "StepCode 是阶跃星辰的 AI 编程客户端，额度可用于写脚本和自动化任务。填邀请码、完成实名与首次调用后，被邀请者可手动领取 50M 新人礼，邀请人得 300M 每人、上限 5 份。",
+      "eligibility": "须填写邀请码、完成实名认证并首次调用后手动领取。",
+      "region": "以官方活动页公布的适用范围为准",
+      "card_required": false,
+      "deadline": "2026-12-31T23:59:59+08:00",
+      "url": "https://www.stepfun.com",
+      "verified_at": "2026-12-28",
+      "notes": "转载口径引官方活动页，官方页未直读。新人额度 2026-12-31 到期，仅限 StepCode 客户端内使用，不是通用 API 额度。（转载口径，官方未确认）"
+    },
+    {
+      "id": "assemblyai-free-credits",
+      "name": "AssemblyAI 新账号免费额度",
+      "provider": "AssemblyAI",
+      "category": "限时免费额度",
+      "audience": [
+        "developer",
+        "new_user"
+      ],
+      "value": "新账号 $50 免费 credits",
+      "description": "AssemblyAI 提供语音转文字、文本转语音与语音 Agent 接口，可给口播和教程做转写字幕。新账号提供 $50 免费 credits，覆盖预录与实时语音转写、TTS 与语音 Agent。",
+      "eligibility": "新注册账号。",
+      "region": "官方页面未公布地区名单",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://www.assemblyai.com",
+      "verified_at": "2026-12-28",
+      "notes": "转载口径，官方页未直读；免费额度、绑卡要求与有效期以官网注册页为准。（转载口径，官方未确认）"
+    },
+    {
+      "id": "runway-free-plan",
+      "name": "Runway 免费档",
+      "provider": "Runway",
+      "category": "免费档/开源",
+      "audience": [
+        "new_user"
+      ],
+      "value": "新账号一次性 125 credits",
+      "description": "Runway 是 AI 视频生成工具，可用于生成短剧和教程的视频镜头。新账号免费档提供一次性 125 credits 体验生成。",
+      "eligibility": "新注册账号。",
+      "region": "官方页面未公布地区名单",
+      "card_required": null,
+      "deadline": null,
+      "url": "https://runwayml.com",
+      "verified_at": "2026-12-28",
+      "notes": "转载口径（聚合站核厂商页），官方页未直读；水印、商用与额度规则以官网为准。常驻免费档。（转载口径，官方未确认）"
+    },
+    {
+      "id": "synthesia-basic-free",
+      "name": "Synthesia Basic 免费档",
+      "provider": "Synthesia",
+      "category": "免费档/开源",
+      "audience": [
+        "new_user"
+      ],
+      "value": "Basic 免费档 500 credits/月，约 10 分钟视频",
+      "description": "Synthesia 是数字人口播视频工具，可把文案生成真人形象讲解视频，适合做教程口播。Basic 免费档每月 500 credits，约可生成 10 分钟视频。",
+      "eligibility": "注册免费档账号。",
+      "region": "官方页面未公布地区名单",
+      "card_required": null,
+      "deadline": null,
+      "url": "https://www.synthesia.io",
+      "verified_at": "2026-12-28",
+      "notes": "转载口径（聚合站核厂商页），官方页未直读；水印、商用与额度规则以官网为准。常驻免费档。（转载口径，官方未确认）"
+    },
+    {
+      "id": "tavus-free-plan",
+      "name": "Tavus 免费档",
+      "provider": "Tavus",
+      "category": "免费档/开源",
+      "audience": [
+        "new_user",
+        "developer"
+      ],
+      "value": "免费 25 分钟对话 + 5 分钟生成",
+      "description": "Tavus 是对话式数字人工具，可生成能实时对话的虚拟形象。免费档提供 25 分钟对话与 5 分钟视频生成额度。",
+      "eligibility": "注册免费档账号。",
+      "region": "官方页面未公布地区名单",
+      "card_required": null,
+      "deadline": null,
+      "url": "https://www.tavus.io",
+      "verified_at": "2026-12-28",
+      "notes": "转载口径（聚合站核厂商页），官方页未直读；水印、商用与额度规则以官网为准。常驻免费档。（转载口径，官方未确认）"
+    },
+    {
+      "id": "krea-free-plan",
+      "name": "Krea 免费档",
+      "provider": "Krea",
+      "category": "免费档/开源",
+      "audience": [
+        "new_user"
+      ],
+      "value": "免费 100 units/天",
+      "description": "Krea 是 AI 图片与视频生成工具，可用于制作短剧和教程素材。免费档每天提供 100 units 生成额度，免绑卡口径。",
+      "eligibility": "注册免费档账号。",
+      "region": "官方页面未公布地区名单",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://www.krea.ai",
+      "verified_at": "2026-12-28",
+      "notes": "转载口径（聚合站核厂商页），官方页未直读；水印、商用与额度规则以官网为准。常驻免费档，与 Krea Creator Program 为不同条目。（转载口径，官方未确认）"
     }
   ]
 }
