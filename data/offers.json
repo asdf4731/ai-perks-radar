@@ -7454,6 +7454,145 @@
       "url": "https://www.oneclub.org/press/-adc106-capcutai-launch",
       "verified_at": "2026-12-29",
       "notes": "官方oneclub.org新闻稿核实免费参赛、$36,000奖金、credits申请至2027-02-20；30000数量为2026-12-29聚合实测转载口径，官方未确认。来源等级：转载口径，官方未确认，条款以官方页面为准。"
+    },
+    {
+      "id": "tts-maker-creator-program",
+      "name": "TTS Maker创作者计划100万credits",
+      "provider": "TTS Maker",
+      "category": "创作者计划",
+      "group": "配音与语音",
+      "audience": [
+        "new_user"
+      ],
+      "value": "发YouTube教程视频达2000播放+50赞，获批100万credits有效30天",
+      "description": "TTS Maker 是文字转语音配音工具，credits可给口播/教程生成配音。活动内容：做一条正常时长YouTube视频（非Shorts）演示用法、简介放个人码，再从Credits页或Telegram bot提交链接；视频达2000播放和50赞且审核通过，得100万credits、30天有效。另有付费档12月优惠至2026-12-31，非免费项。",
+      "eligibility": "有YouTube频道并能发演示视频的创作者，须达播放/点赞门槛并过审。",
+      "region": "官方未公布地区限制，以官方页面为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://ttsmaker.in/pricing/",
+      "verified_at": "2026-12-29",
+      "notes": "官方ttsmaker.in/pricing核实创作者计划门槛与100万credits/30天。"
+    },
+    {
+      "id": "glide-agents-waitlist",
+      "name": "Glide Agents企业AI员工waitlist",
+      "provider": "Glide",
+      "category": "抢先体验/waitlist",
+      "group": "Agent与办公",
+      "audience": [
+        "new_user",
+        "developer"
+      ],
+      "value": "early access waitlist免费加入，分批邀企业用户，额度未公布",
+      "description": "Glide Agents 是给企业用的AI员工平台，可连接业务数据自动办事、做内部工具。活动内容：early access先开放给一小批企业，官网填表加入waitlist排队，加入免费且不构成承诺；获邀时间、免费额度与定价官方未公布。",
+      "eligibility": "以企业/业务团队为主，填表排队分批审核。",
+      "region": "官方未公布地区限制，以官方页面为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://www.glideapps.com/agents-waitlist",
+      "verified_at": "2026-12-29",
+      "notes": "官方glideapps.com/agents-waitlist核实waitlist免费加入、额度未公布。"
+    },
+    {
+      "id": "v0-free-plan",
+      "name": "v0 Free档每日7条+$5一次性credits",
+      "provider": "Vercel v0",
+      "category": "免费档",
+      "group": "代码与Token",
+      "audience": [
+        "new_user",
+        "developer"
+      ],
+      "value": "Free $0每日7条消息，新用户一次性$5 credits不刷新，免绑卡",
+      "description": "v0 是Vercel的AI建站/应用生成工具，一句话生成React网页应用并部署，可做官网落地页和小工具。活动内容：Free档$0、每日7条消息，含Design Mode可视编辑、GitHub同步和部署到Vercel；新用户一次性$5 credits不刷新、不能单独买credits，早期Free用户保留每月$5口径。Vercel托管另行计费、Hobby档禁商用。",
+      "eligibility": "新注册用户，个人或团队账号各限一份一次性credits。",
+      "region": "官方未公布地区限制，以官方页面为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://v0.app/pricing",
+      "verified_at": "2026-12-29",
+      "notes": "官方定价口径经2026-12-15/22/29多源转载核实，官方页未直读；来源等级：转载口径，官方未确认细节以官方页面为准。"
+    },
+    {
+      "id": "devin-desktop-free",
+      "name": "Devin Desktop（原Windsurf）Free档轻量额度",
+      "provider": "Cognition Devin",
+      "category": "免费档",
+      "group": "代码与Token",
+      "audience": [
+        "new_user",
+        "developer"
+      ],
+      "value": "Free $0轻量日/周Agent额度，无限Tab补全和行内编辑，免绑卡",
+      "description": "Devin Desktop（原Windsurf）是AI编程IDE，可写脚本改代码、Agent改项目。活动内容：Free档$0，含轻量每日/每周Agent用量额度（具体数字官方未公布）、有限模型、无限Tab补全与无限行内编辑；额度用完等重置，无付费档免费试用。注意与已收录Devin连ChatGPT送30天+$200是不同入口。",
+      "eligibility": "个人用户注册即可，付费档试用不提供。",
+      "region": "官方未公布地区限制，以官方页面为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://docs.devin.ai/admin/billing/self-serve",
+      "verified_at": "2026-12-29",
+      "notes": "官方docs.devin.ai自助计划页核实Free档与额度机制；Tab/行内编辑数字为转载口径，官方未确认细节以官方定价页为准。来源等级：官方+转载。"
+    },
+    {
+      "id": "supabase-free-plan",
+      "name": "Supabase Free档2个项目500MB数据库",
+      "provider": "Supabase",
+      "category": "免费档",
+      "group": "其他",
+      "audience": [
+        "developer",
+        "new_user"
+      ],
+      "value": "Free $0，2个活跃项目各500MB数据库+1GB文件+5万MAU，免绑卡",
+      "description": "Supabase 是Postgres后端平台，给网站/小应用提供数据库、登录、文件存储和Edge Functions。活动内容：Free档$0，2个活跃项目、每项目500MB数据库、1GB文件存储、5GB流量+5GB缓存流量、5万月活用户、无限API请求；项目1周不活跃会被暂停需手动恢复，无备份/分支。",
+      "eligibility": "注册用户，活跃免费项目上限跨组织计算。",
+      "region": "官方未公布地区限制，以官方页面为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://supabase.com/pricing",
+      "verified_at": "2026-12-29",
+      "notes": "官方supabase.com定价口径核实Free档限额与暂停规则。"
+    },
+    {
+      "id": "neon-free-plan",
+      "name": "Neon Free档100个项目各1GB数据库",
+      "provider": "Neon",
+      "category": "免费档",
+      "group": "其他",
+      "audience": [
+        "developer",
+        "new_user"
+      ],
+      "value": "Free $0免绑卡，100项目各100 CU-hours/月+1GB存储，永久免费",
+      "description": "Neon 是无服务器Postgres数据库平台，可给小应用/Agent存数据、做分支测试。活动内容：Free档$0永久免费免绑卡，100个项目、每项目每月100 CU-hours计算量、1GB存储（全账号共20GB）、5GB流量、10分支，闲置5分钟自动休眠；AI Gateway在Free档需绑卡预充，不含在免费额度内。",
+      "eligibility": "注册用户，计算量用完暂停至下月或升级。",
+      "region": "官方未公布地区限制，以官方页面为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://neon.com/pricing",
+      "verified_at": "2026-12-29",
+      "notes": "官方neon.com/pricing核实Free档100项目/100 CU-hours/1GB与免绑卡。"
+    },
+    {
+      "id": "resend-free-plan",
+      "name": "Resend Free档每月3000封邮件",
+      "provider": "Resend",
+      "category": "免费档",
+      "group": "其他",
+      "audience": [
+        "developer",
+        "new_user"
+      ],
+      "value": "Free $0每月3000封事务邮件（每天100封）+3域名，免绑卡",
+      "description": "Resend 是邮件发送API，可给网站/应用发注册验证、通知、邀请等事务邮件，也可做营销广播。活动内容：Free档$0永久免费免绑卡，每月3000封事务邮件、每天上限100封、3个域名、3个收件箱、30天数据保留；营销邮件Free含1000联系人。超限直接报错不自动扣费。",
+      "eligibility": "注册用户，需验证自有域名发信。",
+      "region": "官方未公布地区限制，以官方页面为准。",
+      "card_required": false,
+      "deadline": null,
+      "url": "https://resend.com/pricing",
+      "verified_at": "2026-12-29",
+      "notes": "官方resend.com/pricing核实Free档3000封/月、100封/天、3域名。"
     }
   ]
 }
