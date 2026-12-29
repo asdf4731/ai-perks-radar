@@ -6617,6 +6617,105 @@
    "url": "https://www.mux.com/startups",
    "verified_at": "2026-12-29",
    "notes": "官方 mux.com/startups 核实（2026-12-29查）。"
+  },
+  {
+   "id": "teale-free-credit",
+   "name": "Teale 分布式推理首登小额免费credits",
+   "provider": "Teale",
+   "category": "新用户额度",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "首次登录小额免费credit（设备钱包100000 credits=$0.10），免邀请",
+   "description": "Teale 是分布式 AI 推理网络，把开源模型跑在别人电脑上、通过一个兼容 OpenAI/Anthropic 格式的 API（接口）调用，可接脚本/Agent 写代码改稿。活动内容：无需邀请或审批、自己建 key，首次登录带一小笔免费 credit；官方文档口径新设备钱包起步100000 credits、100万 credits=$1，即约$0.10，只够试跑几轮；本地在自己电脑跑模型免费，网络调用按模型价扣 credits，应答机器为官方逐台审核的创始机器、外部机器暂不能供算力赚钱。请求会以明文到达应答机器，勿发敏感内容。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://teale.com/",
+   "verified_at": "2026-12-29",
+   "notes": "官方 teale.com 首页与 docs 钱包页核实首登小额免费credit、设备钱包100000 credits=$0.10（2026-12-29查，HN 12-29报道）。"
+  },
+  {
+   "id": "unorouter-free-models",
+   "name": "UnoRouter 130+免费模型免绑卡",
+   "provider": "UnoRouter",
+   "category": "免费档",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "130+款:free模型$0、每模型约1次/分钟，Discord/GitHub登录免绑卡，绑Discord另得$1",
+   "description": "UnoRouter 是多模型 API 网关，一个 key 调 GPT/Claude/Gemini/DeepSeek/GLM 等数百款模型，可接编程 Agent/脚本写代码改稿。活动内容：名字带 :free 的130+款模型免费调用、不扣余额，Discord 或 GitHub 登录建 key、免绑卡，每用户每免费模型约1次/分钟限速，共享上游免费池高峰可能慢或失败；绑定 Discord 另得$1付费模型额度。付费模型按量预付、订阅给双倍额度属付费项。条款口径暂不提供企业账号，勿发敏感内容到共享免费池。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://unorouter.com/en/blog/free-models-aggregated",
+   "verified_at": "2026-12-29",
+   "notes": "官方 unorouter.com 免费模型说明（2026-12-14更新）核实130+免费模型、1次/分钟、免卡、绑Discord得$1（2026-12-29查）。"
+  },
+  {
+   "id": "polyai-20-credit",
+   "name": "PolyAI 新账号$20语音credits",
+   "provider": "PolyAI",
+   "category": "新用户额度",
+   "group": "配音与语音",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "新账号$20 credit免合同无最低消费，平台9.5¢/分钟约211分钟",
+   "description": "PolyAI 是语音 Agent 平台，提供电话客服式语音对话和 Dialog-RSN-1 对话模型 API，可试做语音助理/口播交互。活动内容：按量付费档新账号得$20 credit、无合同无最低消费；完整平台9.5¢/分钟起（平台5¢+模型3¢+标准语音1.5¢），$20约够211分钟；单独模型 API 2¢/分钟另加文本 Token 费。官方口径 credit 在账号活跃期间不过期（转载核实），绑卡与否官方未明示、超额按量扣费风险留意；Dialog-RSN-1 目前以英语为主。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制",
+   "card_required": null,
+   "deadline": null,
+   "url": "https://poly.ai/lp/developers?utm_content=tofu_s1_b_developer&utm_medium=paid",
+   "verified_at": "2026-12-29",
+   "notes": "官方 poly.ai 开发者页核实$20 credit to start、平台9.5¢/分钟（2026-12-29查）；不过期为API文档口径转载2026-12-29。"
+  },
+  {
+   "id": "amd-ai-dev-cloud-credit",
+   "name": "AMD AI开发者计划三选一云额度",
+   "provider": "AMD",
+   "category": "开发者计划",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "三选一：$100 Developer Cloud GPU（约50小时）/$50 Fireworks API/Token Lab点数，审核发放",
+   "description": "AMD AI Developer Program 是 AMD 免费开发者计划，云额度可跑模型推理/微调实验或调托管模型 API 写脚本。活动内容：免费加入后在 Member Perks 申请入门云额度、三选一：AMD Instinct Developer Cloud $100 GPU 算力（约50小时、激活后30天过期）、Fireworks AI $50 API 额度（发放后90天内兑换）、或 Token Lab API 点数（官方现页5点、30天有效，转载有10点口径）；填用途+GitHub/LinkedIn 等公开主页审核，约2-3工作日。注意只能选一项、不是三份都拿。",
+   "eligibility": "加入免费AMD AI开发者计划并填表审核，以官方页面为准。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://developer.amd.com/cloud-credit/",
+   "verified_at": "2026-12-29",
+   "notes": "官方 developer.amd.com/cloud-credit 核实三选一、$100/30天（2026-12-29查）；$50 Fireworks/90天为官方2026-06-22文章口径。"
+  },
+  {
+   "id": "chatgpt-adobe-plugin-250",
+   "name": "ChatGPT Plus/Pro Adobe插件250 credits",
+   "provider": "OpenAI",
+   "category": "插件活动",
+   "group": "Agent与办公",
+   "audience": [
+    "new_user"
+   ],
+   "value": "美国区Plus/Pro经Adobe插件得250 credits（约$10），30天有效",
+   "description": "ChatGPT 是 AI 助手/Codex 编程工具，插件活动 credits 可在套餐额度用尽后继续跑聊天/Codex 任务。活动内容：美国区个人 Plus/Pro 账号在桌面/网页端先点 Accept 接受 Adobe 插件活动、再安装连接 Adobe（免费 Adobe 账号即可），7天内用 Adobe 成功跑完至少1次真实任务，得250 ChatGPT credits（约$10）、到账后30天过期；先装后接受会失格、手机App不触发、不是 OpenAI API 余额。Business 工作区另有 Adobe/Notion/Docusign/PayPal/Oracle 等插件额度（已收录）。",
+   "eligibility": "美国区个人ChatGPT Plus/Pro付费账号，桌面/网页端操作。",
+   "region": "美国区",
+   "card_required": true,
+   "deadline": null,
+   "url": "https://leedu.ac.cn/article/chatgpt-adobe-plugin-250-credits-guide/",
+   "verified_at": "2026-12-29",
+   "notes": "转载口径2026-12-29引OpenAI Help Center Article 20001729核验，官方页未直读；地区限美国区个人Plus/Pro。"
   }
  ]
 }
