@@ -6776,6 +6776,106 @@
    "url": "https://aistudio.google.com/",
    "verified_at": "2026-12-29",
    "notes": "官方定价/限速口径经2026-12-23/24多源核实转载：Decision 200 RPM/50000 TPM/10000 RPD，Hydrogen/Helium/3.8 Flash在免费档（2026-12-29查，Ping4U汇总发现）；官方页未直读，以AI Studio项目页为准。"
+  },
+  {
+   "id": "reducto-free-150",
+   "name": "Reducto 新账号$150免费额度",
+   "provider": "Reducto",
+   "category": "新用户额度",
+   "group": "其他",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "新账号$150免费额度（15000 credits）免绑卡，覆盖全部端点",
+   "description": "Reducto 是文档解析 API（接口），把 PDF、扫描件、表格等30多种文件转成结构化数据，可给 Agent 整理素材、抽取字段、拆分和编辑文档。活动内容：新账号 Standard 按量付费档起步送$150免费额度（约15000 credits），免绑卡，解析/抽取/分类/拆分/编辑全部端点都能用；按官方价约可解析15000页 r-1 或7500页抽取，用完后按页付费（r-1 mini $1/千页、r-1 $10/千页、抽取$20/千页）。注意 Standard 档（含免费额度）条款称上传内容会用于训练和评估模型，敏感文件慎传；免费额度有效期官方未公布。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://reducto.ai/lp/signup",
+   "verified_at": "2026-12-29",
+   "notes": "官方 reducto.ai 页面核实$150 free credits、No credit card required（2026-12-29查）；按页价与训练条款为2026-12多源转载口径。"
+  },
+  {
+   "id": "voyage-ai-free-tokens",
+   "name": "Voyage AI 每模型2亿免费Token",
+   "provider": "Voyage AI (MongoDB)",
+   "category": "免费档",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "每账号每款当前模型前2亿Token免费，免绑卡，不每月刷新",
+   "description": "Voyage AI 是文本向量（embedding，把文字变成可检索的数字）和重排（rerank，把搜到的结果按相关度排序）API，可给 Agent 做素材库检索、脚本资料搜索。活动内容：每个账号在每款当前代模型上前2亿 Token 免费，包括 voyage-4 系列向量模型和 rerank-3 系列重排模型，多模态模型另含1500亿像素；金融/法律等专业模型为5000万。免绑卡开通，免费 Token 一次性池、不每月刷新，旧模型和 Batch API 不适用；未绑付款方式时限速较低（约3次/分钟、1万 Token/分钟，转载口径）。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.voyageai.com/",
+   "verified_at": "2026-12-29",
+   "notes": "官方定价文档口径经2026-12-22多源核实转载：每模型2亿免费Token、免绑卡、限速3 RPM/10K TPM（2026-12-29查）；官方页未直读，以控制台为准。"
+  },
+  {
+   "id": "cohere-trial-key",
+   "name": "Cohere Trial Key 每月1000次免费调用",
+   "provider": "Cohere",
+   "category": "免费试用",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "注册自动得Trial Key，每月1000次API调用免费，仅限测试非商用",
+   "description": "Cohere 是大模型 API 平台，有聊天、向量、重排和语音转写，可接脚本/Agent 写文案、做检索排序和转写测试。活动内容：注册账号自动创建免费 Trial Key，可用全部模型和接口，每月上限1000次 API 调用（按次计不按 Token），聊天约20次/分钟、重排10次/分钟。官方明确 Trial Key 只能用于测试和原型，不得用于生产或商业用途，商用须开付费 Production Key；绑卡要求官方页面未明示。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制",
+   "card_required": null,
+   "deadline": null,
+   "url": "https://cohere.com/pricing",
+   "verified_at": "2026-12-29",
+   "notes": "官方 docs.cohere.com 限速文档核实Trial Key免费、每月1000次、Chat 20次/分、Rerank 10次/分（2026-12-29查，文档2026-12-07更新）；非商用限制为官方定价口径转载。"
+  },
+  {
+   "id": "vercel-ai-gateway-free",
+   "name": "Vercel AI Gateway 每月$5免费额度",
+   "provider": "Vercel",
+   "category": "免费档",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "每团队每月$5免费额度，仅限免费档模型子集，须绑付款方式",
+   "description": "Vercel AI Gateway 是多模型 API 网关，一个接口调用多家大模型，可接脚本/Agent 写代码改稿，按各厂商原价扣费不加价。活动内容：每个 Vercel 团队每月$5免费额度，首次调用起算，只能用标注免费档的模型子集、限速较低、不支持自带 Key；须先绑有效付款方式才能用免费额度（转载口径）。特别注意：一旦购买额度就转付费档，每月$5免费额度永久停止，不要为试用充值。",
+   "eligibility": "须有 Vercel 团队账号。",
+   "region": "官方未公布地区限制",
+   "card_required": true,
+   "deadline": null,
+   "url": "https://vercel.com/docs/ai-gateway/pricing",
+   "verified_at": "2026-12-29",
+   "notes": "官方定价文档口径经2026-12-15核实转载：每团队每月$5、免费模型子集、购买额度后免费档终止（2026-12-29查）；绑付款方式为转载口径，官方页未直读。"
+  },
+  {
+   "id": "jina-ai-free-tokens",
+   "name": "Jina AI 新Key送1000万免费Token",
+   "provider": "Jina AI",
+   "category": "新用户额度",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "新API Key送1000万Token免绑卡，全接口共用，仅限非商用",
+   "description": "Jina AI 是搜索与网页读取 API，可把网页转成干净文本给 Agent 抓热点素材，也可做向量检索和重排。活动内容：新 API Key 自动带1000万免费 Token，免绑卡，向量/重排/Reader网页读取/Search搜索等全部接口共用一个余额，一次性不刷新；无 Key 也能低速用 Reader。免费 Token 标注仅限非商用（CC BY-NC），商用须买 Token 包（约$0.05/百万Token，转载口径）；免费档限速各官方页面口径不一，以控制台为准。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://jina.ai/",
+   "verified_at": "2026-12-29",
+   "notes": "官方定价/控制台口径经2026-12-22实测转载：新Key 1000万Token、免绑卡、非商用（2026-12-29查）；官方页未直读，以控制台为准。"
   }
  ]
 }
