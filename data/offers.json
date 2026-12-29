@@ -5955,6 +5955,101 @@
    "url": "https://zro.moonmath.ai",
    "verified_at": "2026-12-29",
    "notes": "2026-12-28 X帖经聚合站转载核实，官方创业页未直读，金额为转载口径（官方未确认）。"
+  },
+  {
+   "id": "amd-token-factory",
+   "name": "AMD Token Factory 每日免费模型API",
+   "provider": "AMD 中国开发者平台",
+   "category": "免费额度",
+   "group": "代码与Token",
+   "audience": [
+    "developer"
+   ],
+   "value": "每日免费额度（pts点数计，北京时间0点重置），DeepSeek/GLM/Qwen/混元等模型免费调用免绑卡",
+   "description": "AMD Token Factory 是 AMD 中国站给开发者的免费模型 API 服务，一把密钥就能调用 DeepSeek-V4.1-Flash、GLM-5.3-Flash、Qwen、腾讯混元、MiMo 等多款模型，兼容 OpenAI 和 Anthropic 两种接口格式，可直接接脚本、Agent 或 Claude Code 类工具写代码改稿。活动内容：注册开发者账号、完善资料得积分，先在积分页兑换一次算力再创建 API Key；每日免费额度按 pts 点数计、北京时间0点重置、约60次/分钟限速，不扣 GPU 算力积分；新用户活动期额度更高（转载口径至2027-01-12），活动后可能降档，官方未公布整体截止。仅供开发测试、无服务保障，重要任务别只依赖这一条。",
+   "eligibility": "注册AMD中国站开发者账号（滑块验证本人操作），完善资料后兑换积分再建Key。",
+   "region": "仅AMD中国站提供",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://developer.amd.com.cn/radeon/tokenfactory",
+   "verified_at": "2026-12-29",
+   "notes": "2026-12-29 linux.do实测帖+2026-12-26官方模型目录转载核实，官方页未直读；每日pts具体数因账号而异，活动期至2027-01-12为转载口径。（转载口径，官方未确认）"
+  },
+  {
+   "id": "vorla-creative-partner",
+   "name": "Vorla Creative Partner 每月2000 credits",
+   "provider": "Vorla AI",
+   "category": "创作者计划",
+   "group": "生视频",
+   "audience": [
+    "new_user"
+   ],
+   "value": "获批每月2000 credits生成AI图片/视频+新模型抢先体验",
+   "description": "Vorla 是 AI 图片/视频创作工作台，内置 GPT Image、Seedance、Kling、Wan 等多家模型，还有从剧本到分镜到成片的 AI Director 工作流，可做短剧镜头和教程素材。活动内容：Creative Partner 创作者计划申请获批后每月发2000 credits用于生图生视频，加新功能抢先体验、官方渠道推荐和付费合作机会；要求有 AI 创作经验、社交平台活跃，每月至少分享3条带 #VorlaAI 的 Vorla 作品。粉丝门槛官方未公布。",
+   "eligibility": "AI创作者/影视/设计/评测者填表申请审核，每月分享≥3条作品。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.vorla.ai/creative-partner-program",
+   "verified_at": "2026-12-29",
+   "notes": "官方 vorla.ai/creative-partner-program 核实（2026-12-29查）；申请走Google表单，审核标准/名额未公布。"
+  },
+  {
+   "id": "tendem-creator-partner",
+   "name": "Tendem Creator Partner 免费credits+付费合作",
+   "provider": "Tendem (Toloka)",
+   "category": "创作者计划",
+   "group": "Agent与办公",
+   "audience": [
+    "new_user"
+   ],
+   "value": "获批免费credits+付费内容合作，观众首单$60、每付费推荐赚$10 credits",
+   "description": "Tendem 是 AI 加真人专家的任务平台，把调研、数据清洗、设计评审这类活交给 AI 辅助加专家把关交付成品。活动内容：Creator Partner 创作者伙伴获批得免费 credits 自用、付费内容合作（金额逐人谈）、官方渠道放大曝光和新功能抢先；推荐观众首个任务得$60额度，每位付费推荐用户伙伴赚$10 credits。门槛：至少1个3000+粉丝的活跃频道、内容与 AI/工作流相关。credits 具体数量官方未公布。",
+   "eligibility": "3000+粉丝活跃频道，填表审核。",
+   "region": "官方未公布地区限制",
+   "card_required": null,
+   "deadline": null,
+   "url": "https://tendem.ai/for/partners",
+   "verified_at": "2026-12-29",
+   "notes": "官方 tendem.ai/for/partners 核实（2026-12-29查）；credits数量/付费金额逐人谈，未公开。"
+  },
+  {
+   "id": "arena-api-2x",
+   "name": "Arena API 新用户充值翻倍（最高$250）",
+   "provider": "Arena",
+   "category": "充值活动",
+   "group": "代码与Token",
+   "audience": [
+    "new_user"
+   ],
+   "value": "新用户充值最高$250额度翻倍（充$250得$500用量），40+模型零加价",
+   "description": "Arena API 是模型排行榜团队 Arena 推出的多模型 API 网关，一把密钥一个余额调用 Claude、GPT、Gemini、DeepSeek 等40多款模型，按各厂商原价零加价计费，兼容 OpenAI/Anthropic 格式，可接脚本和编程 Agent。活动内容：2026-12-16上线推广，新用户充值最高$250部分额度翻倍（充250得500用量）；早期注册账号另有$25免费额度（转载口径，30天有效）。这是先付费后翻倍、不是白拿，截止官方未公布，付款前在结账页确认到账额度。",
+   "eligibility": "新注册Arena API账号充值参与。",
+   "region": "官方未公布地区限制",
+   "card_required": true,
+   "deadline": null,
+   "url": "https://arena.ai/product/api",
+   "verified_at": "2026-12-29",
+   "notes": "2026-12-16上线多源报道转载核实（官方X @arena 12-17帖），官方活动条款页未直读；截止/翻倍额度有效期官方未公布。（转载口径，官方未确认）"
+  },
+  {
+   "id": "cerebras-5-credit",
+   "name": "Cerebras 新账号$5试用额度（绑卡）",
+   "provider": "Cerebras",
+   "category": "新用户福利",
+   "group": "代码与Token",
+   "audience": [
+    "new_user"
+   ],
+   "value": "绑支付方式得一次性$5额度，激活后30天有效，不自动扣费",
+   "description": "Cerebras 是以超快推理速度著称的模型 API 平台，GPT-OSS 120B、Qwen 等开源模型生成速度极快，可接脚本/Agent 做批量改稿分类。活动内容：新账号添加有效支付方式后得一次性$5推广额度，激活后30天过期，添加支付方式本身不扣费、不自动开通付费；额度用完或过期后 API 暂停，须另购按量额度才继续。没有长期免费档，绑卡项慎入。",
+   "eligibility": "新账号添加有效支付方式激活。",
+   "region": "官方未公布地区限制",
+   "card_required": true,
+   "deadline": null,
+   "url": "https://www.cerebras.ai/pricing",
+   "verified_at": "2026-12-29",
+   "notes": "官方 cerebras.ai/pricing 页脚注核实（2026-12-28聚合站复核一致）。"
   }
  ]
 }
