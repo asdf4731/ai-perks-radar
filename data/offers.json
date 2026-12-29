@@ -7712,6 +7712,105 @@
    "url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
    "verified_at": "2026-12-30",
    "notes": "官方Vercel changelog 2026-12-02口径经2026-12-29多源转载核实，官方页未直读；与Fish Audio自家s3-pro-free不同入口。来源等级：转载口径，官方未确认，条款以官方页面为准。"
+  },
+  {
+   "id": "nomadian-beta-monthly-30",
+   "name": "Nomadian Beta",
+   "provider": "Hancom",
+   "category": "Beta免费额度",
+   "audience": [
+    "new_user",
+    "developer"
+   ],
+   "value": "Beta免费，每月约$30 credits至2027-03-14",
+   "description": "Nomadian是韩国Hancom的AI员工团队平台，由队长Ara把任务分给11个分工Agent，帮一人公司和小商家做营销、客服、写作和运营杂活，可给工作室跑日常事务。活动内容：Beta期免费、每月约30美元credits，首期覆盖2026-12-15至31日，2027年1月1日、2月1日、3月1日重置，最后一期至2027-03-14；金额可能调整，正式版计划2027年3月全球上线。",
+   "eligibility": "18岁以上，Google账号注册并填公司网站；官方帮助页称多数国家可用、部分地区可能受限。",
+   "region": "多数国家，部分地区可能受限，以注册页为准。",
+   "card_required": false,
+   "deadline": "2027-03-14T23:59:59+08:00",
+   "group": "Agent与办公",
+   "url": "https://help.nomadian.ai/41635e42-02fe-8060-991d-e9c5bfc20cda",
+   "verified_at": "2026-12-30",
+   "notes": "官方帮助页核实每月约$30 credits与重置日；免绑卡为2026-12-14官方发布口径经转载核实。"
+  },
+  {
+   "id": "nebius-builder-program-125",
+   "name": "Nebius Builder Program",
+   "provider": "Nebius",
+   "category": "开发者计划credits",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "AI Cloud $25+Token Factory $25+Tavily $25+Toloka $50共$125",
+   "description": "Nebius是AI云平台，Builder Program的额度可租GPU跑实验、调开源模型API接脚本和Agent，还带Tavily搜索与Toloka评测额度。活动内容：免费加入并填表验证邮箱后领四笔credits共125美元，发放后90天过期、不可转让退款，仅限学习测试原型、禁止生产和营收用途。",
+   "eligibility": "免费加入，填姓名、邮箱、公司或学校、角色、国家、项目和GitHub主页；审核可能需数个工作日。",
+   "region": "官方未公布地区名单，以申请页为准。",
+   "card_required": null,
+   "deadline": null,
+   "group": "代码与Token",
+   "url": "https://dev.nebius.com/builders",
+   "verified_at": "2026-12-30",
+   "notes": "官方计划页与条款核实；AI Cloud $25明确免绑卡，Token Factory是否须绑卡官方口径冲突，以账号页为准。官方未公布申请截止。"
+  },
+  {
+   "id": "aws-activate-founders",
+   "name": "AWS Activate Founders",
+   "provider": "AWS",
+   "category": "创业计划credits",
+   "audience": [
+    "developer"
+   ],
+   "value": "自筹初创起步$1000，部分最高$5000 AWS credits",
+   "description": "AWS Activate是亚马逊云的初创扶持计划，credits可抵云服务器、数据库和Bedrock模型等服务费用，给应用和Agent跑后端。活动内容：自筹或自给自足的初创直接申请Founders档，起步1000美元credits、部分参与者最高5000美元；有投资方背景的走Portfolio档最高20万美元，需机构ID。",
+   "eligibility": "B轮前、成立10年内、有正常运行的公司网站、首次领Activate credits，且AWS账号须为付费档。",
+   "region": "AWS中国区域项目不适用，另有Activate China计划；其余以官方页为准。",
+   "card_required": true,
+   "deadline": null,
+   "group": "其他",
+   "url": "https://aws.amazon.com/it/startups/credits/",
+   "verified_at": "2026-12-30",
+   "notes": "官方Activate credits页口径核实；付费档账号通常须绑付款方式，credits有效期以控制台显示为准。官方未公布申请截止。"
+  },
+  {
+   "id": "stepfun-step-code-desktop-launch-credits",
+   "name": "Step Code Desktop上线免费credits",
+   "provider": "阶跃星辰 StepFun",
+   "category": "限时免费额度",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "桌面端内领免费credits，数量有限，金额未公布",
+   "description": "Step Code Desktop是阶跃星辰的桌面AI编程工作区，深度集成Step模型，可跑数小时长任务、子Agent并行改文件、一键发布静态站，适合写脚本和自动化。活动内容：2026-12-28上线当天官方宣布免费credits由官方出、数量有限，在桌面应用内领取、无需订阅；金额和截止官方帖未公布，与邀请礼50M是不同入口。",
+   "eligibility": "下载安装Step Code桌面端并在应用内领取；实名等要求官方帖未公布，以应用内活动页为准。",
+   "region": "官方帖未公布地区限制，以应用内显示为准。",
+   "card_required": null,
+   "deadline": null,
+   "group": "代码与Token",
+   "url": "https://platform.stepfun.ai/step-code",
+   "verified_at": "2026-12-30",
+   "notes": "官方@StepFun_ai 2026-12-28帖经多源转载核实；限量发放，先到先得，领完可能提前结束。"
+  },
+  {
+   "id": "clayde-waitlist-founding-credits",
+   "name": "Clayde waitlist创始成员credits",
+   "provider": "Clayde",
+   "category": "Waitlist抢先注册",
+   "audience": [
+    "new_user",
+    "developer"
+   ],
+   "value": "waitlist成员上线得免费build credits+创始奖励，金额未公布",
+   "description": "Clayde是一句话建全栈网站和应用的AI builder，Agent在云端规划、写代码、运行和修bug，用户负责指挥和验收，可做工具页与产品原型。活动内容：上线前waitlist开放，加入者获优先访问、上线时免费build credits和创始成员奖励；上线日期与credits金额官方未公布。",
+   "eligibility": "邮箱加入waitlist免费排队。",
+   "region": "官方未公布地区限制，以官网为准。",
+   "card_required": null,
+   "deadline": null,
+   "group": "Agent与办公",
+   "url": "https://clayde.com/",
+   "verified_at": "2026-12-30",
+   "notes": "官方clayde.com核实waitlist与创始奖励口径；金额、绑卡与上线日未公布。"
   }
  ]
 }
