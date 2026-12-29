@@ -7166,6 +7166,139 @@
    "url": "https://wavespeed.ai",
    "verified_at": "2026-12-29",
    "notes": "官方 wavespeed.ai 页面核实，2026-12-28~29 查。"
+  },
+  {
+   "id": "amd-creative-factory-100-credits",
+   "name": "AMD Creative Factory 首登100 credits",
+   "provider": "AMD",
+   "category": "新用户福利",
+   "group": "生视频",
+   "audience": [
+    "new_user"
+   ],
+   "value": "首次登录送100 credits，约16条5秒视频或100张图",
+   "description": "AMD Creative Factory（创意工场）是 AMD 官方的 AI 图片/视频生成站，视频用 MiniMax-H3 模型、图片用 Qwen-Image 等，可生成短剧镜头和素材图。活动内容：用 AMD 账号首次登录送 100 credits，官方口径约可生成 16 条 5 秒视频（5 秒约扣 6 credits）或 100 张图（默认图 1 credit/张）；生成失败全额退款、成功才扣，任务开始后取消不退；结果只保留 7 天记得及时下载。开发者积分兑换通道官方文档称未开放、实测已通（1 开发者积分换 10 credits、每天最多兑 20 分，转载实测口径），以账号页为准。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://creative.oneclickamd.ai/docs",
+   "verified_at": "2026-12-29",
+   "notes": "官方 creative.oneclickamd.ai/docs 核实首登100 credits与扣费规则，2026-12-29查；开发者积分兑换为2026-12-19实测转载口径。"
+  },
+  {
+   "id": "aws-quick-free-plus-trial",
+   "name": "AWS Quick 免费档+新号30天Plus",
+   "provider": "Amazon Web Services",
+   "category": "免费档/开源",
+   "group": "Agent与办公",
+   "audience": [
+    "new_user"
+   ],
+   "value": "Free档$0免绑卡，新账号另送30天Plus（标价$20/人/月起）",
+   "description": "AWS Quick 是亚马逊的 AI 办公工作台，能连邮箱、日历、文件和业务应用，帮写文档、做表格幻灯、跑自动化流程和调研，可当办公 Agent 用。活动内容：Free 档 $0/月、单人、1GB 索引存储，只需邮箱或 Google/Apple/Amazon/GitHub 登录，不需要 AWS 账号、不绑卡；每个新账号另送 30 天 Plus 试用（含更多 Agent 小时、可邀最多 10 位队友），试用后不绑卡自动降回 Free。注意走 aws.com/quick 个人入口，不要走 AWS 控制台企业入口（企业版试用后会按 $250/账号/月计费，转载口径）。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://docs.aws.amazon.com/quick/latest/userguide/standalone-plans.html",
+   "verified_at": "2026-12-29",
+   "notes": "官方 AWS 文档核实新账号30天Plus，2026-12-29查；免绑卡/降回Free为官方FAQ口径经2026-11-22~12-24多源转载核实。"
+  },
+  {
+   "id": "groq-free-tier",
+   "name": "Groq 免费档API",
+   "provider": "Groq",
+   "category": "免费档/开源",
+   "group": "代码与Token",
+   "audience": [
+    "developer"
+   ],
+   "value": "Free档免绑卡，主力文本模型各10次/分、100次/天、20万Token/天",
+   "description": "Groq 是超快推理的模型 API（接口），可接脚本/Agent 写代码改稿，也含 Whisper 语音转写出字幕。活动内容：Free 档 $0 免绑卡，主力文本模型（gpt-oss-120b/20b、qwen3.8-27b）各 10 次/分钟、100 次/天、8000 Token/分钟、20 万 Token/天，Whisper 转写每天 2 小时音频；超限返回报错不扣费。注意 2026-12-14 起限额已下调（此前 1000 次/天），旧教程数字过期，以控制台 Limits 页为准。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://console.groq.com",
+   "verified_at": "2026-12-29",
+   "notes": "官方限速页口径经2026-12-22/27多源转载核实，官方页未直读。（转载口径）"
+  },
+  {
+   "id": "tavily-researcher-free",
+   "name": "Tavily 每月1000免费搜索credits",
+   "provider": "Tavily",
+   "category": "免费档/开源",
+   "group": "代码与Token",
+   "audience": [
+    "developer"
+   ],
+   "value": "Researcher免费档每月1000 API credits免绑卡，约1000次基础搜索",
+   "description": "Tavily 是给 AI Agent 用的网页搜索/抓取 API，可抓热点和素材资料喂给脚本。活动内容：Researcher 免费档每月 1000 API credits、免绑卡，每月 1 日重置，基础搜索 1 credit/次、高级搜索 2 credits/次、抓取每 5 个网址 1 credit；用完停到下月重置。另有创业计划 10 万免费 credits 和学生免费（官方定价页口径，资格以申请页为准）。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.tavily.com/pricing",
+   "verified_at": "2026-12-29",
+   "notes": "官方 tavily.com/pricing 与 docs.tavily.com 核实，2026-12-29查。"
+  },
+  {
+   "id": "firecrawl-free-plan",
+   "name": "Firecrawl 免费档每月1000 credits",
+   "provider": "Firecrawl",
+   "category": "免费档/开源",
+   "group": "代码与Token",
+   "audience": [
+    "developer"
+   ],
+   "value": "Free档每月1000 credits免绑卡，约1000个网页或500次搜索",
+   "description": "Firecrawl 是网页抓取 API，把网站转成干净文本/结构化数据给 AI 读，可给 Agent 抓素材。活动内容：Free 档 $0/月免绑卡，每月 1000 credits（约 1000 个基础网页或 500 次搜索）、2 并发、不结转，用完返回 402 停到下月；旧口径 500 一次性 credits 已过期。注意免费档不要开自动充值/按量付费开关，免得超额扣费。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.firecrawl.dev/pricing",
+   "verified_at": "2026-12-29",
+   "notes": "官方定价页口径经2026-12-13/23多源转载核实，官方页未直读。（转载口径）"
+  },
+  {
+   "id": "browserbase-free-plan",
+   "name": "Browserbase 免费档每月1浏览器小时",
+   "provider": "Browserbase",
+   "category": "免费档/开源",
+   "group": "Agent与办公",
+   "audience": [
+    "developer"
+   ],
+   "value": "Free档免绑卡，每月1浏览器小时+1000次Search+1000次Fetch+$5模型额度",
+   "description": "Browserbase 是云端浏览器基础设施，给 AI Agent 提供能打开网页、点按操作的浏览器，可跑网页自动化任务。活动内容：Free 档 $0/月免绑卡，每月 1 浏览器小时、3 并发、单次会话最长 15 分钟、3 次 Agent runs、1000 次 Search 和 1000 次 Fetch 调用、$5 模型 Token 额度，数据保留 7 天；不含代理和验证码破解，额度只够试流程。邮箱注册须填手机号（转载口径）。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.browserbase.com/pricing",
+   "verified_at": "2026-12-29",
+   "notes": "官方定价页/计划文档口径经2026-12-13/21多源转载核实，官方页未直读。（转载口径）"
+  },
+  {
+   "id": "composio-free-plans",
+   "name": "Composio 免费档每月10万工具调用",
+   "provider": "Composio",
+   "category": "免费档/开源",
+   "group": "Agent与办公",
+   "audience": [
+    "developer"
+   ],
+   "value": "开发者Hobby档每月10万工具调用免绑卡，个人版每月1万次+$2一次性额度",
+   "description": "Composio 是给 AI Agent 接外部应用的工具平台，一个接口连 Gmail、Slack、GitHub 等上千应用办事。活动内容：开发者 Platform Hobby 档 $0 免绑卡，每月 10 万次工具调用（其中经 Composio 托管登录的最多 2 万次）、5 万次触发事件、3 名成员，超限暂停不扣费；个人 For You 免费版每月 1 万次调用、最多 3 人；两档都另有 $2 一次性额度付付费小工具。注意部分第三方付费工具按次另收费。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制，以官方页面为准。",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://composio.dev/pricing",
+   "verified_at": "2026-12-29",
+   "notes": "官方定价页口径经2026-12-02多源转载核实，官方页未直读。（转载口径）"
   }
  ]
 }
