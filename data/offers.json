@@ -6145,6 +6145,123 @@
    "url": "https://crucible.codepawl.com",
    "verified_at": "2026-12-29",
    "notes": "Product Hunt 2026-12-16开发者帖转载核实（2026-12-29查），官方站未直读；250 credits有效期/bonus数量未公布。"
+  },
+  {
+   "id": "google-flow-daily-50",
+   "name": "Google Flow 每日50免费积分（约5条Veo视频）",
+   "provider": "Google",
+   "category": "免费档",
+   "group": "生视频",
+   "audience": [
+    "new_user"
+   ],
+   "value": "无订阅每日50 Flow积分，Veo 3.1 Lite每条10积分约5条/天，不结转",
+   "description": "Google Flow 是谷歌的 AI 视频/图片创作台，可用 Veo 模型生带原生音效的短视频镜头、做短剧和教程素材。活动内容：有无订阅每天都发50个 Flow 积分，Veo 3.1 Lite 生成4/6/8秒720p视频每条扣10积分，等于每天约5条；积分不结转，刷新从当天第一次生成起算；北京时间约22:00-次日01:00（14:00-17:00 UTC）高峰期免费用户可能暂时不能生视频，生图不受影响。须18岁以上并在支持地区，商用条款以官方为准。",
+   "eligibility": "18岁以上Google账号登录Flow即可，免订阅。",
+   "region": "须在Google Flow支持地区并完成年龄验证，以官方名单为准",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://labs.google/fx",
+   "verified_at": "2026-12-29",
+   "notes": "官方 support.google.com/flow 积分说明核实（2026-12-29查，官方页口径：无订阅每日50积分、Veo 3.1 Lite 10积分/条）；X转载帖2026-12-26汇总一致，官方未公布截止。"
+  },
+  {
+   "id": "google-ai-student-free-year",
+   "name": "Google AI Pro/Plus 学生免费1年（12-31截止兑换）",
+   "provider": "Google",
+   "category": "学生计划",
+   "group": "Agent与办公",
+   "audience": [
+    "student"
+   ],
+   "value": "美国高校生AI Pro免费1年、140+其他市场学生AI Plus免费1年，须绑卡自动续费",
+   "description": "Google AI Pro/Plus 是谷歌付费AI订阅，含更高Gemini用量、Flow生视频额度、NotebookLM和大容量云盘，可写脚本大纲、做素材和办公。活动内容：18岁以上在校大学生经SheerID验证，美国高校生得AI Pro免费12个月（原价$19.99/月），140多个其他市场学生得AI Plus免费12个月（续费$4.99/月或本地价）；须用个人Google账号并绑支付方式，免费年结束自动续费须提前取消。兑换截止2026-12-31，临期。",
+   "eligibility": "18岁以上在校大学生，SheerID验证，个人Google账号。",
+   "region": "美国给Pro、140+其他市场给Plus，部分市场除外，以官方学生页为准",
+   "card_required": true,
+   "deadline": "2026-12-31",
+   "url": "https://one.google.com/ai-student",
+   "verified_at": "2026-12-29",
+   "notes": "官方学生页口径经多源2026-12-02/12-28核实转载（2026-12-29复查），官方页未直读；各国给Pro还是Plus以学生页显示为准。"
+  },
+  {
+   "id": "nvidia-nim-free-endpoints",
+   "name": "NVIDIA NIM 免费模型API（40次/分钟）",
+   "provider": "NVIDIA",
+   "category": "免费档",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "开发者账号免费调用Free Endpoint模型，约40次/分钟免绑卡，须手机验证",
+   "description": "NVIDIA NIM 是英伟达的模型API目录，一个key可调用DeepSeek、GLM、Nemotron等开源模型接脚本/Agent写代码改稿、看图理解。活动内容：注册免费NVIDIA开发者账号、在build.nvidia.com生成API key，标Free Endpoint的模型免费原型调用，官方口径多数模型最高40次/分钟、无按Token计费；须短信手机验证（部分国家不支持，+86成功率转载口径低），仅限开发/测试/研究，生产用途须付费许可，提示词可能被记录改进产品。",
+   "eligibility": "免费NVIDIA开发者账号+支持国家手机号短信验证。",
+   "region": "部分受制裁/不支持短信验证国家除外，以官方名单为准",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://build.nvidia.com",
+   "verified_at": "2026-12-29",
+   "notes": "官方FAQ口径经2026-11-24/11-28多源核实转载（2026-12-29复查），官方页未直读；旧1000 credits口径已取消、现为限速免费。"
+  },
+  {
+   "id": "plamo-translate-trial",
+   "name": "PLaMo 翻译API试用免费至2027-01-31（每日约200万字）",
+   "provider": "Preferred Networks",
+   "category": "限时免费",
+   "group": "其他",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "翻译试用模型0日元至2027-01-31，约8万字/分钟、200万字/天，53语言",
+   "description": "PLaMo 3 Translate 是日本Preferred Networks的翻译专用模型API，53种语言互译，可给视频做字幕翻译、批量译脚本和素材。活动内容：试用版模型plamo-3.0-translate-trial在所有套餐（含Free）0日元用到2027-01-31，限额约每分钟8万字符、每天200万字符，输入输出不用于训练；正式版按输入66日元/百万Token、输出275日元/百万Token（税込）计费。注意PLaMo API账号资格转载口径为18岁以上日本国内居住者或日本法人，注册前先确认。",
+   "eligibility": "注册PLaMo API账号使用试用模型，资格以官方注册页为准。",
+   "region": "转载口径限日本国内居住者/日本法人，以官方为准",
+   "card_required": false,
+   "deadline": "2027-01-31",
+   "url": "https://www.preferred.jp:443/ja/news/1858",
+   "verified_at": "2026-12-29",
+   "notes": "官方 preferred.jp 2026-12-08发布核实免费期与限额（2026-12-29查）；居住资格为转载口径，官方注册页为准。"
+  },
+  {
+   "id": "coderouter-tokenwatt-qwen-free",
+   "name": "CodeRouter 五款Qwen编程模型免费至2027-01-06（每日100次）",
+   "provider": "CodeRouter / TokenWatt",
+   "category": "限时免费",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "5款Qwen模型$0调用，每账号每日100次共享、262K上下文，免绑卡",
+   "description": "CodeRouter 是给编程Agent用的模型路由网关，TokenWatt是同一团队的推理服务，额度可接Claude Code/OpenCode/Hermes写脚本改代码。活动内容：5款指定Qwen模型（Qwen3.8-27B、Qwen3.6-35B-A3B及pi/OpenCode/Hermes适配版，262K上下文）在请求中写明模型名即$0，免费至2027-01-06 00:00 UTC，每账号每天合计100次、同时1个请求，免费试用账号也可；智能路由不会自动选免费模型须手动指定。注意账号有预充余额且用Direct模式时，超100次会按标价扣费不拦截，不充值最稳。",
+   "eligibility": "注册CodeRouter免费账号建API key，请求中指定免费模型名。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": "2027-01-06",
+   "url": "https://www.coderouter.io/docs/integrations#tokenwatt-open-models-free-until-january-5-2027",
+   "verified_at": "2026-12-29",
+   "notes": "官方文档口径经2026-12-16/12-18多源转载核实（2026-12-29复查，Ping4U 12-29汇总一致），官方页未直读。"
+  },
+  {
+   "id": "emailyourpa-early-access",
+   "name": "EmailYourPA 邮件个人助理 early access waitlist",
+   "provider": "EmailYourPA / Aster",
+   "category": "邀请内测",
+   "group": "Agent与办公",
+   "audience": [
+    "new_user"
+   ],
+   "value": "waitlist排队，获邀得专属助理邮箱，beta期免费口径、额度未公布",
+   "description": "EmailYourPA（Aster）是靠发邮件办事的个人AI助理：把整理笔记、改稿、做对比等任务发到你的专属助理邮箱，结果回同一邮件串，可帮跟进杂务。活动内容：early access邀请制，官网留姓名邮箱进waitlist，获邀后得专属PA邮箱地址；beta先支持写作、编辑、对比和整理你提供的信息，文件/媒体处理、提醒、监控等未普遍开放，beta不做购买、付款、改账号等操作。免费额度/定价官方未公布，勿发密码和敏感文件。",
+   "eligibility": "官网留姓名邮箱排队，获邀激活。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.emailyourpa.com/",
+   "verified_at": "2026-12-29",
+   "notes": "官方 emailyourpa.com 核实waitlist与beta范围（2026-12-29查，2026-12-29上榜转载一致）；社区邀请码名额为第三方帖口径不收录。"
   }
  ]
 }
