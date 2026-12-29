@@ -6716,6 +6716,66 @@
    "url": "https://leedu.ac.cn/article/chatgpt-adobe-plugin-250-credits-guide/",
    "verified_at": "2026-12-29",
    "notes": "转载口径2026-12-29引OpenAI Help Center Article 20001729核验，官方页未直读；地区限美国区个人Plus/Pro。"
+  },
+  {
+   "id": "azure-sql-free-tier",
+   "name": "Azure SQL Database 免费档10个库",
+   "provider": "Microsoft Azure",
+   "category": "免费档",
+   "group": "其他",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "每订阅最多10个免费库，每库每月100000 vCore秒+32GB数据+32GB备份，订阅期内长期免费",
+   "description": "Azure SQL Database 是微软云端关系数据库，可给自己做的小应用、网站、Agent 工具存数据。活动内容：每个 Azure 订阅最多建10个免费档 General Purpose 数据库，每库每月给100000 vCore秒计算（约28小时1核）、32GB数据存储和32GB备份存储，额度每月重置、不结转，订阅有效期内长期免费、无固定结束日期。只能新建库、不能把旧库转免费档，闲置15分钟自动暂停，到限默认暂停到下月防扣费（也可改成超额按量付费，勿误选）。须有 Azure 订阅，开通订阅本身可能需要绑卡验证。",
+   "eligibility": "须有 Azure 订阅（多数订阅类型可用，Azure for Students Starter 不支持）。",
+   "region": "官方未公布地区限制",
+   "card_required": null,
+   "deadline": null,
+   "url": "https://learn.microsoft.com/en-us/azure/azure-sql/database/free-tier?view=azuresql",
+   "verified_at": "2026-12-29",
+   "notes": "官方 Microsoft Learn 免费档文档核实10库/100000 vCore秒/32GB+32GB（2026-12-29查，Ping4U 2026-12-29汇总发现）。"
+  },
+  {
+   "id": "aws-device-farm-trial",
+   "name": "AWS Device Farm 1000分钟真机试用",
+   "provider": "Amazon Web Services",
+   "category": "新用户试用",
+   "group": "其他",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "一次性1000设备分钟免费试用（限时由标准250分钟提升），之后$0.17/设备分钟",
+   "description": "AWS Device Farm 是亚马逊云端真机测试服务，可在浏览器里远程操控真实 iPhone/Android 手机，也可跑自动化测试，适合测自己做的 App 在不同机型上的表现、录屏截图。活动内容：新客户一次性试用1000设备分钟免费（官方定价页标注限时由标准250分钟提升，结束日期未公布），试用不续期，用完后按$0.17/设备分钟收费，多台设备并行会同时扣分钟。须有 AWS 账号，开通 AWS 通常须绑卡和手机号验证，超额会直接扣费，试用前先设账单告警。",
+   "eligibility": "须有 AWS 账号，服务区域以官方为准。",
+   "region": "官方未公布地区限制",
+   "card_required": true,
+   "deadline": null,
+   "url": "https://aws.amazon.com/device-farm/pricing/",
+   "verified_at": "2026-12-29",
+   "notes": "官方 AWS Device Farm 定价页核实首1000分钟免费、限时由250提升、之后$0.17/分钟（2026-12-29查，Ping4U 2026-12-29汇总发现）。"
+  },
+  {
+   "id": "google-gemini-api-free-tier",
+   "name": "Google Gemini API 免费档（含Decision每日1万次）",
+   "provider": "Google",
+   "category": "免费档",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "多款Gemini模型免费档，Decision 1/2每日10000次，免绑卡",
+   "description": "Google Gemini API 是谷歌大模型接口（API），可接脚本/Agent 写文案脚本、改稿、做分类判断。活动内容：个人 Google 账号在 AI Studio 建 API key 免绑卡，多款模型有免费档，包括 Gemini 4 Hydrogen、Gemini Helium、Gemini 3.8 Flash 等文本模型（具体每分钟/每天限额在 AI Studio 项目页显示，按项目计、不按 key 计）；其中 Gemini Decision 1/2 是专门做是/否、多选、评分判断的模型，免费档官方公布限额为200次/分钟、50000 Token/分钟、10000次/天，适合给 Agent 做路由和批量审核。免费档内容会被用于改进谷歌产品，勿发敏感内容；每日额度太平洋时间午夜重置。",
+   "eligibility": "个人 Google 账号，地区可用性以官方为准。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://aistudio.google.com/",
+   "verified_at": "2026-12-29",
+   "notes": "官方定价/限速口径经2026-12-23/24多源核实转载：Decision 200 RPM/50000 TPM/10000 RPD，Hydrogen/Helium/3.8 Flash在免费档（2026-12-29查，Ping4U汇总发现）；官方页未直读，以AI Studio项目页为准。"
   }
  ]
 }
