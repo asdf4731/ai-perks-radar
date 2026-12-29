@@ -7910,6 +7910,85 @@
    "url": "https://yuanbao.tencent.com",
    "verified_at": "2026-12-30",
    "notes": "转载口径2026-12-27/28：资格推送与上架经多源报道，官方额度与收费未公布。（转载口径，官方未确认）"
+  },
+  {
+   "id": "tencent-adp-free",
+   "name": "腾讯云ADP体验版每月15000 PU",
+   "provider": "腾讯云",
+   "category": "免费额度",
+   "audience": [
+    "new_user",
+    "developer"
+   ],
+   "value": "体验版0元，每月15000 PU，1人10应用64MB知识库",
+   "description": "腾讯云智能体开发平台ADP是搭AI Agent/知识库问答/工作流的平台，可给工作室做客服问答、素材知识库和自动化流程。活动内容：实名后免费领取体验版，每月15000 PU（算力点，调模型和跑应用扣点）、1人使用、10个应用、64MB知识库，含基础工作流与通用模型；PU按月重置不累计。国际站口径为每月10000 credits、首次开通30天，以所在站控制台为准。",
+   "eligibility": "腾讯云账号实名后在产品页领取体验版。",
+   "region": "国内站/国际站口径不同，以控制台为准。",
+   "card_required": false,
+   "deadline": null,
+   "group": "Agent与办公",
+   "url": "https://adp.tencent.com/",
+   "verified_at": "2026-12-30",
+   "notes": "腾讯云开发者社区官方文章与国际站定价页核实体验版额度；国内站领取时长以控制台为准。"
+  },
+  {
+   "id": "zed-pro-trial",
+   "name": "Zed Pro免费试用14天送$5",
+   "provider": "Zed",
+   "category": "免费试用",
+   "audience": [
+    "new_user",
+    "developer"
+   ],
+   "value": "14天Pro试用含$5 GPT-6 Luna用量，免绑卡",
+   "description": "Zed是开源代码编辑器，内置AI编程Agent可写脚本改代码。活动内容：Pro档14天免费试用，含$5的GPT-6 Luna模型用量和无限编辑预测，免绑卡；14天到或$5用完先到为准，试用结束自动降回免费Personal档不用取消；$5与Zed的Delta应用共享，试用期托管模型只有GPT-6 Luna。",
+   "eligibility": "注册Zed账号后在账号页开启试用。",
+   "region": "官方未公布地区限制。",
+   "card_required": false,
+   "deadline": null,
+   "group": "代码与Token",
+   "url": "https://zed.dev/pricing",
+   "verified_at": "2026-12-30",
+   "notes": "官方定价页核实：14天、$5、免绑卡、自动降回免费档。"
+  },
+  {
+   "id": "aiwritebook-free-100",
+   "name": "AIWriteBook新账号送100 credits",
+   "provider": "AIWriteBook",
+   "category": "新用户额度",
+   "audience": [
+    "new_user"
+   ],
+   "value": "Free档$0免绑卡，新账号100 credits+首章免费",
+   "description": "AIWriteBook是AI长篇写作工作台，先建人物和章节大纲再逐章写正文，可给短剧/故事系列试大纲和开篇。活动内容：Free版永久$0免绑卡，新账号送100 credits，整本书大纲规划和第一章免费；大纲3 credits/章、正文按模型15-30 credits/章，100 credits约够20章大纲再加两三章正文，写完整本和导出成书文件须付费档。",
+   "eligibility": "邮箱注册免费账号。",
+   "region": "官方未公布地区限制。",
+   "card_required": false,
+   "deadline": null,
+   "group": "其他",
+   "url": "https://aiwritebook.com/en/pricing/",
+   "verified_at": "2026-12-30",
+   "notes": "官方定价页口径经2026-12-28核实转载：100 credits、首章免费、免绑卡。"
+  },
+  {
+   "id": "tencent-cloud-studio-hours",
+   "name": "腾讯云Cloud Studio首绑20机时+每日2机时",
+   "provider": "腾讯云",
+   "category": "免费算力",
+   "audience": [
+    "new_user",
+    "developer"
+   ],
+   "value": "首绑腾讯云送20机时，每日签到2机时（7天有效）",
+   "description": "Cloud Studio是腾讯云浏览器云端开发环境，机时可开CPU/GPU工作空间跑模型实验、批处理和脚本。活动内容：首次绑定腾讯云账号送20机时资源包，每日签到再领2机时、领取后7天有效；T4 GPU扣1.2机时/小时，20机时约16.7小时T4。注意机时用完不会自动停机，会转按量扣腾讯云余额，须手动停应用/关标签页并设费用告警；启动GPU须单独实名。",
+   "eligibility": "绑定腾讯云账号，GPU空间须实名。",
+   "region": "中国大陆腾讯云账号口径。",
+   "card_required": false,
+   "deadline": null,
+   "group": "代码与Token",
+   "url": "https://cloudstudio.net",
+   "verified_at": "2026-12-30",
+   "notes": "官方文档口径经2026-12-08/11实测转载核实：首绑20机时、每日2机时7天有效、用完转按量扣费。"
   }
  ]
 }
