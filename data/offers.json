@@ -6050,6 +6050,101 @@
    "url": "https://www.cerebras.ai/pricing",
    "verified_at": "2026-12-29",
    "notes": "官方 cerebras.ai/pricing 页脚注核实（2026-12-28聚合站复核一致）。"
+  },
+  {
+   "id": "ideogram-creator-program",
+   "name": "Ideogram Creator Program 免费账号+20%佣金",
+   "provider": "Ideogram",
+   "category": "创作者计划",
+   "group": "生图",
+   "audience": [
+    "new_user"
+   ],
+   "value": "获批账号免费使用生图，推荐订阅赚20%佣金（每客户上限$1000），被推荐者另得100 bonus credits",
+   "description": "Ideogram 是擅长把文字准确写进图片的 AI 生图工具，可做封面、海报、贴纸和教程配图。活动内容：Creator Program 面向在 YouTube/TikTok/Instagram/X/博客/社群发布设计、按需印刷或 AI 工具内容的创作者，先建免费账号再填表申请，滚动审核；获批后 Ideogram 账号免费使用，并得专属推荐链接，有人经链接订阅，前6个月每笔付款返20%佣金（每位客户上限$1000，人数不限，31天后经 PayPal/Venmo 发放），被推荐者订阅另得100 bonus priority credits。注意普通新账号本身没有免费 credits。",
+   "eligibility": "发布设计/AI工具内容的创作者建免费账号后填表申请，滚动审核。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://ideogram.ai/features/creators-club/",
+   "verified_at": "2026-12-29",
+   "notes": "官方 ideogram.ai/features/creators-club 核实（2026-12-29查）；免费账号档位/时长官方未细说，佣金经PayPal/Venmo发放。"
+  },
+  {
+   "id": "fal-agent-creator-credits",
+   "name": "fal Agent 创作者免费credits（$1000+）",
+   "provider": "fal",
+   "category": "创作者计划",
+   "group": "生视频",
+   "audience": [
+    "new_user"
+   ],
+   "value": "获批$1000+ fal credits，用fal Agent生图/生视频/3D",
+   "description": "fal Agent 是对话式 AI 创作助手，一句话它自己挑模型生图、生视频、做3D并保持角色风格一致，可做短剧镜头和广告素材。活动内容：fal 向选定的影视人、创作者、工作室和代理机构发免费 credits 用 fal Agent 创作，申请页口径获批$1000+ credits（文档口径最高$1000），滚动审核、择优发放、不保证获批；与已收录 fal 创业计划、Sandbox 每日免费生成是不同入口。credits 有效期官方口径不一（免费/促销额1周到1年），到账后先看控制台到期日。",
+   "eligibility": "影视/创作者/工作室/代理机构填表说明在做什么项目，滚动审核。",
+   "region": "官方未公布地区限制",
+   "card_required": null,
+   "deadline": null,
+   "url": "https://fal.ai/agent-access/claim",
+   "verified_at": "2026-12-29",
+   "notes": "官方 fal.ai/agent-access/claim 申请页+官方文档 access-and-pricing 核实（2026-12-29查）；金额两处口径$1000+与最高$1000并存。"
+  },
+  {
+   "id": "aliyun-ai-gateway-trial",
+   "name": "阿里云 AI Gateway 新用户试用（400+200元）",
+   "provider": "阿里云",
+   "category": "新用户福利",
+   "group": "代码与Token",
+   "audience": [
+    "new_user"
+   ],
+   "value": "新用户400元无服务器实例试用金+200元AI Credits（抵内置模型Token/智能路由）",
+   "description": "阿里云 AI Gateway 是给 AI 应用用的模型网关，统一接入多家模型并做智能路由（自动挑合适模型省钱）。活动内容：阿里云免费试用中心两张卡分别领取——AI Gateway 卡给400元无服务器实例试用金（抵实例、公网流量和数据处理费，用完转正常计费），AI Gateway Credits 卡给200元试用金抵智能路由决策、路由模型 Token 和内置模型 Token；限产品新用户且须实名，两卡有效期卡面未写明，领取前读条款。第三方模型费用另算，别把400元当模型额度。",
+   "eligibility": "阿里云实名账号、AI Gateway 产品新用户，试用中心两张卡分别领。",
+   "region": "阿里云中国站，须大陆手机号+实名（转载口径）",
+   "card_required": null,
+   "deadline": null,
+   "url": "https://free.aliyun.com",
+   "verified_at": "2026-12-29",
+   "notes": "聚合站2026-12-22核官方试用中心卡面转载（2026-12-29复查），官方卡面未直读；有效期未公布。"
+  },
+  {
+   "id": "compi-private-beta",
+   "name": "Compi 私有Beta免费（邀请码）",
+   "provider": "Quetzal Tech",
+   "category": "邀请内测",
+   "group": "Agent与办公",
+   "audience": [
+    "new_user"
+   ],
+   "value": "Beta期免费（原€15/月订阅免除）+€5语音额度，模型自备OpenRouter key",
+   "description": "Compi 是用 iPhone 说话指挥自己电脑干活的个人 Agent，在你的 Mac/Windows/Linux 上用你已登录的浏览器和应用办事，风险操作先征求同意，可帮处理杂务和跟进事项。活动内容：私有 Beta 邀请制，在 X 向开发者 @sergiverdugo_ 索取邀请码，beta 页填码+邮箱得个人下载链接（桌面端+iPhone TestFlight）；Beta 期 Compi 本身免费（iPhone 端原€15/月订阅免除、Apple 不收费），另含€5预付语音额度，模型走自备 OpenRouter key（约$5-25/月自付）。无 iPhone 也可只在电脑上打字用。",
+   "eligibility": "X索取邀请码或候补批准，iPhone端须TestFlight，桌面端Mac/Win/Linux。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://compi.quetzaltech.es/beta",
+   "verified_at": "2026-12-29",
+   "notes": "官方 compi.quetzaltech.es/beta 核实（2026-12-29查，2026-12-26上榜转载一致）；成员是否发邀请码未确认。"
+  },
+  {
+   "id": "crucible-studio-early-access",
+   "name": "Crucible Studio 抢先体验250试用credits",
+   "provider": "CodePawl",
+   "category": "邀请内测",
+   "group": "其他",
+   "audience": [
+    "new_user"
+   ],
+   "value": "本地桌面版免费+250试用credits，获批账号得邀请链接带好友（双方bonus credits）",
+   "description": "Crucible Studio 是桌面3D编辑器，你和 AI Agent 在同一个3D场景里一起编辑，可做短剧/游戏3D场景道具素材，支持 Windows/macOS/Linux。活动内容：本地桌面应用、本地导出和自带 MCP 接入免费；抢先体验另含250 trial credits 试用内置 Agent（免自备 API key），获批账号得邀请链接，可直接带好友进来并得 bonus credits（数量未公布）。引擎和 MCP 服务器开源。",
+   "eligibility": "官网申请抢先体验获批，或经获批用户邀请链接进入。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://crucible.codepawl.com",
+   "verified_at": "2026-12-29",
+   "notes": "Product Hunt 2026-12-16开发者帖转载核实（2026-12-29查），官方站未直读；250 credits有效期/bonus数量未公布。"
   }
  ]
 }
