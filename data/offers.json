@@ -6262,6 +6262,125 @@
    "url": "https://www.emailyourpa.com/",
    "verified_at": "2026-12-29",
    "notes": "官方 emailyourpa.com 核实waitlist与beta范围（2026-12-29查，2026-12-29上榜转载一致）；社区邀请码名额为第三方帖口径不收录。"
+  },
+  {
+   "id": "moark-daily-100-calls",
+   "name": "Moark 模力方舟每日100次免费模型调用",
+   "provider": "Gitee / OSChina",
+   "category": "免费档",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "每账号每日100次免费模型调用（精选模型，免费体验令牌），免绑卡",
+   "description": "Moark（模力方舟，原 Gitee AI）是开源模型 API 平台，一个 OpenAI 兼容接口可调用 DeepSeek、GLM、Qwen 等精选模型接脚本/Agent 写代码改稿。活动内容：Gitee 账号登录后，每账号每天有100次免费模型调用，用系统默认的「免费体验访问令牌」消耗（自建普通令牌走付费余额、调不到免费额）；按次数计不按 Token，长对话消耗快，超限返回400须购资源包。第三方口径须手机号验证，截止未公布。",
+   "eligibility": "Gitee 账号登录，使用免费体验访问令牌。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://moark.ai/docs/getting-started",
+   "verified_at": "2026-12-29",
+   "notes": "官方 moark.ai 文档核实每日100次免费调用与 Gitee 登录（2026-12-29查）；手机号验证为转载口径（2026-12-28/29汇总），官方文档未直读该项。"
+  },
+  {
+   "id": "aion-labs-free-20k",
+   "name": "Aion Labs Free档每日20000 Token（须验卡）",
+   "provider": "Aion Labs",
+   "category": "免费档",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "每日20000 Token免费（15次/分钟），新账号须 Stripe 验卡不扣费、一卡一号",
+   "description": "Aion Labs 是偏角色扮演/长篇故事写作的模型 API，OpenAI 兼容接口可接脚本写短剧对白、故事大纲。活动内容：Free 档每天20000 Token（API 与网页聊天共享），限15次/分钟、20000 Token/分钟；2026-12-23起新免费账号须在 Billing 用 Stripe 验证支付卡才激活（不扣费、一张卡只能激活一个免费账号，未验证调用报403），额度很小只够试用；任意充值后升 Tier 1 取消每日上限。注意模型偏去拒绝/角色扮演向，输出合规自担，勿发敏感内容。",
+   "eligibility": "注册账号并完成 Stripe 卡验证（一卡一号）。",
+   "region": "官方未公布地区限制",
+   "card_required": true,
+   "deadline": null,
+   "url": "https://aionlabs.ai",
+   "verified_at": "2026-12-29",
+   "notes": "官方定价/限速页口径经2026-12-22/12-26/12-29多源转载核实（2026-12-29复查），官方页未直读；旧免绑卡口径已过期。"
+  },
+  {
+   "id": "matrix-ai-christmas-80",
+   "name": "Matrix AI 圣诞福利最高80元使用额度",
+   "provider": "Matrix AI",
+   "category": "拉新活动",
+   "group": "代码与Token",
+   "audience": [
+    "new_user"
+   ],
+   "value": "注册回帖20元+进QQ群10元+邀请好友最高50元，合计最高80元模型调用额度，免充值",
+   "description": "Matrix AI 是自研 AI 模型中转站，一个控制台调用多家模型 API 接脚本/Agent。活动内容：圣诞三重福利，注册登录后在活动帖回复数字用户ID得20元使用额度，加入官方QQ群发用户ID再得10元，邀请新用户最高再得50元，合计最高80元；额度只能抵扣平台模型调用费、不能提现，每项每账号限领一次，不用充值不用买套餐。只提供数字用户ID即可，切勿发邮箱、密码、验证码或 API Key；中转站稳定性与模型真实性自担，勿发敏感内容，活动截止帖内未公布。",
+   "eligibility": "注册账号后按活动帖回复数字用户ID；进群/邀请为可选项。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://matrix-ai.cc",
+   "verified_at": "2026-12-29",
+   "notes": "开发者 V2EX 活动帖2026-12-24发布、2026-12-28仍在发放回复核实（2026-12-29查）；官方站未直读活动页，截止未公布。"
+  },
+  {
+   "id": "atomgit-notebook-1000-core-hours",
+   "name": "AtomGit Notebook/Space 每月1000核时免费算力",
+   "provider": "AtomGit",
+   "category": "免费档",
+   "group": "其他",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "每月1000核时免费算力（Notebook+Space共享），单次最长2小时，免绑卡",
+   "description": "AtomGit 是代码托管+AI 社区平台，Notebook 是浏览器里的云端编程环境，可跑模型实验、批处理脚本、验证国产昇腾 NPU。活动内容：「Notebook Space 1000」每月给1000核时免费算力（核时=CPU核数×运行小时，选4核约折250小时、选32核约31小时），Notebook 与 Space 共享，支持 GPU/NPU 加速（昇腾910B为第三方实测口径，官方公告未点名型号）；单次会话最长2小时、关闭后临时文件系统清空，代码须及时推回仓库；注册须大陆手机号+邮箱，免绑卡。",
+   "eligibility": "注册 AtomGit 账号（大陆手机号+邮箱）。",
+   "region": "注册手机号暂不支持境外号码（转载口径），以官方注册页为准",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://atomgit.com",
+   "verified_at": "2026-12-29",
+   "notes": "开放原子基金会2026-10-22公告口径经2026-11-18/12-29多源转载核实，官方计量文档核实核时算法；910B型号与2小时上限为实测转载口径。"
+  },
+  {
+   "id": "caiyun-lingocloud-1m-chars",
+   "name": "彩云小译 API 新用户100万免费翻译字符",
+   "provider": "彩云科技",
+   "category": "新用户额度",
+   "group": "其他",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "新用户100万免费翻译字符，1个月有效，超额按量计费",
+   "description": "彩云小译（LingoCloud）是翻译 API，可把文本、网页、PDF/Word、音视频译成指定语言，给视频做字幕翻译、批量译脚本素材。活动内容：注册彩云开放平台并申请翻译 Token，新用户得100万免费翻译字符（按原文字符计，含空格标点），有效期1个月；超额后按量计费（官方不同页面口径39元/百万字与20元/百万字冲突，以控制台计费页为准），不想扣费就别开通付费/留意用量。",
+   "eligibility": "注册彩云开放平台账号并申请翻译 Token，开发者认证以控制台为准。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://open.caiyunapp.com/LingoCloud/en",
+   "verified_at": "2026-12-29",
+   "notes": "官方 open.caiyunapp.com 文档核实翻译能力（2026-12-29查）；100万字符/1个月为官方文档口径经2026-12-29汇总转载，超额单价官方口径冲突。"
+  },
+  {
+   "id": "textin-xparse-daily-1000-pages",
+   "name": "TextIn xParse 每日1000页免费文档解析",
+   "provider": "合合信息 TextIn",
+   "category": "免费档",
+   "group": "Agent与办公",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "MCP/CLI模式每日1000页免费解析（PDF/图片），输出Markdown/JSON",
+   "description": "TextIn xParse 是面向大模型与 Agent 的文档解析工具，把 PDF、Word、Excel、PPT、图片等复杂文档转成带表格结构和页码出处的 Markdown/JSON，可给脚本/Agent 整理素材、做知识库。活动内容：通过 Skill/MCP/CLI 调用时提供每日1000页免费解析额度，免费档主要覆盖 PDF 和图片（单文件大小等限制以官方为准），Word/Excel 等更多格式走付费接口；已接入 WorkBuddy、千问办公等 Agent 生态。上传前注意文档隐私，截止未公布。",
+   "eligibility": "通过 Skill/MCP/CLI 或已接入的 Agent 平台调用，账号要求以官方为准。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.textin.com",
+   "verified_at": "2026-12-29",
+   "notes": "2026-12-25媒体报道引官方口径核实每日1000页（MCP/CLI模式），2026-12-29汇总转载一致；官方产品页未直读免费细则，格式范围为转载口径。"
   }
  ]
 }
