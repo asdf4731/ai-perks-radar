@@ -8084,6 +8084,102 @@
       "url": "https://reelsdk.com/pricing",
       "verified_at": "2026-12-30",
       "notes": "官方reelsdk.com/pricing核实：$0.50免费credit、免账号每天2条、免绑卡。"
+    },
+    {
+      "id": "kiro-students",
+      "name": "Kiro Students学生免费1年每月1000 credits",
+      "provider": "Kiro",
+      "category": "学生计划",
+      "audience": [
+        "student"
+      ],
+      "value": "名单内大学在校生免费1年，每月1000 credits免绑卡",
+      "description": "Kiro是AWS的AI编程IDE，可写脚本、改代码、做自动化。活动内容：名单内大学在校生经SheerID验证后免费使用1年，每月1000 credits，含付费模型与Kiro Web，免绑卡，额度不结转，升级付费即失去学生档。学校名单持续扩充。",
+      "eligibility": "18岁以上、名单内大学在校生，SheerID验证（学校邮箱）。",
+      "region": "仅名单内大学所在国家/地区；名单无大陆/港澳台高校（2026-12-18口径）。",
+      "card_required": false,
+      "deadline": null,
+      "group": "代码与Token",
+      "url": "https://kiro.dev/students/",
+      "verified_at": "2026-12-30",
+      "notes": "官方kiro.dev/students核实：每月1000 credits免费1年、免绑卡、不结转。"
+    },
+    {
+      "id": "kingsoft-starflow-free-tokens",
+      "name": "金山云星流每模型100万Token",
+      "provider": "金山云",
+      "category": "新用户额度",
+      "audience": [
+        "new_user",
+        "developer"
+      ],
+      "value": "首次开通后每文本/视觉理解模型100万Token",
+      "description": "金山云星流是国内大模型API平台，可接脚本和Agent写稿、看图。活动内容：首次开通模型API服务后自动发放免费额度，每个文本模型及视觉理解模型各100万Token；视频生成、图片生成模型不提供免费额度。",
+      "eligibility": "实名用户首次开通模型API服务。",
+      "region": "中国大陆实名用户口径。",
+      "card_required": false,
+      "deadline": null,
+      "group": "代码与Token",
+      "url": "https://www.ksyun.com/",
+      "verified_at": "2026-12-30",
+      "notes": "聚合站2026-12-21/22核厂商页转载，官方页未直读；开通不收费、额度外后付费扣费，到期以控制台为准。"
+    },
+    {
+      "id": "volcengine-ark-collaboration-reward",
+      "name": "火山方舟协作奖励计划每日最高500万Token/模型",
+      "provider": "火山引擎",
+      "category": "数据协作奖励",
+      "audience": [
+        "developer"
+      ],
+      "value": "授权后冷启动包+每模型每日最高500万Token等额资源包",
+      "description": "火山方舟是字节的大模型API平台（豆包等），可接脚本和Agent。活动内容：授权推理数据后，首次授权某模型得冷启动免费资源包；之后每模型每日最高采集500万Token推理数据，次日等额发放30天有效的免费资源包。个人与企业实名档位不同。",
+      "eligibility": "火山方舟实名用户，在活动页授权模型推理端点；勿授权敏感/业务数据。",
+      "region": "中国大陆口径。",
+      "card_required": false,
+      "deadline": null,
+      "group": "代码与Token",
+      "url": "https://www.volcengine.com/product/ark",
+      "verified_at": "2026-12-30",
+      "notes": "官方文档口径经2026-12-17转载核实；一聚合站称2026-12-10已下线，口径冲突，以控制台活动页为准。个人上限与冷启动金额登录后可见。"
+    },
+    {
+      "id": "logits-startup-program",
+      "name": "Logits创业计划最高$100000推理credits",
+      "provider": "Logits",
+      "category": "创业计划",
+      "audience": [
+        "developer"
+      ],
+      "value": "Build最高$5000至Partner最高$100000推理credits",
+      "description": "Logits是开源模型推理API平台，可接脚本和Agent调用模型。活动内容：按融资阶段分档，Build最高$5000（$1000免费+最高$4000消费匹配），Launch最高$25000，Scale最高$50000，邀请制Partner最高$100000；匹配部分为消费1美元返1美元。额度到账后6个月过期。",
+      "eligibility": "做AI产品的公司，新Logits账号，一公司一份，每季名额有限，审核制。",
+      "region": "官方未公布地区限制。",
+      "card_required": true,
+      "deadline": null,
+      "group": "代码与Token",
+      "url": "https://logits.com/startups",
+      "verified_at": "2026-12-30",
+      "notes": "官方logits.com/startups口径经2026-12-24/29转载核实，官方页未直读；须绑卡兑换，额度外按标准价收费。"
+    },
+    {
+      "id": "stepfun-stepup-hackathon",
+      "name": "StepFun StepUp黑客松入选$50 credits",
+      "provider": "StepFun",
+      "category": "黑客松",
+      "audience": [
+        "developer"
+      ],
+      "value": "入选每人$50 Step 5 API credits，前三名$1000/$600/$400",
+      "description": "StepUp是阶跃星辰的全球线上黑客松，用Step Code和Step 5做Agent、游戏互动或Step Code插件项目。活动内容：2026-12-29至2027-01-08共10天，最多收100名参与者，每位入选者得$50 Step 5 API credits，前三名团队分别得$1000、$600、$400 credits。",
+      "eligibility": "开发者报名审核，最多100人。",
+      "region": "全球线上口径。",
+      "card_required": false,
+      "deadline": "2027-01-01",
+      "group": "代码与Token",
+      "url": "https://www.stepfun.com/",
+      "verified_at": "2026-12-30",
+      "notes": "转载2026-12-29报道，官方报名页未直读；报名至2027-01-01 07:00 PT。"
     }
   ]
 }
