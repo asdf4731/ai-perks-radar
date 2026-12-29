@@ -6499,6 +6499,124 @@
    "url": "https://www.rime.ai/pricing",
    "verified_at": "2026-12-29",
    "notes": "官方 rime.ai/pricing 核实 Free $0、每月$50用量、免卡（2026-12-29查）；商用/训练条款为第三方2026-12-22/28核查口径，官方价目页未明示。"
+  },
+  {
+   "id": "az8-creator-program",
+   "name": "AZ8 Creator Program 创作者计划",
+   "provider": "AZ8",
+   "category": "创作者计划",
+   "group": "生视频",
+   "audience": [
+    "new_user",
+    "developer"
+   ],
+   "value": "获批每月1个月Ultra会员，Pro档另加30000 credits",
+   "description": "AZ8 是 AI 视频生成平台，可生成短视频/短剧素材。活动内容：Creator Program 申请获批后首月给创作者权益，Creator 档为1个月 AZ8 Ultra 会员，Creator Pro 档为1个月 Ultra 加30000 credits；每月须完成任务并过内容审核才能续下月，Creator 每月3条约30秒原创视频，Pro 每月1条90秒以上高质量视频。申请须提交3条公开作品并验证 X/YouTube/TikTok/Instagram 至少一个公开账号。页面标注为 preview，正式上线日期与月度提交截止仍在敲定，以正式规则为准。",
+   "eligibility": "有公开 AI 视频作品并能验证 X/YouTube/TikTok/Instagram 账号；提交申请不保证入选，按作品集与创作能力分档。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": "2026-12-31T00:00:00+08:00",
+   "url": "https://az8.art/event/creator-program",
+   "verified_at": "2026-12-29",
+   "notes": "官方 az8.art/event/creator-program 核实（2026-12-29查）；页面自称 preview、细节待定，活动期显示至2026-12-31 00:00 CST。"
+  },
+  {
+   "id": "pirouter-gpt62-sol-free",
+   "name": "pirouter.ai GPT-6.2 Sol 限时免费",
+   "provider": "pirouter.ai",
+   "category": "限时免费模型",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "2026-12-29至31日$0余额免费调用GPT-6.2 Sol",
+   "description": "pirouter.ai 是多模型 API 网关（一个接口接多个大模型），可接脚本/Agent 写代码、改稿、做自动化。活动内容：2026年12月29至31日开放 GPT-6.2 Sol 免费调用，登录后账户余额0美元也能用，无需先充值；GPT-6.3 Astra 免费仅限累计付费 API 用量满50美元的 Tier 2+ 工作区。调用次数、限速、并发与是否绑卡官方未公布，按随时可能收紧规划，不要写进生产环境。",
+   "eligibility": "注册并登录后在窗口内调用指定免费模型；Astra 免费须 Tier 2+。",
+   "region": "官方未公布地区限制",
+   "card_required": null,
+   "deadline": "2026-12-31T23:59:59+08:00",
+   "url": "https://pirouter.ai/blog/newyear-free-3-days-gpt-6-2-sol-and-gpt-6-3-astra",
+   "verified_at": "2026-12-29",
+   "notes": "官方博客2026-12-28发布，经2026-12-29核实转载；来源等级：转载核实官方博客，官方页未直读，次数/限速官方未公布。"
+  },
+  {
+   "id": "agency-5d-waitlist",
+   "name": "Agency (5D Technologies) 候补/邀请",
+   "provider": "5D Technologies",
+   "category": "Agent候补",
+   "group": "Agent与办公",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "waitlist排队，发布公开Agent可赚邀请链接",
+   "description": "Agency 是 5D Technologies 的开放协议 AI Agent 客户端，可与 Agent 对话、发布并托管自己的 Agent 跑长时/定时任务，模型与服务可混搭不同供应商。活动内容：消费者访问目前 waitlist 排队、只有少量邀请可绕过；开发者发布一个公开 Agent 可以赚到邀请链接。免费额度与定价未公布。",
+   "eligibility": "消费者进 waitlist；开发者发布公开 Agent 可赚邀请。",
+   "region": "官方未公布地区限制",
+   "card_required": null,
+   "deadline": null,
+   "url": "https://github.com/5d-tech",
+   "verified_at": "2026-12-29",
+   "notes": "skipwaitlist 2026-12-29上榜口径+官方 GitHub 5d-tech 核实产品与协议存在；来源等级：转载，官方候补页未直读，免费额度官方未确认。"
+  },
+  {
+   "id": "livekit-startup-program",
+   "name": "LiveKit Startup Program $23K额度",
+   "provider": "LiveKit",
+   "category": "创业计划",
+   "group": "配音与语音",
+   "audience": [
+    "developer"
+   ],
+   "value": "1年Scale档+$10000 Cloud+$7000推理credits，共约$23000",
+   "description": "LiveKit 是实时语音/视频 Agent 平台，可做语音助理、口播交互、电话 Agent。活动内容：创业计划获批给1年 Scale 档（免500美元/月、约6000美元）加10000美元 LiveKit Cloud credits 加7000美元伙伴推理 credits（AssemblyAI/Deepgram/Fish Audio 等7家各1000美元），发放后12个月过期。须语音/视频/物理 AI 为产品核心、50人以内、融资500万美元以内且 A 轮前、有公开网站与创始团队、已上线或6个月内上线；获批后邮件发优惠码，开 Scale 时兑换且须绑卡，免费年后恢复500美元/月须及时降档。",
+   "eligibility": "早期初创，语音/视频为核心，50人内、融资$5M内、A轮前，滚动审核。",
+   "region": "官方未公布地区限制",
+   "card_required": true,
+   "deadline": null,
+   "url": "https://livekit.com/startups",
+   "verified_at": "2026-12-29",
+   "notes": "官方 livekit.com/startups 核实（2026-12-29查）；兑换须绑卡。"
+  },
+  {
+   "id": "gladia-free-50eur",
+   "name": "Gladia 新账号€50转写额度",
+   "provider": "Gladia",
+   "category": "注册赠额",
+   "group": "配音与语音",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "新账号€50免费credits，1年有效，约294小时离线转写",
+   "description": "Gladia 是语音转文字 API，可给口播/教程/会议录音做转写出字幕，支持多语言、说话人分离。活动内容：新账号送50欧元免费 credits、免绑卡、1年有效，按 Solaria-3 离线转写约0.17欧元/小时折算约294小时，实时转写约142小时；用完后转预付钱包按量充值继续用，无月费订阅。注意自助账号默认可能用于模型训练，可在资料里免费关闭。",
+   "eligibility": "注册新账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.gladia.io/pricing",
+   "verified_at": "2026-12-29",
+   "notes": "官方 gladia.io/pricing 核实（2026-12-29查）：新账号€50、1年有效。"
+  },
+  {
+   "id": "mux-for-startups-500",
+   "name": "Mux for Startups $500视频额度",
+   "provider": "Mux",
+   "category": "创业计划",
+   "group": "其他",
+   "audience": [
+    "developer"
+   ],
+   "value": "初创申请获批$500 credits，激活后1年内用完",
+   "description": "Mux 是视频托管/播放基础设施，可给网站或应用加视频上传、转码、播放与字幕摘要。活动内容：初创申请获批给500美元 Mux credits，投资方背景符合条件可能更多；须为初创、不是现有 Mux 客户、首次领取 Mux 额度，credits 激活后1年内用完。免绑卡即可开始用 Mux，建议先申请再成为付费客户。",
+   "eligibility": "初创公司，非现有客户、首次领额度，填表申请审核。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.mux.com/startups",
+   "verified_at": "2026-12-29",
+   "notes": "官方 mux.com/startups 核实（2026-12-29查）。"
   }
  ]
 }
