@@ -6381,6 +6381,124 @@
    "url": "https://www.textin.com",
    "verified_at": "2026-12-29",
    "notes": "2026-12-25媒体报道引官方口径核实每日1000页（MCP/CLI模式），2026-12-29汇总转载一致；官方产品页未直读免费细则，格式范围为转载口径。"
+  },
+  {
+   "id": "pixverse-basic-daily-30",
+   "name": "PixVerse Basic 注册60+每日30 credits",
+   "provider": "PixVerse",
+   "category": "免费档",
+   "group": "生视频",
+   "audience": [
+    "new_user"
+   ],
+   "value": "注册60 credits+每日30 credits，540p带水印，免绑卡",
+   "description": "PixVerse 是 AI 视频生成工具，文字或照片可生成短视频镜头，也能调用 Seedance、Kling 等第三方模型，适合试做短剧/社媒短片素材。活动内容：免费 Basic 档注册送60 credits，之后每天首次登录（00:00 UTC后）再发30 credits、当天不用就过期不累积；免费输出最高540p、带水印、非商用，约每天1条360p/540p短视频量级（扣分以站内为准）。去水印和商用要付费档。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://app.pixverse.ai/subscribe",
+   "verified_at": "2026-12-29",
+   "notes": "官方订阅页口径经2026-12-08/12-20多源核实转载（2026-12-29复查），官方页未直读；每日credits当天过期、540p水印非商用。"
+  },
+  {
+   "id": "ltx-studio-free-800",
+   "name": "LTX Studio Free 一次性800 credits",
+   "provider": "Lightricks LTX",
+   "category": "免费档",
+   "group": "生视频",
+   "audience": [
+    "new_user"
+   ],
+   "value": "注册一次性800 credits免绑卡不刷新，个人用途带水印",
+   "description": "LTX Studio 是 AI 视频制作工作台，写脚本/分镜后用 LTX-2.5 等自家模型生成镜头并在时间线拼片，适合短剧前期试镜头。活动内容：Free 档0美元免绑卡，注册一次性给800 credits（不每月刷新、不用完不结转升级口径以官网为准），含视频/图片生成、音频生视频和高级运镜；仅个人用途、带水印，不能商用/营销，桌面浏览器使用。部分地区可能不发免费credits，以注册后余额为准。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://ltx.io/studio/pricing",
+   "verified_at": "2026-12-29",
+   "notes": "官方 ltx.io/studio/pricing 核实 Free $0、800 credits (one time)、No billing、个人用途（2026-12-29查）。"
+  },
+  {
+   "id": "exa-starter-10-monthly",
+   "name": "Exa Starter 每月$10搜索credits+新人$10",
+   "provider": "Exa",
+   "category": "免费档",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "每月$10 credits（约2500次Lite搜索）+完成新手引导一次性$10，免绑卡",
+   "description": "Exa 是给 AI Agent 用的网页搜索 API（接口），可让脚本/Agent 实时搜热点、抓网页正文做素材和调研。活动内容：Starter 免费档每月给$10 credits、每月1日重置到$10不累积，约够2500次 Lite 搜索；完成控制台新手引导再得一次性$10 bonus不过期；仅首个团队享月度额，免支付方式（个别账号可能被要求加卡验证、不扣费口径）。超额按量预付扣费，不充值不会自动扣。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://exa.ai/pricing",
+   "verified_at": "2026-12-29",
+   "notes": "官方 exa.ai/pricing 与 docs/admin/pricing 核实每月$10+一次性$10、免支付方式（2026-12-29查）；文档另注个别账号可能要求加卡验证。"
+  },
+  {
+   "id": "speechmatics-100-credit",
+   "name": "Speechmatics 新账号$100转写credits",
+   "provider": "Speechmatics",
+   "category": "新用户额度",
+   "group": "配音与语音",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "新账号$100 credits免绑卡，12个月有效，约数百小时转写",
+   "description": "Speechmatics 是语音转文字 API，支持55+语言的录音转写和实时转写，可给口播/教程视频批量出字幕、转写素材。活动内容：新账号注册即得$100 credits（1 credit=1美元）、免绑卡、12个月有效，免费档限2路实时会话；按模型约$0.16/小时起扣，$100约够数百小时基础转写（以官网价目为准）；额度用完 API 暂停、不自动扣费，升级 Pro 才需加卡。注意低价档含模型训练 opt-in 条款，敏感音频先看设置。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.speechmatics.com/pricing",
+   "verified_at": "2026-12-29",
+   "notes": "官方 speechmatics.com 与 docs.speechmatics.com/administration/plans 核实$100 credit、免卡（2026-12-29查）；12个月有效与2路实时为官方价目口径转载。"
+  },
+  {
+   "id": "keenable-100k-free-monthly",
+   "name": "Keenable 搜索API每月10万次免费",
+   "provider": "Keenable",
+   "category": "免费档",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "每月100000次搜索/抓取免费（约值$400），免key也有共享池",
+   "description": "Keenable 是给 AI Agent 的网页搜索与抓取 API，可让脚本/Agent 搜热点、把网页转成干净文本做素材。活动内容：注册建组织并创建 API key 后，每月前100000次搜索/抓取免费（按官方$4/1000次约值$400），按组织创建日每月重置、10次/秒；不注册不用 key 也能用每IP每小时1000次的共享池。注意：一次性/隐私邮箱注册官方文档口径只给1000次/月、存卡才解锁全额，第三方实测普通免费邮箱也可能只有约1000次，用自有域名邮箱注册更稳；超额预付扣费、不充值返回402不自动扣。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://keenable.ai/pricing",
+   "verified_at": "2026-12-29",
+   "notes": "官方 keenable.ai/pricing 与 docs.keenable.ai/pricing 核实每月10万次、免key共享池（2026-12-29查）；邮箱类型影响额度的实测为2026-12-25第三方口径，官方文档只点名一次性/隐私邮箱。"
+  },
+  {
+   "id": "rime-free-50-monthly",
+   "name": "Rime Free 每月$50语音用量",
+   "provider": "Rime",
+   "category": "免费档",
+   "group": "配音与语音",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "每月$50用量免绑卡，约1000分钟Coda配音，不结转",
+   "description": "Rime 是语音 AI API，提供文字转语音（TTS）配音、语音转文字和语音对话模型，可给口播/教程试配音。活动内容：Free 档0美元免绑卡，每月给$50用量、每月刷新不结转，覆盖 Mist v3、Coda v2、Prism 和 Rime STT；按付费价 Mist v3 $0.03/分钟、Coda v2 $0.05/分钟折算，约够1000-1600分钟配音；语言以英语等为主、中文支持以官网为准，免费档商用与数据训练条款官方口径不一，正式发布前先核条款。超额转 Flex 按量付费需绑卡。",
+   "eligibility": "注册账号即可，以官方页面为准。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://www.rime.ai/pricing",
+   "verified_at": "2026-12-29",
+   "notes": "官方 rime.ai/pricing 核实 Free $0、每月$50用量、免卡（2026-12-29查）；商用/训练条款为第三方2026-12-22/28核查口径，官方价目页未明示。"
   }
  ]
 }
