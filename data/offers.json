@@ -6876,6 +6876,45 @@
    "url": "https://jina.ai/",
    "verified_at": "2026-12-29",
    "notes": "官方定价/控制台口径经2026-12-22实测转载：新Key 1000万Token、免绑卡、非商用（2026-12-29查）；官方页未直读，以控制台为准。"
+  },
+  {
+   "id": "antigravity-gemini-reset-20261228",
+   "name": "Google Antigravity 年底Gemini额度重置",
+   "provider": "Google",
+   "category": "限时活动",
+   "group": "代码与Token",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "全体用户Gemini额度再次重置，每周刷新时间不变",
+   "description": "Google Antigravity 是 AI 编程 Agent，可写脚本、改代码、跑自动化任务。活动内容：负责人 2026-12-28 21:11 UTC 在 X 宣布全体用户 Gemini 额度再次重置、每周刷新时间不变，年底用 Neon/Helium 模型冲刺；打开应用即恢复、无需领码，仅限 Gemini 模型组，免费档可用模型以账号套餐为准。",
+   "eligibility": "Antigravity 用户，打开应用查看用量。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://x.com/_mohansolo/status/2137657618319728735",
+   "verified_at": "2026-12-29",
+   "notes": "官方负责人 X 帖 2026-12-28 21:11 UTC，经多源 2026-12-29 转载核实；重置不提高套餐上限。"
+  },
+  {
+   "id": "mistral-ambassador-program",
+   "name": "Mistral Ambassador 免费API credits",
+   "provider": "Mistral AI",
+   "category": "创作者计划",
+   "group": "代码与Token",
+   "audience": [
+    "developer"
+   ],
+   "value": "获批得Studio免费API credits（金额未公布）+抢先体验",
+   "description": "Mistral 是大模型 API，可接脚本/Agent 写代码、改稿、做分类摘要。活动内容：获批成为 Ambassador 后得 Studio 免费 API credits（官方未公布金额）+新功能抢先体验+活动邀请+团队频道；滚动申请、可能面试，须承诺至少 6 个月持续做教程、博客等教育内容展示 Mistral 能力。",
+   "eligibility": "开发者/研究者/社区建设者，申请审核入选。",
+   "region": "官方未公布地区限制",
+   "card_required": false,
+   "deadline": null,
+   "url": "https://docs.mistral.ai/resources/ambassadors",
+   "verified_at": "2026-12-29",
+   "notes": "官方文档口径经 2026-12-29 转载核实：免费 credits 金额未公布，绑卡要求未明示。"
   }
  ]
 }
