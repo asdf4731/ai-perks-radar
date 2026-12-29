@@ -7811,6 +7811,105 @@
    "url": "https://clayde.com/",
    "verified_at": "2026-12-30",
    "notes": "官方clayde.com核实waitlist与创始奖励口径；金额、绑卡与上线日未公布。"
+  },
+  {
+   "id": "clod-free-daily",
+   "name": "CLōD每日免费文本/图/视频额度",
+   "provider": "CLōD",
+   "category": "免费档/API",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "每日50次文本请求+20万Token、5张图、3条视频，免绑卡",
+   "description": "CLōD是多模态模型API聚合，一个key调文本、图片、视频、语音模型，可给脚本/Agent写稿并批量生图生视频做素材。活动内容：免费档每日免费文本模型50次请求共20万Token（单次输入上限8000、输出2000）、5张免费图片（另终身5张高级图）、3条免费视频；到限报错不扣费，免绑卡。付费充值$5起、视频模型launch价至2026-12-31。",
+   "eligibility": "注册账号建API key即可，免费模型以官网models页为准。",
+   "region": "官方未公布地区名单，以官网为准。",
+   "card_required": false,
+   "deadline": null,
+   "group": "生视频",
+   "url": "https://clod.io/pricing",
+   "verified_at": "2026-12-30",
+   "notes": "官方clod.io/pricing核实免费档额度与免绑卡口径。"
+  },
+  {
+   "id": "somark-oxr-free-api",
+   "name": "SoMark OXR免费文档解析API",
+   "provider": "SoMark",
+   "category": "免费API",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "免注册免Key免费解析PDF/图片，单请求10MB/20页",
+   "description": "SoMark OXR是开源文档解析模型，把PDF和文档图片转成Markdown/JSON，可给Agent整理素材、提取脚本资料。活动内容：官方Free API免注册、免API Key直接上传解析，单请求上限10MB、20页，返回Markdown与JSON；官方称会开到服务器撑不住为止，排队处理、无稳定性保证，不建议生产使用。",
+   "eligibility": "无需注册或Key，上传PDF/PNG/JPG等文件即可试。",
+   "region": "有全球站与国内镜像，选快的域名。",
+   "card_required": false,
+   "deadline": null,
+   "group": "Agent与办公",
+   "url": "https://docs.somark.ai/en/open-source-tools/oxr",
+   "verified_at": "2026-12-30",
+   "notes": "官方docs.somark.ai与GitHub仓库核实免注册免费API与限制。"
+  },
+  {
+   "id": "freeai-unlimited-coding",
+   "name": "FreeAI无限免费编程Agent/API",
+   "provider": "FreeAI (Cheaper Inference)",
+   "category": "免费档/API",
+   "audience": [
+    "developer",
+    "new_user"
+   ],
+   "value": "登录后不限量请求/Token免绑卡，广告支持",
+   "description": "FreeAI是浏览器里跑的编程Agent加免费模型API，可改代码、跑测试、开草稿PR，也能接编辑器写脚本。活动内容：用Cheaper Inference账号登录后官方称无每分钟/每日请求与Token上限、云沙箱不限时，免绑卡不扣其余额，靠聊天框上方一条可关闭广告支持；模型为免费档小模型非Claude/GPT，提示与文件会发给实际应答的免费服务商、部分可能用于训练，勿贴密钥与敏感代码。",
+   "eligibility": "须登录Cheaper Inference账号建token。",
+   "region": "官方未公布地区名单，以官网为准。",
+   "card_required": false,
+   "deadline": null,
+   "group": "代码与Token",
+   "url": "https://www.freeai.com/free-ai-api",
+   "verified_at": "2026-12-30",
+   "notes": "官方freeai.com核实不限量与免绑卡口径；2026-12-28 XDA一周实测烧350万Token未触限为转载。"
+  },
+  {
+   "id": "scnet-max-daily-30m",
+   "name": "SCNet-Max每日领3000万Token",
+   "provider": "国家超算互联网 SCNet",
+   "category": "限时免费额度",
+   "audience": [
+    "new_user",
+    "developer"
+   ],
+   "value": "每日领3000万Token，领后7天有效，至2026-12-31",
+   "description": "国家超算互联网是国产模型调用平台，SCNet-Max模型Token可接脚本/Agent写代码改稿。活动内容：2026-12-08起每日登录可领3000万SCNet-Max Token、领后7天有效，2026-12-29起领取前须完成实名；不领直接调用可能报错或扣现金余额，赠额用完继续调用也会扣现金，须设用量上限。领取截止2026-12-31口径为转载，以客户端/控制台显示为准。",
+   "eligibility": "注册并完成实名后每日手动领取。",
+   "region": "中国大陆实名口径，以官方为准。",
+   "card_required": false,
+   "deadline": "2026-12-31T23:59:59+08:00",
+   "group": "代码与Token",
+   "url": "https://www.scnet.cn",
+   "verified_at": "2026-12-30",
+   "notes": "转载口径：插件文档2026-12-29更新与多源转载核实每日3000万、7天有效、实名要求；官方活动页未直读，截止以账号显示为准。（转载口径，官方未确认）"
+  },
+  {
+   "id": "tencent-xiaoyuan-beta",
+   "name": "腾讯小元个人AI内测",
+   "provider": "腾讯元宝",
+   "category": "内测/waitlist",
+   "audience": [
+    "new_user"
+   ],
+   "value": "内测资格推送中，云电脑代操作，额度未公布",
+   "description": "腾讯小元是元宝体系的个人AI Agent，配云电脑可代操作网页、填表下单、管日程提醒，可当工作室运营助理。活动内容：2026-11-27开启内测招募问卷，2026-12-27起部分元宝用户收到测试资格推送，澳门区App Store已上架免费下载；云电脑是否长期免费、每日时长与并发上限官方未公布，权限范围大，先用非核心账号试。",
+   "eligibility": "问卷报名筛选或元宝客户端推送资格。",
+   "region": "内测推送与澳门区商店口径，大陆正式上线未公布。",
+   "card_required": false,
+   "deadline": null,
+   "group": "Agent与办公",
+   "url": "https://yuanbao.tencent.com",
+   "verified_at": "2026-12-30",
+   "notes": "转载口径2026-12-27/28：资格推送与上架经多源报道，官方额度与收费未公布。（转载口径，官方未确认）"
   }
  ]
 }
